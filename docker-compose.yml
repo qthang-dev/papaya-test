@@ -1,0 +1,18 @@
+services:
+  backend:
+    build:
+      context: ./backend
+    container_name: pumpkin-backend
+    ports:
+      - "3000:3000"
+    environment:
+      NODE_ENV: production
+
+  frontend:
+    build:
+      context: ./frontend
+    container_name: pumpkin-frontend
+    ports:
+      - "8080:80"
+    depends_on:
+      - backend
