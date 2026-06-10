@@ -1,9 +1,182 @@
 [
   {
-    "expense_id": "EXP-001",
-    "date": "2024-03-15",
-    "benefit_type": "OUTPATIENT",
-    "sub_benefit": "Doctor Visit",
-    "amount": 2500
+    "expenseId": "EXP-001",
+    "date": "2024-01-10",
+    "benefitType": "OUTPATIENT",
+    "subBenefit": "Doctor Visit",
+    "amount": 2500,
+    "diagnosis": "Acute bronchitis",
+    "provider": "Bangkok Hospital"
+  },
+  {
+    "expenseId": "EXP-002",
+    "date": "2024-01-15",
+    "benefitType": "OUTPATIENT",
+    "subBenefit": "Prescribed Medicine",
+    "amount": 1800,
+    "diagnosis": "Acute bronchitis follow-up medication",
+    "provider": "Bangkok Hospital"
+  },
+  {
+    "expenseId": "EXP-003",
+    "date": "2024-02-01",
+    "benefitType": "DENTAL",
+    "subBenefit": "Basic Dental",
+    "amount": 2500,
+    "diagnosis": "Dental scaling and polishing",
+    "provider": "Smile Dental Clinic"
+  },
+  {
+    "expenseId": "EXP-004",
+    "date": "2024-02-10",
+    "benefitType": "MATERNITY",
+    "subBenefit": "Prenatal Care",
+    "amount": 5000,
+    "diagnosis": "Routine prenatal care",
+    "provider": "Bangkok Hospital"
+  },
+  {
+    "expenseId": "EXP-005",
+    "date": "2024-03-01",
+    "benefitType": "OUTPATIENT",
+    "subBenefit": "Doctor Visit",
+    "amount": 4500,
+    "diagnosis": "Seasonal influenza",
+    "provider": "Bangkok Hospital"
+  },
+  {
+    "expenseId": "EXP-006",
+    "date": "2024-03-05",
+    "benefitType": "INPATIENT",
+    "subBenefit": "Surgery",
+    "amount": 28000,
+    "diagnosis": "Appendicitis surgery",
+    "provider": "Bangkok Hospital"
+  },
+  {
+    "expenseId": "EXP-007",
+    "date": "2024-04-05",
+    "benefitType": "OUTPATIENT",
+    "subBenefit": "Diagnostic Tests",
+    "amount": 3000,
+    "diagnosis": "Blood test and chest x-ray",
+    "provider": "Bangkok Hospital"
+  },
+  {
+    "expenseId": "EXP-008",
+    "date": "2024-04-10",
+    "benefitType": "DENTAL",
+    "subBenefit": "Basic Dental",
+    "amount": 4000,
+    "diagnosis": "Cavity filling",
+    "provider": "Smile Dental Clinic"
+  },
+  {
+    "expenseId": "EXP-009",
+    "date": "2024-04-12",
+    "benefitType": "VISION",
+    "subBenefit": "Eye Exam",
+    "amount": 1500,
+    "diagnosis": "Routine eye examination",
+    "provider": "Vision Care Center"
+  },
+  {
+    "expenseId": "EXP-010",
+    "date": "2024-04-20",
+    "benefitType": "OUTPATIENT",
+    "subBenefit": "Diagnostic Tests",
+    "amount": 4000,
+    "diagnosis": "MRI screening",
+    "provider": "Bangkok Hospital"
+  },
+  {
+    "expenseId": "EXP-011",
+    "date": "2024-05-01",
+    "benefitType": "OUTPATIENT",
+    "subBenefit": "Doctor Visit",
+    "amount": 1200,
+    "diagnosis": "Migraine consultation",
+    "provider": "Bangkok Hospital"
+  },
+  {
+    "expenseId": "EXP-012",
+    "date": "2024-05-15",
+    "benefitType": "OUTPATIENT",
+    "subBenefit": "Doctor Visit",
+    "amount": 1000,
+    "diagnosis": "Follow-up consultation",
+    "provider": "Bangkok Hospital"
+  },
+  {
+    "expenseId": "EXP-013",
+    "date": "2024-06-01",
+    "benefitType": "OUTPATIENT",
+    "subBenefit": "Doctor Visit",
+    "amount": 1000,
+    "diagnosis": "Additional follow-up consultation",
+    "provider": "Bangkok Hospital"
+  },
+  {
+    "expenseId": "EXP-014",
+    "date": "2024-06-10",
+    "benefitType": "OUTPATIENT",
+    "subBenefit": "Diagnostic Tests",
+    "amount": 1000,
+    "diagnosis": "Additional blood test",
+    "provider": "Bangkok Hospital"
+  },
+  {
+    "expenseId": "EXP-015",
+    "date": "2024-07-01",
+    "benefitType": "DENTAL",
+    "subBenefit": "Major Dental",
+    "amount": 12000,
+    "diagnosis": "Root canal treatment",
+    "provider": "Smile Dental Clinic"
+  },
+  {
+    "expenseId": "EXP-016",
+    "date": "2024-07-15",
+    "benefitType": "INPATIENT",
+    "subBenefit": "Surgery",
+    "amount": 40000,
+    "diagnosis": "Knee ligament surgery",
+    "provider": "Bangkok Hospital"
+  },
+  {
+    "expenseId": "EXP-017",
+    "date": "2024-08-01",
+    "benefitType": "INPATIENT",
+    "subBenefit": "Room & Board",
+    "amount": 9000,
+    "diagnosis": "Hospital room charge",
+    "provider": "Bangkok Hospital"
+  },
+  {
+    "expenseId": "EXP-018",
+    "date": "2024-08-10",
+    "benefitType": "OUTPATIENT",
+    "subBenefit": "Prescribed Medicine",
+    "amount": 2500,
+    "diagnosis": "Pre-existing diabetes medication",
+    "provider": "Bangkok Hospital"
+  },
+  {
+    "expenseId": "EXP-019",
+    "date": "2024-09-01",
+    "benefitType": "INPATIENT",
+    "subBenefit": "Surgery",
+    "amount": 10000,
+    "diagnosis": "Cosmetic surgery and elective procedure",
+    "provider": "Aesthetic Clinic"
+  },
+  {
+    "expenseId": "EXP-020",
+    "date": "2024-10-01",
+    "benefitType": "OUTPATIENT",
+    "subBenefit": "Alternative Therapy",
+    "amount": 2000,
+    "diagnosis": "Acupuncture for back pain",
+    "provider": "Wellness Center"
   }
 ]
