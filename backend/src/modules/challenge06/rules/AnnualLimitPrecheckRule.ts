@@ -20,13 +20,13 @@ export class AnnualLimitPrecheckRule implements CalculationRule {
     }
 
     if (remainingAnnualLimit <= 0) {
-      context.denied = true;
-      context.eligibleAmount = 0;
-      context.coveredAmount = 0;
-      context.reasonCodes.push('ANNUAL_LIMIT_EXHAUSTED');
-      context.reasonDetails.push(
-        `${context.benefit.type} annual limit is exhausted.`,
-      );
+        context.denied = true;
+        context.eligibleAmount = 0;
+        context.coveredAmount = 0;
+        context.reasonCodes.push('ANNUAL_LIMIT_EXHAUSTED');
+        context.reasonDetails.push(
+            `${context.benefit.type} annual limit is exhausted.`,
+        );
     }
 
     return context;
