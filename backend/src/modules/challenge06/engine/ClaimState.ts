@@ -5,7 +5,16 @@ export interface BenefitUsageState {
 }
 
 export interface SubBenefitUsageState {
-  usedAmount: number;
+  /**
+   * Amount actually paid by insurer.
+   */
+  usedPaidAmount: number;
+
+  /**
+   * Amount consumed from sub-benefit limit before deductible/copay.
+   */
+  usedLimitAmount: number;
+
   usedVisits: number;
 }
 

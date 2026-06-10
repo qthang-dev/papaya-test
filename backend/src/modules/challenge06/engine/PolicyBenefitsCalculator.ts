@@ -68,8 +68,8 @@ export class PolicyBenefitsCalculator {
       const context = this.processExpense(policy, expense, state);
       const result = this.toClaimResult(context);
 
-      if (!context.denied && context.coveredAmount > 0) {
-        LimitTracker.recordCoveredClaim(context);
+      if (!context.denied && context.eligibleAmount > 0) {
+            LimitTracker.recordAcceptedClaim(context);
       }
 
       return result;
@@ -219,7 +219,7 @@ export class PolicyBenefitsCalculator {
       return currentRemaining;
     }
 
-    return Math.max(currentRemaining - context.coveredAmount, 0);
+    return Math.max(currentRemaining - context.eligibleAmount, 0);
   }
 
   private buildSummary(policy: Policy, state: ClaimState): BenefitSummary[] {
@@ -247,37 +247,40 @@ export class PolicyBenefitsCalculator {
   }
 
   private buildSubBenefitSummary(
-    benefit: Benefit,
-    subBenefit: SubBenefit,
-    state: ClaimState,
-  ) {
-    const key = getSubBenefitKey(benefit.type, subBenefit.name);
+  benefit: Benefit,
+  subBenefit: SubBenefit,
+  state: ClaimState,
+) {
+  const key = getSubBenefitKey(benefit.type, subBenefit.name);
 
-    const usage = state.subBenefitUsage.get(key) ?? {
-      usedAmount: 0,
-      usedVisits: 0,
-    };
+  const usage = state.subBenefitUsage.get(key) ?? {
+    usedPaidAmount: 0,
+    usedLimitAmount: 0,
+    usedVisits: 0,
+  };
 
-    const remainingAmount =
-      subBenefit.limitPerYear !== undefined
-        ? Math.max(subBenefit.limitPerYear - usage.usedAmount, 0)
-        : undefined;
+  const remainingAmount =
+    subBenefit.limitPerYear !== undefined
+      ? Math.max(subBenefit.limitPerYear - usage.usedLimitAmount, 0)
+      : undefined;
 
-    const remainingVisits =
-      subBenefit.visitsPerYear !== undefined
-        ? Math.max(subBenefit.visitsPerYear - usage.usedVisits, 0)
-        : undefined;
+  const remainingVisits =
+    subBenefit.visitsPerYear !== undefined
+      ? Math.max(subBenefit.visitsPerYear - usage.usedVisits, 0)
+      : undefined;
 
-    return {
-      name: subBenefit.name,
+  return {
+    name: subBenefit.name,
 
-      usedAmount: usage.usedAmount,
+    usedAmount: usage.usedPaidAmount,
 
-      remainingAmount,
+    usedLimitAmount: usage.usedLimitAmount,
 
-      usedVisits: usage.usedVisits,
+    remainingAmount,
 
-      remainingVisits,
-    };
-  }
+    usedVisits: usage.usedVisits,
+
+    remainingVisits,
+  };
+}
 }

@@ -4,11 +4,19 @@ import { ClaimResult } from './ClaimResult';
 export interface SubBenefitSummary {
   name: string;
 
+  /**
+   * Amount actually paid by insurer for this sub-benefit.
+   */
   usedAmount: number;
+
+  /**
+   * Amount consumed from the sub-benefit limit before deductible/copay.
+   */
+  usedLimitAmount: number;
 
   remainingAmount?: number;
 
-  usedVisits?: number;
+  usedVisits: number;
 
   remainingVisits?: number;
 }

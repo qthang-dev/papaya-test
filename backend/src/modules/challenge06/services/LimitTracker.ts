@@ -6,6 +6,12 @@ import {
   SubBenefitUsageState,
 } from '../engine/ClaimState';
 
+const EMPTY_SUB_BENEFIT_USAGE: SubBenefitUsageState = {
+  usedPaidAmount: 0,
+  usedLimitAmount: 0,
+  usedVisits: 0,
+};
+
 export class LimitTracker {
   static getUsedAnnualAmount(
     state: ClaimState,
@@ -34,12 +40,7 @@ export class LimitTracker {
   ): SubBenefitUsageState {
     const key = getSubBenefitKey(benefitType, subBenefitName);
 
-    return (
-      state.subBenefitUsage.get(key) ?? {
-        usedAmount: 0,
-        usedVisits: 0,
-      }
-    );
+    return state.subBenefitUsage.get(key) ?? EMPTY_SUB_BENEFIT_USAGE;
   }
 
   static getRemainingSubBenefitLimit(
@@ -57,7 +58,7 @@ export class LimitTracker {
       subBenefit.name,
     );
 
-    return Math.max(subBenefit.limitPerYear - usage.usedAmount, 0);
+    return Math.max(subBenefit.limitPerYear - usage.usedLimitAmount, 0);
   }
 
   static getRemainingVisits(
@@ -78,12 +79,17 @@ export class LimitTracker {
     return Math.max(subBenefit.visitsPerYear - usage.usedVisits, 0);
   }
 
-  static recordCoveredClaim(context: CalculationContext): void {
-    if (!context.benefit || !context.subBenefit || context.coveredAmount <= 0) {
+  static recordAcceptedClaim(context: CalculationContext): void {
+    if (!context.benefit || !context.subBenefit) {
+      return;
+    }
+
+    if (context.denied || context.eligibleAmount <= 0) {
       return;
     }
 
     const benefitType = context.benefit.type;
+
     const currentBenefitUsage = context.state.benefitUsage.get(benefitType) ?? {
       usedAnnualAmount: 0,
     };
@@ -99,13 +105,14 @@ export class LimitTracker {
     );
 
     const currentSubBenefitUsage =
-      context.state.subBenefitUsage.get(subBenefitKey) ?? {
-        usedAmount: 0,
-        usedVisits: 0,
-      };
+      context.state.subBenefitUsage.get(subBenefitKey) ??
+      EMPTY_SUB_BENEFIT_USAGE;
 
     context.state.subBenefitUsage.set(subBenefitKey, {
-      usedAmount: currentSubBenefitUsage.usedAmount + context.coveredAmount,
+      usedPaidAmount:
+        currentSubBenefitUsage.usedPaidAmount + context.coveredAmount,
+      usedLimitAmount:
+        currentSubBenefitUsage.usedLimitAmount + context.eligibleAmount,
       usedVisits: currentSubBenefitUsage.usedVisits + 1,
     });
 
