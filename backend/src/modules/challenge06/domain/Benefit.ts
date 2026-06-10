@@ -1,17 +1,31 @@
-import { SubBenefit } from "./SubBenefit";
+export type BenefitType =
+  | 'INPATIENT'
+  | 'OUTPATIENT'
+  | 'DENTAL'
+  | 'MATERNITY'
+  | 'VISION'
+  | 'WELLNESS';
+
+export interface SubBenefit {
+  name: string;
+
+  limitPerVisit?: number;
+  limitPerEvent?: number;
+  limitPerDay?: number;
+
+  limitPerYear?: number;
+
+  visitsPerYear?: number;
+  maxDays?: number;
+}
 
 export interface Benefit {
-
-  type: string;
+  type: BenefitType;
 
   annualLimit?: number;
-
   lifetimeLimit?: number;
 
   waitingPeriodDays?: number;
 
-  deductible?: number;
-
   subBenefits: SubBenefit[];
-
 }

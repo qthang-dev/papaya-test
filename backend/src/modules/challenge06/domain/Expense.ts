@@ -1,10 +1,11 @@
-export interface Expense {
+import { BenefitType } from './Benefit';
 
+export interface Expense {
   expenseId: string;
 
-  date: Date;
+  date: string;
 
-  benefitType: string;
+  benefitType: BenefitType;
 
   subBenefit: string;
 
