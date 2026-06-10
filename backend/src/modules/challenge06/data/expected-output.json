@@ -1,0 +1,8 @@
+[
+  {
+    "expense_id": "EXP-001",
+    "covered_amount": 2000,
+    "copay_amount": 500,
+    "decision": "PARTIALLY_COVERED"
+  }
+]

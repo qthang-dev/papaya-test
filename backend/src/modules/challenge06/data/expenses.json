@@ -1,0 +1,9 @@
+[
+  {
+    "expense_id": "EXP-001",
+    "date": "2024-03-15",
+    "benefit_type": "OUTPATIENT",
+    "sub_benefit": "Doctor Visit",
+    "amount": 2500
+  }
+]
