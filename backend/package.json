@@ -8,7 +8,9 @@
     "build": "tsc",
     "start": "node dist/server.js",
     "lint": "eslint .",
-    "test": "vitest run"
+    "test": "vitest run",
+    "test:challenge06": "vitest run src/modules/challenge06/tests",
+    "test:challenge06:watch": "vitest src/modules/challenge06/tests"
   },
   "dependencies": {
     "cors": "^2.8.5",
