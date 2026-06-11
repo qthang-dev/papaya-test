@@ -1,0 +1,17 @@
+{
+  "generated_at": "2026-06-11T00:07:47.077Z",
+  "totalClaims": 2000,
+  "actualFraudCount": 194,
+  "predictedFraudCount": 447,
+  "truePositive": 176,
+  "falsePositive": 271,
+  "trueNegative": 1535,
+  "falseNegative": 18,
+  "precision": 0.3937,
+  "recall": 0.9072,
+  "falsePositiveRate": 0.1501,
+  "threshold": 35,
+  "meetsRecallTarget": true,
+  "meetsFalsePositiveRateTarget": true,
+  "processingTimeMs": 37
+}

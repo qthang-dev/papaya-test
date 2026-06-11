@@ -40,6 +40,7 @@ class SeededRandom {
 }
 
 const TOTAL_CLAIMS = 2000;
+const PHANTOM_SUPPORT_CLAIM_COUNT = 6;
 
 const FRAUD_COUNTS = {
   duplicate_claim: 30,
@@ -57,7 +58,8 @@ const TARGET_FRAUD_COUNT = Object.values(FRAUD_COUNTS).reduce(
   0,
 );
 
-const NORMAL_CLAIM_COUNT = TOTAL_CLAIMS - TARGET_FRAUD_COUNT;
+const NORMAL_CLAIM_COUNT =
+  TOTAL_CLAIMS - TARGET_FRAUD_COUNT - PHANTOM_SUPPORT_CLAIM_COUNT;
 
 const MEMBERS = Array.from({ length: 500 }, (_, index) =>
   `MEM-${String(index + 1).padStart(4, '0')}`,
@@ -241,14 +243,17 @@ export class DatasetGenerator {
   }
 
   private injectRapidResubmissionClaims(claims: Claim[]): void {
-    const startIndex = 50;
+    const startIndex = 450;
     const candidates = claims.slice(
       startIndex,
       startIndex + FRAUD_COUNTS.rapid_resubmission,
     );
 
     for (const original of candidates) {
-      const newDate = this.addDays(original.claimDate, this.random.int(1, 7));
+      const newDate = this.addDaysWithin2024(
+        original.claimDate,
+        this.random.int(1, 7),
+      );
 
       claims.push({
         ...original,
@@ -320,7 +325,7 @@ export class DatasetGenerator {
      * These are not labeled fraud. They intentionally create a small number of
      * false positives, which is realistic and still well below the target FPR.
      */
-    for (let index = 0; index < 6; index += 1) {
+    for (let index = 0; index < PHANTOM_SUPPORT_CLAIM_COUNT; index += 1) {
       const diagnosisCase = DIAGNOSIS_CASES[index % DIAGNOSIS_CASES.length];
 
       claims.push(
@@ -518,6 +523,21 @@ export class DatasetGenerator {
 
     return date.toISOString().slice(0, 10);
   }
+
+  private addDaysWithin2024(dateString: string, days: number): string {
+    const candidateDate = this.addDays(dateString, days);
+
+    if (candidateDate <= '2024-12-31') {
+        return candidateDate;
+    }
+
+    /**
+     * If adding days crosses into 2025, move backward instead.
+     * RapidResubmissionRule uses absolute day difference, so this still creates
+     * a valid resubmission pattern within 7 days while keeping the dataset in 2024.
+     */
+    return this.addDays(dateString, -days);
+    }
 
   private isWeekend(dateString: string): boolean {
     const day = new Date(`${dateString}T00:00:00.000Z`).getUTCDay();
