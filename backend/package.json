@@ -7,7 +7,12 @@
     "dev": "tsx watch src/server.ts",
     "build": "tsc",
     "start": "node dist/server.js",
-    "lint": "eslint ."
+    "lint": "eslint .",
+    "test": "vitest run",
+    "test:challenge06": "vitest run src/modules/challenge06/tests",
+    "test:challenge06:watch": "vitest src/modules/challenge06/tests",
+    "generate:challenge10": "tsx src/modules/challenge10/scripts/generateSubmissionFiles.ts",
+    "test:challenge10": "vitest run src/modules/challenge10/tests"
   },
   "dependencies": {
     "cors": "^2.8.5",
@@ -18,7 +23,8 @@
     "@types/express": "^5.0.3",
     "@types/node": "^24.0.0",
     "eslint": "^9.0.0",
-    "tsx": "^4.20.0",
-    "typescript": "^5.8.0"
+    "tsx": "^4.22.4",
+    "typescript": "^5.8.0",
+    "vitest": "^4.1.8"
   }
 }

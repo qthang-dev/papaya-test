@@ -1,0 +1,9 @@
+Command:
+npm run test:challenge06
+
+Result:
+✓ PolicyBenefitsCalculator.integration.spec.ts
+✓ PolicyBenefitsCalculator.spec.ts
+
+Test Files  2 passed
+Tests       17 passed

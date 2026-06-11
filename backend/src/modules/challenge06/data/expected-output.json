@@ -1,0 +1,398 @@
+{
+  "results": [
+    {
+      "expenseId": "EXP-001",
+      "submittedAmount": 2500,
+      "eligibleAmount": 2500,
+      "coveredAmount": 1200,
+      "deductibleAmount": 1000,
+      "copayAmount": 300,
+      "memberPays": 1300,
+      "decision": "PARTIALLY_COVERED",
+      "reasonCodes": ["DEDUCTIBLE_APPLIED", "COPAY_APPLIED"],
+      "reason": "Deductible applied: 1000. 20% copay applied. Member copay: 300.",
+      "remainingAnnualLimit": 10800,
+      "remainingVisitLimit": 2
+    },
+    {
+      "expenseId": "EXP-002",
+      "submittedAmount": 1800,
+      "eligibleAmount": 1800,
+      "coveredAmount": 1440,
+      "deductibleAmount": 0,
+      "copayAmount": 360,
+      "memberPays": 360,
+      "decision": "PARTIALLY_COVERED",
+      "reasonCodes": ["COPAY_APPLIED"],
+      "reason": "20% copay applied. Member copay: 360.",
+      "remainingAnnualLimit": 9360
+    },
+    {
+      "expenseId": "EXP-003",
+      "submittedAmount": 2500,
+      "eligibleAmount": 0,
+      "coveredAmount": 0,
+      "deductibleAmount": 0,
+      "copayAmount": 0,
+      "memberPays": 2500,
+      "decision": "DENIED",
+      "reasonCodes": ["WAITING_PERIOD_NOT_SERVED"],
+      "reason": "DENTAL has a 90-day waiting period. Only 31 day(s) have elapsed since policy effective date.",
+      "remainingAnnualLimit": 10000,
+      "remainingSubBenefitLimit": 6000
+    },
+    {
+      "expenseId": "EXP-004",
+      "submittedAmount": 5000,
+      "eligibleAmount": 0,
+      "coveredAmount": 0,
+      "deductibleAmount": 0,
+      "copayAmount": 0,
+      "memberPays": 5000,
+      "decision": "DENIED",
+      "reasonCodes": ["WAITING_PERIOD_NOT_SERVED"],
+      "reason": "MATERNITY has a 270-day waiting period. Only 40 day(s) have elapsed since policy effective date.",
+      "remainingAnnualLimit": 20000,
+      "remainingSubBenefitLimit": 10000
+    },
+    {
+      "expenseId": "EXP-005",
+      "submittedAmount": 4500,
+      "eligibleAmount": 3000,
+      "coveredAmount": 2500,
+      "deductibleAmount": 0,
+      "copayAmount": 500,
+      "memberPays": 2000,
+      "decision": "PARTIALLY_COVERED",
+      "reasonCodes": ["PER_VISIT_LIMIT_APPLIED", "COPAY_APPLIED"],
+      "reason": "Eligible amount reduced to 3000 due to Doctor Visit per-claim limit. 20% copay applied. Member copay: 500.",
+      "remainingAnnualLimit": 6860,
+      "remainingVisitLimit": 1
+    },
+    {
+      "expenseId": "EXP-006",
+      "submittedAmount": 28000,
+      "eligibleAmount": 28000,
+      "coveredAmount": 28000,
+      "deductibleAmount": 0,
+      "copayAmount": 0,
+      "memberPays": 0,
+      "decision": "APPROVED",
+      "reasonCodes": ["APPROVED_FULLY"],
+      "reason": "Claim approved. Covered amount: 28000.",
+      "remainingAnnualLimit": 22000
+    },
+    {
+      "expenseId": "EXP-007",
+      "submittedAmount": 3000,
+      "eligibleAmount": 3000,
+      "coveredAmount": 2500,
+      "deductibleAmount": 0,
+      "copayAmount": 500,
+      "memberPays": 500,
+      "decision": "PARTIALLY_COVERED",
+      "reasonCodes": ["COPAY_APPLIED"],
+      "reason": "20% copay applied. Member copay: 500.",
+      "remainingAnnualLimit": 4360,
+      "remainingSubBenefitLimit": 2000
+    },
+    {
+      "expenseId": "EXP-008",
+      "submittedAmount": 4000,
+      "eligibleAmount": 4000,
+      "coveredAmount": 2800,
+      "deductibleAmount": 0,
+      "copayAmount": 1200,
+      "memberPays": 1200,
+      "decision": "PARTIALLY_COVERED",
+      "reasonCodes": ["COPAY_APPLIED"],
+      "reason": "30% copay applied. Member copay: 1200.",
+      "remainingAnnualLimit": 7200,
+      "remainingSubBenefitLimit": 2000
+    },
+    {
+      "expenseId": "EXP-009",
+      "submittedAmount": 1500,
+      "eligibleAmount": 1500,
+      "coveredAmount": 1200,
+      "deductibleAmount": 0,
+      "copayAmount": 300,
+      "memberPays": 300,
+      "decision": "PARTIALLY_COVERED",
+      "reasonCodes": ["FIXED_COPAY_APPLIED"],
+      "reason": "Fixed copay applied. Member copay: 300.",
+      "remainingAnnualLimit": 2800,
+      "remainingVisitLimit": 0
+    },
+    {
+      "expenseId": "EXP-010",
+      "submittedAmount": 4000,
+      "eligibleAmount": 2000,
+      "coveredAmount": 1600,
+      "deductibleAmount": 0,
+      "copayAmount": 400,
+      "memberPays": 2400,
+      "decision": "PARTIALLY_COVERED",
+      "reasonCodes": ["SUB_BENEFIT_LIMIT_PARTIAL", "COPAY_APPLIED"],
+      "reason": "Eligible amount reduced to remaining Diagnostic Tests limit: 2000. 20% copay applied. Member copay: 400.",
+      "remainingAnnualLimit": 2760,
+      "remainingSubBenefitLimit": 0
+    },
+    {
+      "expenseId": "EXP-011",
+      "submittedAmount": 1200,
+      "eligibleAmount": 1200,
+      "coveredAmount": 960,
+      "deductibleAmount": 0,
+      "copayAmount": 240,
+      "memberPays": 240,
+      "decision": "PARTIALLY_COVERED",
+      "reasonCodes": ["COPAY_APPLIED"],
+      "reason": "20% copay applied. Member copay: 240.",
+      "remainingAnnualLimit": 1800,
+      "remainingVisitLimit": 0
+    },
+    {
+      "expenseId": "EXP-012",
+      "submittedAmount": 1000,
+      "eligibleAmount": 0,
+      "coveredAmount": 0,
+      "deductibleAmount": 0,
+      "copayAmount": 0,
+      "memberPays": 1000,
+      "decision": "DENIED",
+      "reasonCodes": ["VISIT_LIMIT_EXHAUSTED"],
+      "reason": "Doctor Visit visit limit is exhausted.",
+      "remainingAnnualLimit": 1800,
+      "remainingVisitLimit": 0
+    },
+    {
+      "expenseId": "EXP-013",
+      "submittedAmount": 1000,
+      "eligibleAmount": 0,
+      "coveredAmount": 0,
+      "deductibleAmount": 0,
+      "copayAmount": 0,
+      "memberPays": 1000,
+      "decision": "DENIED",
+      "reasonCodes": ["VISIT_LIMIT_EXHAUSTED"],
+      "reason": "Doctor Visit visit limit is exhausted.",
+      "remainingAnnualLimit": 1800,
+      "remainingVisitLimit": 0
+    },
+    {
+      "expenseId": "EXP-014",
+      "submittedAmount": 1000,
+      "eligibleAmount": 0,
+      "coveredAmount": 0,
+      "deductibleAmount": 0,
+      "copayAmount": 0,
+      "memberPays": 1000,
+      "decision": "DENIED",
+      "reasonCodes": ["SUB_BENEFIT_LIMIT_EXHAUSTED"],
+      "reason": "Diagnostic Tests yearly limit is exhausted.",
+      "remainingAnnualLimit": 1800,
+      "remainingSubBenefitLimit": 0
+    },
+    {
+      "expenseId": "EXP-015",
+      "submittedAmount": 12000,
+      "eligibleAmount": 10000,
+      "coveredAmount": 7000,
+      "deductibleAmount": 0,
+      "copayAmount": 3000,
+      "memberPays": 5000,
+      "decision": "PARTIALLY_COVERED",
+      "reasonCodes": ["SUB_BENEFIT_LIMIT_PARTIAL", "COPAY_APPLIED"],
+      "reason": "Eligible amount reduced to remaining Major Dental limit: 10000. 30% copay applied. Member copay: 3000.",
+      "remainingAnnualLimit": 200,
+      "remainingSubBenefitLimit": 0
+    },
+    {
+      "expenseId": "EXP-016",
+      "submittedAmount": 40000,
+      "eligibleAmount": 30000,
+      "coveredAmount": 22000,
+      "deductibleAmount": 0,
+      "copayAmount": 0,
+      "memberPays": 18000,
+      "decision": "PARTIALLY_COVERED",
+      "reasonCodes": ["PER_VISIT_LIMIT_APPLIED", "ANNUAL_LIMIT_PARTIAL"],
+      "reason": "Eligible amount reduced to 30000 due to Surgery per-claim limit. Covered amount reduced to remaining annual limit: 22000.",
+      "remainingAnnualLimit": 0
+    },
+    {
+      "expenseId": "EXP-017",
+      "submittedAmount": 9000,
+      "eligibleAmount": 0,
+      "coveredAmount": 0,
+      "deductibleAmount": 0,
+      "copayAmount": 0,
+      "memberPays": 9000,
+      "decision": "DENIED",
+      "reasonCodes": ["PER_VISIT_LIMIT_APPLIED", "ANNUAL_LIMIT_EXHAUSTED"],
+      "reason": "Eligible amount reduced to 8000 due to Room & Board per-claim limit. INPATIENT annual limit is exhausted.",
+      "remainingAnnualLimit": 0
+    },
+    {
+      "expenseId": "EXP-018",
+      "submittedAmount": 2500,
+      "eligibleAmount": 0,
+      "coveredAmount": 0,
+      "deductibleAmount": 0,
+      "copayAmount": 0,
+      "memberPays": 2500,
+      "decision": "DENIED",
+      "reasonCodes": ["EXCLUSION_MATCHED"],
+      "reason": "Claim denied because diagnosis matches exclusion: pre-existing.",
+      "remainingAnnualLimit": 1800
+    },
+    {
+      "expenseId": "EXP-019",
+      "submittedAmount": 10000,
+      "eligibleAmount": 0,
+      "coveredAmount": 0,
+      "deductibleAmount": 0,
+      "copayAmount": 0,
+      "memberPays": 10000,
+      "decision": "DENIED",
+      "reasonCodes": ["EXCLUSION_MATCHED"],
+      "reason": "Claim denied because diagnosis matches exclusion: cosmetic.",
+      "remainingAnnualLimit": 0
+    },
+    {
+      "expenseId": "EXP-020",
+      "submittedAmount": 2000,
+      "eligibleAmount": 0,
+      "coveredAmount": 0,
+      "deductibleAmount": 0,
+      "copayAmount": 0,
+      "memberPays": 2000,
+      "decision": "DENIED",
+      "reasonCodes": ["SUB_BENEFIT_NOT_FOUND"],
+      "reason": "Sub-benefit Alternative Therapy is not covered under OUTPATIENT.",
+      "remainingAnnualLimit": 1800
+    }
+  ],
+  "summary": [
+    {
+      "benefitType": "INPATIENT",
+      "limitAmount": 50000,
+      "usedAmount": 50000,
+      "remainingAmount": 0,
+      "subBenefits": [
+        {
+          "name": "Room & Board",
+          "usedAmount": 0,
+          "usedLimitAmount": 0,
+          "usedVisits": 0
+        },
+        {
+          "name": "Surgery",
+          "usedAmount": 50000,
+          "usedLimitAmount": 58000,
+          "usedVisits": 2
+        },
+        {
+          "name": "Ambulance",
+          "usedAmount": 0,
+          "usedLimitAmount": 0,
+          "usedVisits": 0
+        }
+      ]
+    },
+    {
+      "benefitType": "OUTPATIENT",
+      "limitAmount": 12000,
+      "usedAmount": 10200,
+      "remainingAmount": 1800,
+      "subBenefits": [
+        {
+          "name": "Doctor Visit",
+          "usedAmount": 4660,
+          "usedLimitAmount": 6700,
+          "usedVisits": 3,
+          "remainingVisits": 0
+        },
+        {
+          "name": "Prescribed Medicine",
+          "usedAmount": 1440,
+          "usedLimitAmount": 1800,
+          "usedVisits": 1
+        },
+        {
+          "name": "Diagnostic Tests",
+          "usedAmount": 4100,
+          "usedLimitAmount": 5000,
+          "remainingAmount": 0,
+          "usedVisits": 2
+        }
+      ]
+    },
+    {
+      "benefitType": "DENTAL",
+      "limitAmount": 10000,
+      "usedAmount": 9800,
+      "remainingAmount": 200,
+      "subBenefits": [
+        {
+          "name": "Basic Dental",
+          "usedAmount": 2800,
+          "usedLimitAmount": 4000,
+          "remainingAmount": 2000,
+          "usedVisits": 1
+        },
+        {
+          "name": "Major Dental",
+          "usedAmount": 7000,
+          "usedLimitAmount": 10000,
+          "remainingAmount": 0,
+          "usedVisits": 1
+        }
+      ]
+    },
+    {
+      "benefitType": "MATERNITY",
+      "limitAmount": 20000,
+      "usedAmount": 0,
+      "remainingAmount": 20000,
+      "subBenefits": [
+        {
+          "name": "Prenatal Care",
+          "usedAmount": 0,
+          "usedLimitAmount": 0,
+          "remainingAmount": 10000,
+          "usedVisits": 0
+        },
+        {
+          "name": "Normal Delivery",
+          "usedAmount": 0,
+          "usedLimitAmount": 0,
+          "usedVisits": 0
+        }
+      ]
+    },
+    {
+      "benefitType": "VISION",
+      "limitAmount": 4000,
+      "usedAmount": 1200,
+      "remainingAmount": 2800,
+      "subBenefits": [
+        {
+          "name": "Eye Exam",
+          "usedAmount": 1200,
+          "usedLimitAmount": 1500,
+          "usedVisits": 1,
+          "remainingVisits": 0
+        },
+        {
+          "name": "Glasses",
+          "usedAmount": 0,
+          "usedLimitAmount": 0,
+          "remainingAmount": 3000,
+          "usedVisits": 0
+        }
+      ]
+    }
+  ]
+}

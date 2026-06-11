@@ -1,0 +1,115 @@
+{
+  "policyNumber": "POL-2024-TH-CH06",
+  "effectiveDate": "2024-01-01",
+  "expiryDate": "2024-12-31",
+  "currency": "THB",
+  "deductible": {
+    "annualAmount": 1000
+  },
+  "benefits": [
+    {
+      "type": "INPATIENT",
+      "annualLimit": 50000,
+      "subBenefits": [
+        {
+          "name": "Room & Board",
+          "limitPerDay": 8000
+        },
+        {
+          "name": "Surgery",
+          "limitPerEvent": 30000
+        },
+        {
+          "name": "Ambulance",
+          "limitPerEvent": 5000
+        }
+      ]
+    },
+    {
+      "type": "OUTPATIENT",
+      "annualLimit": 12000,
+      "subBenefits": [
+        {
+          "name": "Doctor Visit",
+          "limitPerVisit": 3000,
+          "visitsPerYear": 3
+        },
+        {
+          "name": "Prescribed Medicine",
+          "limitPerVisit": 3000
+        },
+        {
+          "name": "Diagnostic Tests",
+          "limitPerYear": 5000
+        }
+      ]
+    },
+    {
+      "type": "DENTAL",
+      "annualLimit": 10000,
+      "waitingPeriodDays": 90,
+      "subBenefits": [
+        {
+          "name": "Basic Dental",
+          "limitPerYear": 6000
+        },
+        {
+          "name": "Major Dental",
+          "limitPerYear": 10000
+        }
+      ]
+    },
+    {
+      "type": "MATERNITY",
+      "annualLimit": 20000,
+      "waitingPeriodDays": 270,
+      "subBenefits": [
+        {
+          "name": "Prenatal Care",
+          "limitPerYear": 10000
+        },
+        {
+          "name": "Normal Delivery",
+          "limitPerEvent": 20000
+        }
+      ]
+    },
+    {
+      "type": "VISION",
+      "annualLimit": 4000,
+      "subBenefits": [
+        {
+          "name": "Eye Exam",
+          "limitPerVisit": 2000,
+          "visitsPerYear": 1
+        },
+        {
+          "name": "Glasses",
+          "limitPerYear": 3000
+        }
+      ]
+    }
+  ],
+  "copay": {
+    "OUTPATIENT": {
+      "kind": "PERCENTAGE",
+      "percentage": 20,
+      "maxPerVisit": 500
+    },
+    "DENTAL": {
+      "kind": "PERCENTAGE",
+      "percentage": 30
+    },
+    "VISION": {
+      "kind": "FIXED",
+      "fixedAmount": 300
+    }
+  },
+  "exclusions": [
+    "pre-existing",
+    "cosmetic",
+    "self-inflicted",
+    "extreme sports",
+    "outside network"
+  ]
+}
