@@ -1,0 +1,8 @@
+Command:
+npm run test:challenge10
+
+Result:
+✓ src/modules/challenge10/tests/FraudScoringEngine.spec.ts
+
+Test Files  1 passed
+Tests       24 passed
