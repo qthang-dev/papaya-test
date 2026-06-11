@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-06-11T00:07:47.074Z",
+  "generated_at": "2026-06-11T00:25:49.121Z",
   "threshold": 35,
   "results": [
     {
@@ -9,7 +9,7 @@
         {
           "rule": "duplicate_claim",
           "severity": 5,
-          "evidence": "Duplicate claim pattern detected for member MEM-0001, provider PRV-046, date 2024-11-18, diagnosis I10. Matching claim(s): CLM-01801."
+          "evidence": "Duplicate claim pattern detected for member MEM-0001, provider PRV-046, date 2024-11-18, diagnosis I10. Matching claim(s): CLM-01795."
         },
         {
           "rule": "unbundling",
@@ -25,7 +25,7 @@
         {
           "rule": "duplicate_claim",
           "severity": 5,
-          "evidence": "Duplicate claim pattern detected for member MEM-0002, provider PRV-047, date 2024-06-07, diagnosis E11. Matching claim(s): CLM-01802."
+          "evidence": "Duplicate claim pattern detected for member MEM-0002, provider PRV-047, date 2024-06-07, diagnosis E11. Matching claim(s): CLM-01796."
         }
       ]
     },
@@ -36,7 +36,7 @@
         {
           "rule": "duplicate_claim",
           "severity": 5,
-          "evidence": "Duplicate claim pattern detected for member MEM-0003, provider PRV-048, date 2024-03-05, diagnosis E11. Matching claim(s): CLM-01803."
+          "evidence": "Duplicate claim pattern detected for member MEM-0003, provider PRV-048, date 2024-03-05, diagnosis E11. Matching claim(s): CLM-01797."
         }
       ]
     },
@@ -47,7 +47,7 @@
         {
           "rule": "duplicate_claim",
           "severity": 5,
-          "evidence": "Duplicate claim pattern detected for member MEM-0004, provider PRV-049, date 2024-02-15, diagnosis S83. Matching claim(s): CLM-01804."
+          "evidence": "Duplicate claim pattern detected for member MEM-0004, provider PRV-049, date 2024-02-15, diagnosis S83. Matching claim(s): CLM-01798."
         }
       ]
     },
@@ -58,7 +58,7 @@
         {
           "rule": "duplicate_claim",
           "severity": 5,
-          "evidence": "Duplicate claim pattern detected for member MEM-0005, provider PRV-050, date 2024-11-08, diagnosis I10. Matching claim(s): CLM-01805."
+          "evidence": "Duplicate claim pattern detected for member MEM-0005, provider PRV-050, date 2024-11-08, diagnosis I10. Matching claim(s): CLM-01799."
         },
         {
           "rule": "unbundling",
@@ -74,7 +74,7 @@
         {
           "rule": "duplicate_claim",
           "severity": 5,
-          "evidence": "Duplicate claim pattern detected for member MEM-0006, provider PRV-046, date 2024-08-16, diagnosis K02. Matching claim(s): CLM-01806."
+          "evidence": "Duplicate claim pattern detected for member MEM-0006, provider PRV-046, date 2024-08-16, diagnosis K02. Matching claim(s): CLM-01800."
         }
       ]
     },
@@ -85,7 +85,7 @@
         {
           "rule": "duplicate_claim",
           "severity": 5,
-          "evidence": "Duplicate claim pattern detected for member MEM-0007, provider PRV-047, date 2024-05-10, diagnosis E11. Matching claim(s): CLM-01807."
+          "evidence": "Duplicate claim pattern detected for member MEM-0007, provider PRV-047, date 2024-05-10, diagnosis E11. Matching claim(s): CLM-01801."
         }
       ]
     },
@@ -96,7 +96,7 @@
         {
           "rule": "duplicate_claim",
           "severity": 5,
-          "evidence": "Duplicate claim pattern detected for member MEM-0008, provider PRV-048, date 2024-02-16, diagnosis K35. Matching claim(s): CLM-01808."
+          "evidence": "Duplicate claim pattern detected for member MEM-0008, provider PRV-048, date 2024-02-16, diagnosis K35. Matching claim(s): CLM-01802."
         }
       ]
     },
@@ -107,7 +107,7 @@
         {
           "rule": "duplicate_claim",
           "severity": 5,
-          "evidence": "Duplicate claim pattern detected for member MEM-0009, provider PRV-049, date 2024-07-03, diagnosis S83. Matching claim(s): CLM-01809."
+          "evidence": "Duplicate claim pattern detected for member MEM-0009, provider PRV-049, date 2024-07-03, diagnosis S83. Matching claim(s): CLM-01803."
         }
       ]
     },
@@ -118,7 +118,7 @@
         {
           "rule": "duplicate_claim",
           "severity": 5,
-          "evidence": "Duplicate claim pattern detected for member MEM-0010, provider PRV-050, date 2024-07-18, diagnosis H52. Matching claim(s): CLM-01810."
+          "evidence": "Duplicate claim pattern detected for member MEM-0010, provider PRV-050, date 2024-07-18, diagnosis H52. Matching claim(s): CLM-01804."
         }
       ]
     },
@@ -129,7 +129,7 @@
         {
           "rule": "duplicate_claim",
           "severity": 5,
-          "evidence": "Duplicate claim pattern detected for member MEM-0011, provider PRV-046, date 2024-03-13, diagnosis E11. Matching claim(s): CLM-01811."
+          "evidence": "Duplicate claim pattern detected for member MEM-0011, provider PRV-046, date 2024-03-13, diagnosis E11. Matching claim(s): CLM-01805."
         }
       ]
     },
@@ -140,7 +140,7 @@
         {
           "rule": "duplicate_claim",
           "severity": 5,
-          "evidence": "Duplicate claim pattern detected for member MEM-0012, provider PRV-047, date 2024-01-11, diagnosis H52. Matching claim(s): CLM-01812."
+          "evidence": "Duplicate claim pattern detected for member MEM-0012, provider PRV-047, date 2024-01-11, diagnosis H52. Matching claim(s): CLM-01806."
         }
       ]
     },
@@ -151,7 +151,7 @@
         {
           "rule": "duplicate_claim",
           "severity": 5,
-          "evidence": "Duplicate claim pattern detected for member MEM-0013, provider PRV-048, date 2024-01-17, diagnosis K04. Matching claim(s): CLM-01813."
+          "evidence": "Duplicate claim pattern detected for member MEM-0013, provider PRV-048, date 2024-01-17, diagnosis K04. Matching claim(s): CLM-01807."
         }
       ]
     },
@@ -162,7 +162,7 @@
         {
           "rule": "duplicate_claim",
           "severity": 5,
-          "evidence": "Duplicate claim pattern detected for member MEM-0014, provider PRV-049, date 2024-07-03, diagnosis I10. Matching claim(s): CLM-01814."
+          "evidence": "Duplicate claim pattern detected for member MEM-0014, provider PRV-049, date 2024-07-03, diagnosis I10. Matching claim(s): CLM-01808."
         },
         {
           "rule": "unbundling",
@@ -178,7 +178,7 @@
         {
           "rule": "duplicate_claim",
           "severity": 5,
-          "evidence": "Duplicate claim pattern detected for member MEM-0015, provider PRV-050, date 2024-06-06, diagnosis S83. Matching claim(s): CLM-01815."
+          "evidence": "Duplicate claim pattern detected for member MEM-0015, provider PRV-050, date 2024-06-06, diagnosis S83. Matching claim(s): CLM-01809."
         }
       ]
     },
@@ -189,7 +189,7 @@
         {
           "rule": "duplicate_claim",
           "severity": 5,
-          "evidence": "Duplicate claim pattern detected for member MEM-0016, provider PRV-046, date 2024-03-28, diagnosis H52. Matching claim(s): CLM-01816."
+          "evidence": "Duplicate claim pattern detected for member MEM-0016, provider PRV-046, date 2024-03-28, diagnosis H52. Matching claim(s): CLM-01810."
         }
       ]
     },
@@ -200,7 +200,7 @@
         {
           "rule": "duplicate_claim",
           "severity": 5,
-          "evidence": "Duplicate claim pattern detected for member MEM-0017, provider PRV-047, date 2024-12-13, diagnosis O80. Matching claim(s): CLM-01817."
+          "evidence": "Duplicate claim pattern detected for member MEM-0017, provider PRV-047, date 2024-12-13, diagnosis O80. Matching claim(s): CLM-01811."
         }
       ]
     },
@@ -211,7 +211,7 @@
         {
           "rule": "duplicate_claim",
           "severity": 5,
-          "evidence": "Duplicate claim pattern detected for member MEM-0018, provider PRV-048, date 2024-09-12, diagnosis K02. Matching claim(s): CLM-01818."
+          "evidence": "Duplicate claim pattern detected for member MEM-0018, provider PRV-048, date 2024-09-12, diagnosis K02. Matching claim(s): CLM-01812."
         }
       ]
     },
@@ -222,7 +222,7 @@
         {
           "rule": "duplicate_claim",
           "severity": 5,
-          "evidence": "Duplicate claim pattern detected for member MEM-0019, provider PRV-049, date 2024-01-03, diagnosis S83. Matching claim(s): CLM-01819."
+          "evidence": "Duplicate claim pattern detected for member MEM-0019, provider PRV-049, date 2024-01-03, diagnosis S83. Matching claim(s): CLM-01813."
         }
       ]
     },
@@ -233,7 +233,7 @@
         {
           "rule": "duplicate_claim",
           "severity": 5,
-          "evidence": "Duplicate claim pattern detected for member MEM-0020, provider PRV-050, date 2024-09-12, diagnosis E11. Matching claim(s): CLM-01820."
+          "evidence": "Duplicate claim pattern detected for member MEM-0020, provider PRV-050, date 2024-09-12, diagnosis E11. Matching claim(s): CLM-01814."
         }
       ]
     },
@@ -244,7 +244,7 @@
         {
           "rule": "duplicate_claim",
           "severity": 5,
-          "evidence": "Duplicate claim pattern detected for member MEM-0021, provider PRV-046, date 2024-01-12, diagnosis K02. Matching claim(s): CLM-01821."
+          "evidence": "Duplicate claim pattern detected for member MEM-0021, provider PRV-046, date 2024-01-12, diagnosis K02. Matching claim(s): CLM-01815."
         }
       ]
     },
@@ -255,7 +255,7 @@
         {
           "rule": "duplicate_claim",
           "severity": 5,
-          "evidence": "Duplicate claim pattern detected for member MEM-0022, provider PRV-047, date 2024-09-19, diagnosis E11. Matching claim(s): CLM-01822."
+          "evidence": "Duplicate claim pattern detected for member MEM-0022, provider PRV-047, date 2024-09-19, diagnosis E11. Matching claim(s): CLM-01816."
         }
       ]
     },
@@ -266,7 +266,7 @@
         {
           "rule": "duplicate_claim",
           "severity": 5,
-          "evidence": "Duplicate claim pattern detected for member MEM-0023, provider PRV-048, date 2024-07-15, diagnosis E11. Matching claim(s): CLM-01823."
+          "evidence": "Duplicate claim pattern detected for member MEM-0023, provider PRV-048, date 2024-07-15, diagnosis E11. Matching claim(s): CLM-01817."
         }
       ]
     },
@@ -277,7 +277,7 @@
         {
           "rule": "duplicate_claim",
           "severity": 5,
-          "evidence": "Duplicate claim pattern detected for member MEM-0024, provider PRV-049, date 2024-07-15, diagnosis H52. Matching claim(s): CLM-01824."
+          "evidence": "Duplicate claim pattern detected for member MEM-0024, provider PRV-049, date 2024-07-15, diagnosis H52. Matching claim(s): CLM-01818."
         }
       ]
     },
@@ -288,7 +288,7 @@
         {
           "rule": "duplicate_claim",
           "severity": 5,
-          "evidence": "Duplicate claim pattern detected for member MEM-0025, provider PRV-050, date 2024-08-08, diagnosis I10. Matching claim(s): CLM-01825."
+          "evidence": "Duplicate claim pattern detected for member MEM-0025, provider PRV-050, date 2024-08-08, diagnosis I10. Matching claim(s): CLM-01819."
         },
         {
           "rule": "unbundling",
@@ -304,7 +304,7 @@
         {
           "rule": "duplicate_claim",
           "severity": 5,
-          "evidence": "Duplicate claim pattern detected for member MEM-0026, provider PRV-046, date 2024-11-25, diagnosis M23. Matching claim(s): CLM-01826."
+          "evidence": "Duplicate claim pattern detected for member MEM-0026, provider PRV-046, date 2024-11-25, diagnosis M23. Matching claim(s): CLM-01820."
         }
       ]
     },
@@ -315,7 +315,7 @@
         {
           "rule": "duplicate_claim",
           "severity": 5,
-          "evidence": "Duplicate claim pattern detected for member MEM-0027, provider PRV-047, date 2024-11-21, diagnosis K04. Matching claim(s): CLM-01827."
+          "evidence": "Duplicate claim pattern detected for member MEM-0027, provider PRV-047, date 2024-11-21, diagnosis K04. Matching claim(s): CLM-01821."
         }
       ]
     },
@@ -326,7 +326,7 @@
         {
           "rule": "duplicate_claim",
           "severity": 5,
-          "evidence": "Duplicate claim pattern detected for member MEM-0028, provider PRV-048, date 2024-06-05, diagnosis J20. Matching claim(s): CLM-01828."
+          "evidence": "Duplicate claim pattern detected for member MEM-0028, provider PRV-048, date 2024-06-05, diagnosis J20. Matching claim(s): CLM-01822."
         }
       ]
     },
@@ -337,7 +337,7 @@
         {
           "rule": "duplicate_claim",
           "severity": 5,
-          "evidence": "Duplicate claim pattern detected for member MEM-0029, provider PRV-049, date 2024-11-22, diagnosis K04. Matching claim(s): CLM-01829."
+          "evidence": "Duplicate claim pattern detected for member MEM-0029, provider PRV-049, date 2024-11-22, diagnosis K04. Matching claim(s): CLM-01823."
         }
       ]
     },
@@ -348,12 +348,12 @@
         {
           "rule": "duplicate_claim",
           "severity": 5,
-          "evidence": "Duplicate claim pattern detected for member MEM-0030, provider PRV-050, date 2024-09-25, diagnosis K35. Matching claim(s): CLM-01830."
+          "evidence": "Duplicate claim pattern detected for member MEM-0030, provider PRV-050, date 2024-09-25, diagnosis K35. Matching claim(s): CLM-01824."
         }
       ]
     },
     {
-      "claim_id": "CLM-01801",
+      "claim_id": "CLM-01795",
       "risk_score": 100,
       "flags": [
         {
@@ -369,7 +369,7 @@
       ]
     },
     {
-      "claim_id": "CLM-01802",
+      "claim_id": "CLM-01796",
       "risk_score": 100,
       "flags": [
         {
@@ -380,7 +380,7 @@
       ]
     },
     {
-      "claim_id": "CLM-01803",
+      "claim_id": "CLM-01797",
       "risk_score": 100,
       "flags": [
         {
@@ -391,7 +391,7 @@
       ]
     },
     {
-      "claim_id": "CLM-01804",
+      "claim_id": "CLM-01798",
       "risk_score": 100,
       "flags": [
         {
@@ -402,7 +402,7 @@
       ]
     },
     {
-      "claim_id": "CLM-01805",
+      "claim_id": "CLM-01799",
       "risk_score": 100,
       "flags": [
         {
@@ -418,7 +418,7 @@
       ]
     },
     {
-      "claim_id": "CLM-01806",
+      "claim_id": "CLM-01800",
       "risk_score": 100,
       "flags": [
         {
@@ -429,7 +429,7 @@
       ]
     },
     {
-      "claim_id": "CLM-01807",
+      "claim_id": "CLM-01801",
       "risk_score": 100,
       "flags": [
         {
@@ -440,7 +440,7 @@
       ]
     },
     {
-      "claim_id": "CLM-01808",
+      "claim_id": "CLM-01802",
       "risk_score": 100,
       "flags": [
         {
@@ -451,7 +451,7 @@
       ]
     },
     {
-      "claim_id": "CLM-01809",
+      "claim_id": "CLM-01803",
       "risk_score": 100,
       "flags": [
         {
@@ -462,7 +462,7 @@
       ]
     },
     {
-      "claim_id": "CLM-01810",
+      "claim_id": "CLM-01804",
       "risk_score": 100,
       "flags": [
         {
@@ -473,7 +473,7 @@
       ]
     },
     {
-      "claim_id": "CLM-01811",
+      "claim_id": "CLM-01805",
       "risk_score": 100,
       "flags": [
         {
@@ -484,7 +484,7 @@
       ]
     },
     {
-      "claim_id": "CLM-01812",
+      "claim_id": "CLM-01806",
       "risk_score": 100,
       "flags": [
         {
@@ -495,7 +495,7 @@
       ]
     },
     {
-      "claim_id": "CLM-01813",
+      "claim_id": "CLM-01807",
       "risk_score": 100,
       "flags": [
         {
@@ -506,7 +506,7 @@
       ]
     },
     {
-      "claim_id": "CLM-01814",
+      "claim_id": "CLM-01808",
       "risk_score": 100,
       "flags": [
         {
@@ -522,7 +522,7 @@
       ]
     },
     {
-      "claim_id": "CLM-01815",
+      "claim_id": "CLM-01809",
       "risk_score": 100,
       "flags": [
         {
@@ -533,7 +533,7 @@
       ]
     },
     {
-      "claim_id": "CLM-01816",
+      "claim_id": "CLM-01810",
       "risk_score": 100,
       "flags": [
         {
@@ -544,7 +544,7 @@
       ]
     },
     {
-      "claim_id": "CLM-01817",
+      "claim_id": "CLM-01811",
       "risk_score": 100,
       "flags": [
         {
@@ -555,7 +555,7 @@
       ]
     },
     {
-      "claim_id": "CLM-01818",
+      "claim_id": "CLM-01812",
       "risk_score": 100,
       "flags": [
         {
@@ -566,7 +566,7 @@
       ]
     },
     {
-      "claim_id": "CLM-01819",
+      "claim_id": "CLM-01813",
       "risk_score": 100,
       "flags": [
         {
@@ -577,7 +577,7 @@
       ]
     },
     {
-      "claim_id": "CLM-01820",
+      "claim_id": "CLM-01814",
       "risk_score": 100,
       "flags": [
         {
@@ -588,7 +588,7 @@
       ]
     },
     {
-      "claim_id": "CLM-01821",
+      "claim_id": "CLM-01815",
       "risk_score": 100,
       "flags": [
         {
@@ -599,7 +599,7 @@
       ]
     },
     {
-      "claim_id": "CLM-01822",
+      "claim_id": "CLM-01816",
       "risk_score": 100,
       "flags": [
         {
@@ -610,7 +610,7 @@
       ]
     },
     {
-      "claim_id": "CLM-01823",
+      "claim_id": "CLM-01817",
       "risk_score": 100,
       "flags": [
         {
@@ -621,7 +621,7 @@
       ]
     },
     {
-      "claim_id": "CLM-01824",
+      "claim_id": "CLM-01818",
       "risk_score": 100,
       "flags": [
         {
@@ -632,7 +632,7 @@
       ]
     },
     {
-      "claim_id": "CLM-01825",
+      "claim_id": "CLM-01819",
       "risk_score": 100,
       "flags": [
         {
@@ -648,7 +648,7 @@
       ]
     },
     {
-      "claim_id": "CLM-01826",
+      "claim_id": "CLM-01820",
       "risk_score": 100,
       "flags": [
         {
@@ -659,7 +659,7 @@
       ]
     },
     {
-      "claim_id": "CLM-01827",
+      "claim_id": "CLM-01821",
       "risk_score": 100,
       "flags": [
         {
@@ -670,7 +670,7 @@
       ]
     },
     {
-      "claim_id": "CLM-01828",
+      "claim_id": "CLM-01822",
       "risk_score": 100,
       "flags": [
         {
@@ -681,7 +681,7 @@
       ]
     },
     {
-      "claim_id": "CLM-01829",
+      "claim_id": "CLM-01823",
       "risk_score": 100,
       "flags": [
         {
@@ -692,7 +692,7 @@
       ]
     },
     {
-      "claim_id": "CLM-01830",
+      "claim_id": "CLM-01824",
       "risk_score": 100,
       "flags": [
         {
@@ -703,34 +703,113 @@
       ]
     },
     {
-      "claim_id": "CLM-01833",
+      "claim_id": "CLM-01885",
       "risk_score": 100,
       "flags": [
         {
-          "rule": "rapid_resubmission",
+          "rule": "unbundling",
           "severity": 3,
-          "evidence": "Rapid re-submission detected for member MEM-0053 and diagnosis M23. Claim CLM-01833 was submitted 6.0 day(s) from claim CLM-00053."
+          "evidence": "Possible unbundling detected. Claim includes individual procedures PROC-ANESTHESIA, PROC-INCISION, PROC-APPENDIX that should be billed as bundled code BUNDLE-APPENDECTOMY."
         },
         {
-          "rule": "upcoding",
+          "rule": "diagnosis_procedure_mismatch",
           "severity": 4,
-          "evidence": "Submitted amount 47469 for procedure BUNDLE-KNEE-SURGERY is 2.41 standard deviations above the mean of 34782. Standard deviation: 5263."
+          "evidence": "Diagnosis-procedure mismatch detected. Diagnosis K35 is not clinically associated with procedure(s): PROC-INCISION. Valid procedure(s): PROC-APPENDIX, PROC-ANESTHESIA, BUNDLE-APPENDECTOMY."
         }
       ]
     },
     {
-      "claim_id": "CLM-01841",
+      "claim_id": "CLM-01886",
       "risk_score": 100,
       "flags": [
         {
-          "rule": "rapid_resubmission",
+          "rule": "unbundling",
           "severity": 3,
-          "evidence": "Rapid re-submission detected for member MEM-0061 and diagnosis O80. Claim CLM-01841 was submitted 4.0 day(s) from claim CLM-00061."
+          "evidence": "Possible unbundling detected. Claim includes individual procedures PROC-ANESTHESIA, PROC-ARTHROSCOPY, PROC-SUTURE that should be billed as bundled code BUNDLE-KNEE-SURGERY."
         },
+        {
+          "rule": "diagnosis_procedure_mismatch",
+          "severity": 4,
+          "evidence": "Diagnosis-procedure mismatch detected. Diagnosis M23 is not clinically associated with procedure(s): PROC-ANESTHESIA, PROC-SUTURE. Valid procedure(s): PROC-ARTHROSCOPY, PROC-MRI, BUNDLE-KNEE-SURGERY."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-01887",
+      "risk_score": 100,
+      "flags": [
         {
           "rule": "upcoding",
           "severity": 4,
-          "evidence": "Submitted amount 42798 for procedure BUNDLE-MATERNITY is 2.04 standard deviations above the mean of 31613. Standard deviation: 5481."
+          "evidence": "Submitted amount 31230 for procedure PROC-XRAY is 6.34 standard deviations above the mean of 4747. Standard deviation: 4177."
+        },
+        {
+          "rule": "unbundling",
+          "severity": 3,
+          "evidence": "Possible unbundling detected. Claim includes individual procedures PROC-XRAY, PROC-ROOT-CANAL, PROC-FILLING that should be billed as bundled code BUNDLE-DENTAL-ROOT."
+        },
+        {
+          "rule": "diagnosis_procedure_mismatch",
+          "severity": 4,
+          "evidence": "Diagnosis-procedure mismatch detected. Diagnosis K04 is not clinically associated with procedure(s): PROC-FILLING. Valid procedure(s): PROC-ROOT-CANAL, PROC-XRAY, BUNDLE-DENTAL-ROOT."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-01888",
+      "risk_score": 100,
+      "flags": [
+        {
+          "rule": "upcoding",
+          "severity": 4,
+          "evidence": "Submitted amount 39493 for procedure PROC-CONSULT is 9.17 standard deviations above the mean of 4806. Standard deviation: 3784."
+        },
+        {
+          "rule": "unbundling",
+          "severity": 3,
+          "evidence": "Possible unbundling detected. Claim includes individual procedures PROC-ECG, PROC-BLOOD, PROC-CONSULT that should be billed as bundled code BUNDLE-CARDIAC-CHECK."
+        },
+        {
+          "rule": "diagnosis_procedure_mismatch",
+          "severity": 4,
+          "evidence": "Diagnosis-procedure mismatch detected. Diagnosis K35 is not clinically associated with procedure(s): PROC-ECG, PROC-BLOOD, PROC-CONSULT. Valid procedure(s): PROC-APPENDIX, PROC-ANESTHESIA, BUNDLE-APPENDECTOMY."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-01889",
+      "risk_score": 100,
+      "flags": [
+        {
+          "rule": "upcoding",
+          "severity": 4,
+          "evidence": "Submitted amount 36511 for procedure PROC-CONSULT is 8.38 standard deviations above the mean of 4806. Standard deviation: 3784."
+        },
+        {
+          "rule": "unbundling",
+          "severity": 3,
+          "evidence": "Possible unbundling detected. Claim includes individual procedures PROC-ULTRASOUND, PROC-BLOOD, PROC-CONSULT that should be billed as bundled code BUNDLE-MATERNITY."
+        },
+        {
+          "rule": "diagnosis_procedure_mismatch",
+          "severity": 4,
+          "evidence": "Diagnosis-procedure mismatch detected. Diagnosis O80 is not clinically associated with procedure(s): PROC-BLOOD. Valid procedure(s): PROC-ULTRASOUND, PROC-CONSULT, BUNDLE-MATERNITY."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-01890",
+      "risk_score": 100,
+      "flags": [
+        {
+          "rule": "unbundling",
+          "severity": 3,
+          "evidence": "Possible unbundling detected. Claim includes individual procedures PROC-ANESTHESIA, PROC-INCISION, PROC-APPENDIX that should be billed as bundled code BUNDLE-APPENDECTOMY."
+        },
+        {
+          "rule": "diagnosis_procedure_mismatch",
+          "severity": 4,
+          "evidence": "Diagnosis-procedure mismatch detected. Diagnosis K35 is not clinically associated with procedure(s): PROC-INCISION. Valid procedure(s): PROC-APPENDIX, PROC-ANESTHESIA, BUNDLE-APPENDECTOMY."
         }
       ]
     },
@@ -741,12 +820,12 @@
         {
           "rule": "unbundling",
           "severity": 3,
-          "evidence": "Possible unbundling detected. Claim includes individual procedures PROC-ANESTHESIA, PROC-INCISION, PROC-APPENDIX that should be billed as bundled code BUNDLE-APPENDECTOMY."
+          "evidence": "Possible unbundling detected. Claim includes individual procedures PROC-ANESTHESIA, PROC-ARTHROSCOPY, PROC-SUTURE that should be billed as bundled code BUNDLE-KNEE-SURGERY."
         },
         {
           "rule": "diagnosis_procedure_mismatch",
           "severity": 4,
-          "evidence": "Diagnosis-procedure mismatch detected. Diagnosis K35 is not clinically associated with procedure(s): PROC-INCISION. Valid procedure(s): PROC-APPENDIX, PROC-ANESTHESIA, BUNDLE-APPENDECTOMY."
+          "evidence": "Diagnosis-procedure mismatch detected. Diagnosis M23 is not clinically associated with procedure(s): PROC-ANESTHESIA, PROC-SUTURE. Valid procedure(s): PROC-ARTHROSCOPY, PROC-MRI, BUNDLE-KNEE-SURGERY."
         }
       ]
     },
@@ -757,17 +836,17 @@
         {
           "rule": "upcoding",
           "severity": 4,
-          "evidence": "Submitted amount 40654 for procedure PROC-ARTHROSCOPY is 2.50 standard deviations above the mean of 21531. Standard deviation: 7637."
+          "evidence": "Submitted amount 40654 for procedure PROC-XRAY is 8.60 standard deviations above the mean of 4747. Standard deviation: 4177."
         },
         {
           "rule": "unbundling",
           "severity": 3,
-          "evidence": "Possible unbundling detected. Claim includes individual procedures PROC-ANESTHESIA, PROC-ARTHROSCOPY, PROC-SUTURE that should be billed as bundled code BUNDLE-KNEE-SURGERY."
+          "evidence": "Possible unbundling detected. Claim includes individual procedures PROC-XRAY, PROC-ROOT-CANAL, PROC-FILLING that should be billed as bundled code BUNDLE-DENTAL-ROOT."
         },
         {
           "rule": "diagnosis_procedure_mismatch",
           "severity": 4,
-          "evidence": "Diagnosis-procedure mismatch detected. Diagnosis M23 is not clinically associated with procedure(s): PROC-ANESTHESIA, PROC-SUTURE. Valid procedure(s): PROC-ARTHROSCOPY, PROC-MRI, BUNDLE-KNEE-SURGERY."
+          "evidence": "Diagnosis-procedure mismatch detected. Diagnosis K04 is not clinically associated with procedure(s): PROC-FILLING. Valid procedure(s): PROC-ROOT-CANAL, PROC-XRAY, BUNDLE-DENTAL-ROOT."
         }
       ]
     },
@@ -778,17 +857,17 @@
         {
           "rule": "upcoding",
           "severity": 4,
-          "evidence": "Submitted amount 28911 for procedure PROC-XRAY is 5.97 standard deviations above the mean of 4726. Standard deviation: 4052."
+          "evidence": "Submitted amount 28911 for procedure PROC-CONSULT is 6.37 standard deviations above the mean of 4806. Standard deviation: 3784."
         },
         {
           "rule": "unbundling",
           "severity": 3,
-          "evidence": "Possible unbundling detected. Claim includes individual procedures PROC-XRAY, PROC-ROOT-CANAL, PROC-FILLING that should be billed as bundled code BUNDLE-DENTAL-ROOT."
+          "evidence": "Possible unbundling detected. Claim includes individual procedures PROC-ECG, PROC-BLOOD, PROC-CONSULT that should be billed as bundled code BUNDLE-CARDIAC-CHECK."
         },
         {
           "rule": "diagnosis_procedure_mismatch",
           "severity": 4,
-          "evidence": "Diagnosis-procedure mismatch detected. Diagnosis K04 is not clinically associated with procedure(s): PROC-FILLING. Valid procedure(s): PROC-ROOT-CANAL, PROC-XRAY, BUNDLE-DENTAL-ROOT."
+          "evidence": "Diagnosis-procedure mismatch detected. Diagnosis K35 is not clinically associated with procedure(s): PROC-ECG, PROC-BLOOD, PROC-CONSULT. Valid procedure(s): PROC-APPENDIX, PROC-ANESTHESIA, BUNDLE-APPENDECTOMY."
         }
       ]
     },
@@ -799,28 +878,7 @@
         {
           "rule": "upcoding",
           "severity": 4,
-          "evidence": "Submitted amount 34835 for procedure PROC-CONSULT is 8.62 standard deviations above the mean of 4748. Standard deviation: 3492."
-        },
-        {
-          "rule": "unbundling",
-          "severity": 3,
-          "evidence": "Possible unbundling detected. Claim includes individual procedures PROC-ECG, PROC-BLOOD, PROC-CONSULT that should be billed as bundled code BUNDLE-CARDIAC-CHECK."
-        },
-        {
-          "rule": "diagnosis_procedure_mismatch",
-          "severity": 4,
-          "evidence": "Diagnosis-procedure mismatch detected. Diagnosis K35 is not clinically associated with procedure(s): PROC-ECG, PROC-BLOOD, PROC-CONSULT. Valid procedure(s): PROC-APPENDIX, PROC-ANESTHESIA, BUNDLE-APPENDECTOMY."
-        }
-      ]
-    },
-    {
-      "claim_id": "CLM-01895",
-      "risk_score": 100,
-      "flags": [
-        {
-          "rule": "upcoding",
-          "severity": 4,
-          "evidence": "Submitted amount 26063 for procedure PROC-CONSULT is 6.10 standard deviations above the mean of 4748. Standard deviation: 3492."
+          "evidence": "Submitted amount 34835 for procedure PROC-CONSULT is 7.94 standard deviations above the mean of 4806. Standard deviation: 3784."
         },
         {
           "rule": "unbundling",
@@ -831,6 +889,22 @@
           "rule": "diagnosis_procedure_mismatch",
           "severity": 4,
           "evidence": "Diagnosis-procedure mismatch detected. Diagnosis O80 is not clinically associated with procedure(s): PROC-BLOOD. Valid procedure(s): PROC-ULTRASOUND, PROC-CONSULT, BUNDLE-MATERNITY."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-01895",
+      "risk_score": 100,
+      "flags": [
+        {
+          "rule": "unbundling",
+          "severity": 3,
+          "evidence": "Possible unbundling detected. Claim includes individual procedures PROC-ANESTHESIA, PROC-INCISION, PROC-APPENDIX that should be billed as bundled code BUNDLE-APPENDECTOMY."
+        },
+        {
+          "rule": "diagnosis_procedure_mismatch",
+          "severity": 4,
+          "evidence": "Diagnosis-procedure mismatch detected. Diagnosis K35 is not clinically associated with procedure(s): PROC-INCISION. Valid procedure(s): PROC-APPENDIX, PROC-ANESTHESIA, BUNDLE-APPENDECTOMY."
         }
       ]
     },
@@ -841,12 +915,12 @@
         {
           "rule": "unbundling",
           "severity": 3,
-          "evidence": "Possible unbundling detected. Claim includes individual procedures PROC-ANESTHESIA, PROC-INCISION, PROC-APPENDIX that should be billed as bundled code BUNDLE-APPENDECTOMY."
+          "evidence": "Possible unbundling detected. Claim includes individual procedures PROC-ANESTHESIA, PROC-ARTHROSCOPY, PROC-SUTURE that should be billed as bundled code BUNDLE-KNEE-SURGERY."
         },
         {
           "rule": "diagnosis_procedure_mismatch",
           "severity": 4,
-          "evidence": "Diagnosis-procedure mismatch detected. Diagnosis K35 is not clinically associated with procedure(s): PROC-INCISION. Valid procedure(s): PROC-APPENDIX, PROC-ANESTHESIA, BUNDLE-APPENDECTOMY."
+          "evidence": "Diagnosis-procedure mismatch detected. Diagnosis M23 is not clinically associated with procedure(s): PROC-ANESTHESIA, PROC-SUTURE. Valid procedure(s): PROC-ARTHROSCOPY, PROC-MRI, BUNDLE-KNEE-SURGERY."
         }
       ]
     },
@@ -855,14 +929,19 @@
       "risk_score": 100,
       "flags": [
         {
+          "rule": "upcoding",
+          "severity": 4,
+          "evidence": "Submitted amount 21997 for procedure PROC-XRAY is 4.13 standard deviations above the mean of 4747. Standard deviation: 4177."
+        },
+        {
           "rule": "unbundling",
           "severity": 3,
-          "evidence": "Possible unbundling detected. Claim includes individual procedures PROC-ANESTHESIA, PROC-ARTHROSCOPY, PROC-SUTURE that should be billed as bundled code BUNDLE-KNEE-SURGERY."
+          "evidence": "Possible unbundling detected. Claim includes individual procedures PROC-XRAY, PROC-ROOT-CANAL, PROC-FILLING that should be billed as bundled code BUNDLE-DENTAL-ROOT."
         },
         {
           "rule": "diagnosis_procedure_mismatch",
           "severity": 4,
-          "evidence": "Diagnosis-procedure mismatch detected. Diagnosis M23 is not clinically associated with procedure(s): PROC-ANESTHESIA, PROC-SUTURE. Valid procedure(s): PROC-ARTHROSCOPY, PROC-MRI, BUNDLE-KNEE-SURGERY."
+          "evidence": "Diagnosis-procedure mismatch detected. Diagnosis K04 is not clinically associated with procedure(s): PROC-FILLING. Valid procedure(s): PROC-ROOT-CANAL, PROC-XRAY, BUNDLE-DENTAL-ROOT."
         }
       ]
     },
@@ -873,17 +952,17 @@
         {
           "rule": "upcoding",
           "severity": 4,
-          "evidence": "Submitted amount 26127 for procedure PROC-XRAY is 5.28 standard deviations above the mean of 4726. Standard deviation: 4052."
+          "evidence": "Submitted amount 26127 for procedure PROC-CONSULT is 5.63 standard deviations above the mean of 4806. Standard deviation: 3784."
         },
         {
           "rule": "unbundling",
           "severity": 3,
-          "evidence": "Possible unbundling detected. Claim includes individual procedures PROC-XRAY, PROC-ROOT-CANAL, PROC-FILLING that should be billed as bundled code BUNDLE-DENTAL-ROOT."
+          "evidence": "Possible unbundling detected. Claim includes individual procedures PROC-ECG, PROC-BLOOD, PROC-CONSULT that should be billed as bundled code BUNDLE-CARDIAC-CHECK."
         },
         {
           "rule": "diagnosis_procedure_mismatch",
           "severity": 4,
-          "evidence": "Diagnosis-procedure mismatch detected. Diagnosis K04 is not clinically associated with procedure(s): PROC-FILLING. Valid procedure(s): PROC-ROOT-CANAL, PROC-XRAY, BUNDLE-DENTAL-ROOT."
+          "evidence": "Diagnosis-procedure mismatch detected. Diagnosis K35 is not clinically associated with procedure(s): PROC-ECG, PROC-BLOOD, PROC-CONSULT. Valid procedure(s): PROC-APPENDIX, PROC-ANESTHESIA, BUNDLE-APPENDECTOMY."
         }
       ]
     },
@@ -894,28 +973,7 @@
         {
           "rule": "upcoding",
           "severity": 4,
-          "evidence": "Submitted amount 37996 for procedure PROC-CONSULT is 9.52 standard deviations above the mean of 4748. Standard deviation: 3492."
-        },
-        {
-          "rule": "unbundling",
-          "severity": 3,
-          "evidence": "Possible unbundling detected. Claim includes individual procedures PROC-ECG, PROC-BLOOD, PROC-CONSULT that should be billed as bundled code BUNDLE-CARDIAC-CHECK."
-        },
-        {
-          "rule": "diagnosis_procedure_mismatch",
-          "severity": 4,
-          "evidence": "Diagnosis-procedure mismatch detected. Diagnosis K35 is not clinically associated with procedure(s): PROC-ECG, PROC-BLOOD, PROC-CONSULT. Valid procedure(s): PROC-APPENDIX, PROC-ANESTHESIA, BUNDLE-APPENDECTOMY."
-        }
-      ]
-    },
-    {
-      "claim_id": "CLM-01900",
-      "risk_score": 100,
-      "flags": [
-        {
-          "rule": "upcoding",
-          "severity": 4,
-          "evidence": "Submitted amount 13559 for procedure PROC-CONSULT is 2.52 standard deviations above the mean of 4748. Standard deviation: 3492."
+          "evidence": "Submitted amount 37996 for procedure PROC-CONSULT is 8.77 standard deviations above the mean of 4806. Standard deviation: 3784."
         },
         {
           "rule": "unbundling",
@@ -926,6 +984,22 @@
           "rule": "diagnosis_procedure_mismatch",
           "severity": 4,
           "evidence": "Diagnosis-procedure mismatch detected. Diagnosis O80 is not clinically associated with procedure(s): PROC-BLOOD. Valid procedure(s): PROC-ULTRASOUND, PROC-CONSULT, BUNDLE-MATERNITY."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-01900",
+      "risk_score": 100,
+      "flags": [
+        {
+          "rule": "unbundling",
+          "severity": 3,
+          "evidence": "Possible unbundling detected. Claim includes individual procedures PROC-ANESTHESIA, PROC-INCISION, PROC-APPENDIX that should be billed as bundled code BUNDLE-APPENDECTOMY."
+        },
+        {
+          "rule": "diagnosis_procedure_mismatch",
+          "severity": 4,
+          "evidence": "Diagnosis-procedure mismatch detected. Diagnosis K35 is not clinically associated with procedure(s): PROC-INCISION. Valid procedure(s): PROC-APPENDIX, PROC-ANESTHESIA, BUNDLE-APPENDECTOMY."
         }
       ]
     },
@@ -936,12 +1010,12 @@
         {
           "rule": "unbundling",
           "severity": 3,
-          "evidence": "Possible unbundling detected. Claim includes individual procedures PROC-ANESTHESIA, PROC-INCISION, PROC-APPENDIX that should be billed as bundled code BUNDLE-APPENDECTOMY."
+          "evidence": "Possible unbundling detected. Claim includes individual procedures PROC-ANESTHESIA, PROC-ARTHROSCOPY, PROC-SUTURE that should be billed as bundled code BUNDLE-KNEE-SURGERY."
         },
         {
           "rule": "diagnosis_procedure_mismatch",
           "severity": 4,
-          "evidence": "Diagnosis-procedure mismatch detected. Diagnosis K35 is not clinically associated with procedure(s): PROC-INCISION. Valid procedure(s): PROC-APPENDIX, PROC-ANESTHESIA, BUNDLE-APPENDECTOMY."
+          "evidence": "Diagnosis-procedure mismatch detected. Diagnosis M23 is not clinically associated with procedure(s): PROC-ANESTHESIA, PROC-SUTURE. Valid procedure(s): PROC-ARTHROSCOPY, PROC-MRI, BUNDLE-KNEE-SURGERY."
         }
       ]
     },
@@ -950,14 +1024,19 @@
       "risk_score": 100,
       "flags": [
         {
+          "rule": "upcoding",
+          "severity": 4,
+          "evidence": "Submitted amount 20658 for procedure PROC-XRAY is 3.81 standard deviations above the mean of 4747. Standard deviation: 4177."
+        },
+        {
           "rule": "unbundling",
           "severity": 3,
-          "evidence": "Possible unbundling detected. Claim includes individual procedures PROC-ANESTHESIA, PROC-ARTHROSCOPY, PROC-SUTURE that should be billed as bundled code BUNDLE-KNEE-SURGERY."
+          "evidence": "Possible unbundling detected. Claim includes individual procedures PROC-XRAY, PROC-ROOT-CANAL, PROC-FILLING that should be billed as bundled code BUNDLE-DENTAL-ROOT."
         },
         {
           "rule": "diagnosis_procedure_mismatch",
           "severity": 4,
-          "evidence": "Diagnosis-procedure mismatch detected. Diagnosis M23 is not clinically associated with procedure(s): PROC-ANESTHESIA, PROC-SUTURE. Valid procedure(s): PROC-ARTHROSCOPY, PROC-MRI, BUNDLE-KNEE-SURGERY."
+          "evidence": "Diagnosis-procedure mismatch detected. Diagnosis K04 is not clinically associated with procedure(s): PROC-FILLING. Valid procedure(s): PROC-ROOT-CANAL, PROC-XRAY, BUNDLE-DENTAL-ROOT."
         }
       ]
     },
@@ -968,17 +1047,17 @@
         {
           "rule": "upcoding",
           "severity": 4,
-          "evidence": "Submitted amount 16194 for procedure PROC-XRAY is 2.83 standard deviations above the mean of 4726. Standard deviation: 4052."
+          "evidence": "Submitted amount 16194 for procedure PROC-CONSULT is 3.01 standard deviations above the mean of 4806. Standard deviation: 3784."
         },
         {
           "rule": "unbundling",
           "severity": 3,
-          "evidence": "Possible unbundling detected. Claim includes individual procedures PROC-XRAY, PROC-ROOT-CANAL, PROC-FILLING that should be billed as bundled code BUNDLE-DENTAL-ROOT."
+          "evidence": "Possible unbundling detected. Claim includes individual procedures PROC-ECG, PROC-BLOOD, PROC-CONSULT that should be billed as bundled code BUNDLE-CARDIAC-CHECK."
         },
         {
           "rule": "diagnosis_procedure_mismatch",
           "severity": 4,
-          "evidence": "Diagnosis-procedure mismatch detected. Diagnosis K04 is not clinically associated with procedure(s): PROC-FILLING. Valid procedure(s): PROC-ROOT-CANAL, PROC-XRAY, BUNDLE-DENTAL-ROOT."
+          "evidence": "Diagnosis-procedure mismatch detected. Diagnosis K35 is not clinically associated with procedure(s): PROC-ECG, PROC-BLOOD, PROC-CONSULT. Valid procedure(s): PROC-APPENDIX, PROC-ANESTHESIA, BUNDLE-APPENDECTOMY."
         }
       ]
     },
@@ -989,28 +1068,7 @@
         {
           "rule": "upcoding",
           "severity": 4,
-          "evidence": "Submitted amount 33823 for procedure PROC-CONSULT is 8.33 standard deviations above the mean of 4748. Standard deviation: 3492."
-        },
-        {
-          "rule": "unbundling",
-          "severity": 3,
-          "evidence": "Possible unbundling detected. Claim includes individual procedures PROC-ECG, PROC-BLOOD, PROC-CONSULT that should be billed as bundled code BUNDLE-CARDIAC-CHECK."
-        },
-        {
-          "rule": "diagnosis_procedure_mismatch",
-          "severity": 4,
-          "evidence": "Diagnosis-procedure mismatch detected. Diagnosis K35 is not clinically associated with procedure(s): PROC-ECG, PROC-BLOOD, PROC-CONSULT. Valid procedure(s): PROC-APPENDIX, PROC-ANESTHESIA, BUNDLE-APPENDECTOMY."
-        }
-      ]
-    },
-    {
-      "claim_id": "CLM-01905",
-      "risk_score": 100,
-      "flags": [
-        {
-          "rule": "upcoding",
-          "severity": 4,
-          "evidence": "Submitted amount 17662 for procedure PROC-CONSULT is 3.70 standard deviations above the mean of 4748. Standard deviation: 3492."
+          "evidence": "Submitted amount 33823 for procedure PROC-CONSULT is 7.67 standard deviations above the mean of 4806. Standard deviation: 3784."
         },
         {
           "rule": "unbundling",
@@ -1021,6 +1079,22 @@
           "rule": "diagnosis_procedure_mismatch",
           "severity": 4,
           "evidence": "Diagnosis-procedure mismatch detected. Diagnosis O80 is not clinically associated with procedure(s): PROC-BLOOD. Valid procedure(s): PROC-ULTRASOUND, PROC-CONSULT, BUNDLE-MATERNITY."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-01905",
+      "risk_score": 100,
+      "flags": [
+        {
+          "rule": "unbundling",
+          "severity": 3,
+          "evidence": "Possible unbundling detected. Claim includes individual procedures PROC-ANESTHESIA, PROC-INCISION, PROC-APPENDIX that should be billed as bundled code BUNDLE-APPENDECTOMY."
+        },
+        {
+          "rule": "diagnosis_procedure_mismatch",
+          "severity": 4,
+          "evidence": "Diagnosis-procedure mismatch detected. Diagnosis K35 is not clinically associated with procedure(s): PROC-INCISION. Valid procedure(s): PROC-APPENDIX, PROC-ANESTHESIA, BUNDLE-APPENDECTOMY."
         }
       ]
     },
@@ -1031,12 +1105,12 @@
         {
           "rule": "unbundling",
           "severity": 3,
-          "evidence": "Possible unbundling detected. Claim includes individual procedures PROC-ANESTHESIA, PROC-INCISION, PROC-APPENDIX that should be billed as bundled code BUNDLE-APPENDECTOMY."
+          "evidence": "Possible unbundling detected. Claim includes individual procedures PROC-ANESTHESIA, PROC-ARTHROSCOPY, PROC-SUTURE that should be billed as bundled code BUNDLE-KNEE-SURGERY."
         },
         {
           "rule": "diagnosis_procedure_mismatch",
           "severity": 4,
-          "evidence": "Diagnosis-procedure mismatch detected. Diagnosis K35 is not clinically associated with procedure(s): PROC-INCISION. Valid procedure(s): PROC-APPENDIX, PROC-ANESTHESIA, BUNDLE-APPENDECTOMY."
+          "evidence": "Diagnosis-procedure mismatch detected. Diagnosis M23 is not clinically associated with procedure(s): PROC-ANESTHESIA, PROC-SUTURE. Valid procedure(s): PROC-ARTHROSCOPY, PROC-MRI, BUNDLE-KNEE-SURGERY."
         }
       ]
     },
@@ -1045,14 +1119,19 @@
       "risk_score": 100,
       "flags": [
         {
+          "rule": "upcoding",
+          "severity": 4,
+          "evidence": "Submitted amount 23632 for procedure PROC-XRAY is 4.52 standard deviations above the mean of 4747. Standard deviation: 4177."
+        },
+        {
           "rule": "unbundling",
           "severity": 3,
-          "evidence": "Possible unbundling detected. Claim includes individual procedures PROC-ANESTHESIA, PROC-ARTHROSCOPY, PROC-SUTURE that should be billed as bundled code BUNDLE-KNEE-SURGERY."
+          "evidence": "Possible unbundling detected. Claim includes individual procedures PROC-XRAY, PROC-ROOT-CANAL, PROC-FILLING that should be billed as bundled code BUNDLE-DENTAL-ROOT."
         },
         {
           "rule": "diagnosis_procedure_mismatch",
           "severity": 4,
-          "evidence": "Diagnosis-procedure mismatch detected. Diagnosis M23 is not clinically associated with procedure(s): PROC-ANESTHESIA, PROC-SUTURE. Valid procedure(s): PROC-ARTHROSCOPY, PROC-MRI, BUNDLE-KNEE-SURGERY."
+          "evidence": "Diagnosis-procedure mismatch detected. Diagnosis K04 is not clinically associated with procedure(s): PROC-FILLING. Valid procedure(s): PROC-ROOT-CANAL, PROC-XRAY, BUNDLE-DENTAL-ROOT."
         }
       ]
     },
@@ -1063,17 +1142,17 @@
         {
           "rule": "upcoding",
           "severity": 4,
-          "evidence": "Submitted amount 21135 for procedure PROC-XRAY is 4.05 standard deviations above the mean of 4726. Standard deviation: 4052."
+          "evidence": "Submitted amount 21135 for procedure PROC-CONSULT is 4.32 standard deviations above the mean of 4806. Standard deviation: 3784."
         },
         {
           "rule": "unbundling",
           "severity": 3,
-          "evidence": "Possible unbundling detected. Claim includes individual procedures PROC-XRAY, PROC-ROOT-CANAL, PROC-FILLING that should be billed as bundled code BUNDLE-DENTAL-ROOT."
+          "evidence": "Possible unbundling detected. Claim includes individual procedures PROC-ECG, PROC-BLOOD, PROC-CONSULT that should be billed as bundled code BUNDLE-CARDIAC-CHECK."
         },
         {
           "rule": "diagnosis_procedure_mismatch",
           "severity": 4,
-          "evidence": "Diagnosis-procedure mismatch detected. Diagnosis K04 is not clinically associated with procedure(s): PROC-FILLING. Valid procedure(s): PROC-ROOT-CANAL, PROC-XRAY, BUNDLE-DENTAL-ROOT."
+          "evidence": "Diagnosis-procedure mismatch detected. Diagnosis K35 is not clinically associated with procedure(s): PROC-ECG, PROC-BLOOD, PROC-CONSULT. Valid procedure(s): PROC-APPENDIX, PROC-ANESTHESIA, BUNDLE-APPENDECTOMY."
         }
       ]
     },
@@ -1084,17 +1163,17 @@
         {
           "rule": "upcoding",
           "severity": 4,
-          "evidence": "Submitted amount 14606 for procedure PROC-CONSULT is 2.82 standard deviations above the mean of 4748. Standard deviation: 3492."
+          "evidence": "Submitted amount 14606 for procedure PROC-CONSULT is 2.59 standard deviations above the mean of 4806. Standard deviation: 3784."
         },
         {
           "rule": "unbundling",
           "severity": 3,
-          "evidence": "Possible unbundling detected. Claim includes individual procedures PROC-ECG, PROC-BLOOD, PROC-CONSULT that should be billed as bundled code BUNDLE-CARDIAC-CHECK."
+          "evidence": "Possible unbundling detected. Claim includes individual procedures PROC-ULTRASOUND, PROC-BLOOD, PROC-CONSULT that should be billed as bundled code BUNDLE-MATERNITY."
         },
         {
           "rule": "diagnosis_procedure_mismatch",
           "severity": 4,
-          "evidence": "Diagnosis-procedure mismatch detected. Diagnosis K35 is not clinically associated with procedure(s): PROC-ECG, PROC-BLOOD, PROC-CONSULT. Valid procedure(s): PROC-APPENDIX, PROC-ANESTHESIA, BUNDLE-APPENDECTOMY."
+          "evidence": "Diagnosis-procedure mismatch detected. Diagnosis O80 is not clinically associated with procedure(s): PROC-BLOOD. Valid procedure(s): PROC-ULTRASOUND, PROC-CONSULT, BUNDLE-MATERNITY."
         }
       ]
     },
@@ -1103,19 +1182,9 @@
       "risk_score": 100,
       "flags": [
         {
-          "rule": "upcoding",
-          "severity": 4,
-          "evidence": "Submitted amount 28989 for procedure PROC-CONSULT is 6.94 standard deviations above the mean of 4748. Standard deviation: 3492."
-        },
-        {
-          "rule": "unbundling",
-          "severity": 3,
-          "evidence": "Possible unbundling detected. Claim includes individual procedures PROC-ULTRASOUND, PROC-BLOOD, PROC-CONSULT that should be billed as bundled code BUNDLE-MATERNITY."
-        },
-        {
-          "rule": "diagnosis_procedure_mismatch",
-          "severity": 4,
-          "evidence": "Diagnosis-procedure mismatch detected. Diagnosis O80 is not clinically associated with procedure(s): PROC-BLOOD. Valid procedure(s): PROC-ULTRASOUND, PROC-CONSULT, BUNDLE-MATERNITY."
+          "rule": "phantom_billing",
+          "severity": 5,
+          "evidence": "Provider PRV-001 submitted 31 claims on 2024-08-15, exceeding the phantom billing threshold of 30 claims per day."
         }
       ]
     },
@@ -1124,14 +1193,9 @@
       "risk_score": 100,
       "flags": [
         {
-          "rule": "unbundling",
-          "severity": 3,
-          "evidence": "Possible unbundling detected. Claim includes individual procedures PROC-ANESTHESIA, PROC-INCISION, PROC-APPENDIX that should be billed as bundled code BUNDLE-APPENDECTOMY."
-        },
-        {
-          "rule": "diagnosis_procedure_mismatch",
-          "severity": 4,
-          "evidence": "Diagnosis-procedure mismatch detected. Diagnosis K35 is not clinically associated with procedure(s): PROC-INCISION. Valid procedure(s): PROC-APPENDIX, PROC-ANESTHESIA, BUNDLE-APPENDECTOMY."
+          "rule": "phantom_billing",
+          "severity": 5,
+          "evidence": "Provider PRV-001 submitted 31 claims on 2024-08-15, exceeding the phantom billing threshold of 30 claims per day."
         }
       ]
     },
@@ -1140,14 +1204,9 @@
       "risk_score": 100,
       "flags": [
         {
-          "rule": "unbundling",
-          "severity": 3,
-          "evidence": "Possible unbundling detected. Claim includes individual procedures PROC-ANESTHESIA, PROC-ARTHROSCOPY, PROC-SUTURE that should be billed as bundled code BUNDLE-KNEE-SURGERY."
-        },
-        {
-          "rule": "diagnosis_procedure_mismatch",
-          "severity": 4,
-          "evidence": "Diagnosis-procedure mismatch detected. Diagnosis M23 is not clinically associated with procedure(s): PROC-ANESTHESIA, PROC-SUTURE. Valid procedure(s): PROC-ARTHROSCOPY, PROC-MRI, BUNDLE-KNEE-SURGERY."
+          "rule": "phantom_billing",
+          "severity": 5,
+          "evidence": "Provider PRV-001 submitted 31 claims on 2024-08-15, exceeding the phantom billing threshold of 30 claims per day."
         }
       ]
     },
@@ -1156,19 +1215,9 @@
       "risk_score": 100,
       "flags": [
         {
-          "rule": "upcoding",
-          "severity": 4,
-          "evidence": "Submitted amount 40286 for procedure PROC-XRAY is 8.78 standard deviations above the mean of 4726. Standard deviation: 4052."
-        },
-        {
-          "rule": "unbundling",
-          "severity": 3,
-          "evidence": "Possible unbundling detected. Claim includes individual procedures PROC-XRAY, PROC-ROOT-CANAL, PROC-FILLING that should be billed as bundled code BUNDLE-DENTAL-ROOT."
-        },
-        {
-          "rule": "diagnosis_procedure_mismatch",
-          "severity": 4,
-          "evidence": "Diagnosis-procedure mismatch detected. Diagnosis K04 is not clinically associated with procedure(s): PROC-FILLING. Valid procedure(s): PROC-ROOT-CANAL, PROC-XRAY, BUNDLE-DENTAL-ROOT."
+          "rule": "phantom_billing",
+          "severity": 5,
+          "evidence": "Provider PRV-001 submitted 31 claims on 2024-08-15, exceeding the phantom billing threshold of 30 claims per day."
         }
       ]
     },
@@ -1177,19 +1226,9 @@
       "risk_score": 100,
       "flags": [
         {
-          "rule": "upcoding",
-          "severity": 4,
-          "evidence": "Submitted amount 34988 for procedure PROC-CONSULT is 8.66 standard deviations above the mean of 4748. Standard deviation: 3492."
-        },
-        {
-          "rule": "unbundling",
-          "severity": 3,
-          "evidence": "Possible unbundling detected. Claim includes individual procedures PROC-ECG, PROC-BLOOD, PROC-CONSULT that should be billed as bundled code BUNDLE-CARDIAC-CHECK."
-        },
-        {
-          "rule": "diagnosis_procedure_mismatch",
-          "severity": 4,
-          "evidence": "Diagnosis-procedure mismatch detected. Diagnosis K35 is not clinically associated with procedure(s): PROC-ECG, PROC-BLOOD, PROC-CONSULT. Valid procedure(s): PROC-APPENDIX, PROC-ANESTHESIA, BUNDLE-APPENDECTOMY."
+          "rule": "phantom_billing",
+          "severity": 5,
+          "evidence": "Provider PRV-001 submitted 31 claims on 2024-08-15, exceeding the phantom billing threshold of 30 claims per day."
         }
       ]
     },
@@ -1198,19 +1237,14 @@
       "risk_score": 100,
       "flags": [
         {
-          "rule": "upcoding",
-          "severity": 4,
-          "evidence": "Submitted amount 17338 for procedure PROC-CONSULT is 3.61 standard deviations above the mean of 4748. Standard deviation: 3492."
-        },
-        {
           "rule": "unbundling",
           "severity": 3,
-          "evidence": "Possible unbundling detected. Claim includes individual procedures PROC-ULTRASOUND, PROC-BLOOD, PROC-CONSULT that should be billed as bundled code BUNDLE-MATERNITY."
+          "evidence": "Possible unbundling detected. Claim includes individual procedures PROC-ECG, PROC-BLOOD, PROC-CONSULT that should be billed as bundled code BUNDLE-CARDIAC-CHECK."
         },
         {
-          "rule": "diagnosis_procedure_mismatch",
-          "severity": 4,
-          "evidence": "Diagnosis-procedure mismatch detected. Diagnosis O80 is not clinically associated with procedure(s): PROC-BLOOD. Valid procedure(s): PROC-ULTRASOUND, PROC-CONSULT, BUNDLE-MATERNITY."
+          "rule": "phantom_billing",
+          "severity": 5,
+          "evidence": "Provider PRV-001 submitted 31 claims on 2024-08-15, exceeding the phantom billing threshold of 30 claims per day."
         }
       ]
     },
@@ -1345,11 +1379,6 @@
       "risk_score": 100,
       "flags": [
         {
-          "rule": "unbundling",
-          "severity": 3,
-          "evidence": "Possible unbundling detected. Claim includes individual procedures PROC-ECG, PROC-BLOOD, PROC-CONSULT that should be billed as bundled code BUNDLE-CARDIAC-CHECK."
-        },
-        {
           "rule": "phantom_billing",
           "severity": 5,
           "evidence": "Provider PRV-001 submitted 31 claims on 2024-08-15, exceeding the phantom billing threshold of 30 claims per day."
@@ -1393,6 +1422,11 @@
       "claim_id": "CLM-01931",
       "risk_score": 100,
       "flags": [
+        {
+          "rule": "unbundling",
+          "severity": 3,
+          "evidence": "Possible unbundling detected. Claim includes individual procedures PROC-ECG, PROC-BLOOD, PROC-CONSULT that should be billed as bundled code BUNDLE-CARDIAC-CHECK."
+        },
         {
           "rule": "phantom_billing",
           "severity": 5,
@@ -1460,11 +1494,6 @@
       "risk_score": 100,
       "flags": [
         {
-          "rule": "unbundling",
-          "severity": 3,
-          "evidence": "Possible unbundling detected. Claim includes individual procedures PROC-ECG, PROC-BLOOD, PROC-CONSULT that should be billed as bundled code BUNDLE-CARDIAC-CHECK."
-        },
-        {
           "rule": "phantom_billing",
           "severity": 5,
           "evidence": "Provider PRV-001 submitted 31 claims on 2024-08-15, exceeding the phantom billing threshold of 30 claims per day."
@@ -1505,79 +1534,13 @@
       ]
     },
     {
-      "claim_id": "CLM-01941",
-      "risk_score": 100,
-      "flags": [
-        {
-          "rule": "phantom_billing",
-          "severity": 5,
-          "evidence": "Provider PRV-001 submitted 31 claims on 2024-08-15, exceeding the phantom billing threshold of 30 claims per day."
-        }
-      ]
-    },
-    {
-      "claim_id": "CLM-01942",
-      "risk_score": 100,
-      "flags": [
-        {
-          "rule": "phantom_billing",
-          "severity": 5,
-          "evidence": "Provider PRV-001 submitted 31 claims on 2024-08-15, exceeding the phantom billing threshold of 30 claims per day."
-        }
-      ]
-    },
-    {
-      "claim_id": "CLM-01943",
-      "risk_score": 100,
-      "flags": [
-        {
-          "rule": "phantom_billing",
-          "severity": 5,
-          "evidence": "Provider PRV-001 submitted 31 claims on 2024-08-15, exceeding the phantom billing threshold of 30 claims per day."
-        }
-      ]
-    },
-    {
-      "claim_id": "CLM-01944",
-      "risk_score": 100,
-      "flags": [
-        {
-          "rule": "phantom_billing",
-          "severity": 5,
-          "evidence": "Provider PRV-001 submitted 31 claims on 2024-08-15, exceeding the phantom billing threshold of 30 claims per day."
-        }
-      ]
-    },
-    {
-      "claim_id": "CLM-01945",
-      "risk_score": 100,
-      "flags": [
-        {
-          "rule": "phantom_billing",
-          "severity": 5,
-          "evidence": "Provider PRV-001 submitted 31 claims on 2024-08-15, exceeding the phantom billing threshold of 30 claims per day."
-        }
-      ]
-    },
-    {
-      "claim_id": "CLM-01946",
-      "risk_score": 100,
-      "flags": [
-        {
-          "rule": "phantom_billing",
-          "severity": 5,
-          "evidence": "Provider PRV-001 submitted 31 claims on 2024-08-15, exceeding the phantom billing threshold of 30 claims per day."
-        }
-      ]
-    },
-    {
-      "claim_id": "CLM-01970",
+      "claim_id": "CLM-01969",
       "risk_score": 100,
       "flags": [
         {
           "rule": "upcoding",
           "severity": 4,
-          "evidence": "Submitted amount 13293 for procedure PROC-LENS is 3.60 standard deviations above the mean of 4277. Standard deviation: 2506."
+          "evidence": "Submitted amount 20568 for procedure PROC-LENS is 6.79 standard deviations above the mean of 4229. Standard deviation: 2408."
         },
         {
           "rule": "diagnosis_procedure_mismatch",
@@ -1587,13 +1550,18 @@
       ]
     },
     {
-      "claim_id": "CLM-01975",
+      "claim_id": "CLM-01974",
       "risk_score": 100,
       "flags": [
         {
+          "rule": "rapid_resubmission",
+          "severity": 3,
+          "evidence": "Rapid re-submission detected for member MEM-0444 and diagnosis E11. Claim CLM-01974 was submitted 4.0 day(s) from claim CLM-00444."
+        },
+        {
           "rule": "upcoding",
           "severity": 4,
-          "evidence": "Submitted amount 22094 for procedure PROC-LENS is 7.11 standard deviations above the mean of 4277. Standard deviation: 2506."
+          "evidence": "Submitted amount 19539 for procedure PROC-LENS is 6.36 standard deviations above the mean of 4229. Standard deviation: 2408."
         },
         {
           "rule": "diagnosis_procedure_mismatch",
@@ -1603,13 +1571,13 @@
       ]
     },
     {
-      "claim_id": "CLM-01985",
+      "claim_id": "CLM-01979",
       "risk_score": 100,
       "flags": [
         {
           "rule": "upcoding",
           "severity": 4,
-          "evidence": "Submitted amount 19900 for procedure PROC-LENS is 6.24 standard deviations above the mean of 4277. Standard deviation: 2506."
+          "evidence": "Submitted amount 10643 for procedure PROC-LENS is 2.66 standard deviations above the mean of 4229. Standard deviation: 2408."
         },
         {
           "rule": "diagnosis_procedure_mismatch",
@@ -1619,13 +1587,29 @@
       ]
     },
     {
-      "claim_id": "CLM-00077",
+      "claim_id": "CLM-00460",
       "risk_score": 72,
       "flags": [
         {
           "rule": "rapid_resubmission",
           "severity": 3,
-          "evidence": "Rapid re-submission detected for member MEM-0077 and diagnosis I10. Claim CLM-00077 was submitted 7.0 day(s) from claim CLM-01857."
+          "evidence": "Rapid re-submission detected for member MEM-0460 and diagnosis I10. Claim CLM-00460 was submitted 3.0 day(s) from claim CLM-01834."
+        },
+        {
+          "rule": "unbundling",
+          "severity": 3,
+          "evidence": "Possible unbundling detected. Claim includes individual procedures PROC-ECG, PROC-BLOOD, PROC-CONSULT that should be billed as bundled code BUNDLE-CARDIAC-CHECK."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-00478",
+      "risk_score": 72,
+      "flags": [
+        {
+          "rule": "rapid_resubmission",
+          "severity": 3,
+          "evidence": "Rapid re-submission detected for member MEM-0478 and diagnosis I10. Claim CLM-00478 was submitted 2.0 day(s) from claim CLM-01852."
         },
         {
           "rule": "unbundling",
@@ -1667,18 +1651,164 @@
       ]
     },
     {
-      "claim_id": "CLM-01857",
+      "claim_id": "CLM-01833",
       "risk_score": 72,
       "flags": [
         {
           "rule": "rapid_resubmission",
           "severity": 3,
-          "evidence": "Rapid re-submission detected for member MEM-0077 and diagnosis I10. Claim CLM-01857 was submitted 7.0 day(s) from claim CLM-00077."
+          "evidence": "Rapid re-submission detected for member MEM-0459 and diagnosis K35. Claim CLM-01833 was submitted 5.0 day(s) from claim CLM-00459."
+        },
+        {
+          "rule": "weekend_anomaly",
+          "severity": 3,
+          "evidence": "Weekend surgical anomaly detected. Claim contains surgical procedure(s) BUNDLE-APPENDECTOMY on weekend date 2024-12-22, while provider PRV-017 has only 2.70% historical weekend volume."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-01834",
+      "risk_score": 72,
+      "flags": [
+        {
+          "rule": "rapid_resubmission",
+          "severity": 3,
+          "evidence": "Rapid re-submission detected for member MEM-0460 and diagnosis I10. Claim CLM-01834 was submitted 3.0 day(s) from claim CLM-00460."
         },
         {
           "rule": "unbundling",
           "severity": 3,
           "evidence": "Possible unbundling detected. Claim includes individual procedures PROC-ECG, PROC-BLOOD, PROC-CONSULT that should be billed as bundled code BUNDLE-CARDIAC-CHECK."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-01843",
+      "risk_score": 72,
+      "flags": [
+        {
+          "rule": "rapid_resubmission",
+          "severity": 3,
+          "evidence": "Rapid re-submission detected for member MEM-0469 and diagnosis M23. Claim CLM-01843 was submitted 6.0 day(s) from claim CLM-00469."
+        },
+        {
+          "rule": "weekend_anomaly",
+          "severity": 3,
+          "evidence": "Weekend surgical anomaly detected. Claim contains surgical procedure(s) BUNDLE-KNEE-SURGERY on weekend date 2024-02-25, while provider PRV-023 has only 3.70% historical weekend volume."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-01849",
+      "risk_score": 72,
+      "flags": [
+        {
+          "rule": "rapid_resubmission",
+          "severity": 3,
+          "evidence": "Rapid re-submission detected for member MEM-0475 and diagnosis K35. Claim CLM-01849 was submitted 2.0 day(s) from claim CLM-00475."
+        },
+        {
+          "rule": "weekend_anomaly",
+          "severity": 3,
+          "evidence": "Weekend surgical anomaly detected. Claim contains surgical procedure(s) BUNDLE-APPENDECTOMY on weekend date 2024-05-19, while provider PRV-040 has only 3.13% historical weekend volume."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-01850",
+      "risk_score": 72,
+      "flags": [
+        {
+          "rule": "rapid_resubmission",
+          "severity": 3,
+          "evidence": "Rapid re-submission detected for member MEM-0476 and diagnosis K35. Claim CLM-01850 was submitted 5.0 day(s) from claim CLM-00476."
+        },
+        {
+          "rule": "weekend_anomaly",
+          "severity": 3,
+          "evidence": "Weekend surgical anomaly detected. Claim contains surgical procedure(s) BUNDLE-APPENDECTOMY on weekend date 2024-06-08, while provider PRV-042 has only 3.23% historical weekend volume."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-01852",
+      "risk_score": 72,
+      "flags": [
+        {
+          "rule": "rapid_resubmission",
+          "severity": 3,
+          "evidence": "Rapid re-submission detected for member MEM-0478 and diagnosis I10. Claim CLM-01852 was submitted 2.0 day(s) from claim CLM-00478."
+        },
+        {
+          "rule": "unbundling",
+          "severity": 3,
+          "evidence": "Possible unbundling detected. Claim includes individual procedures PROC-ECG, PROC-BLOOD, PROC-CONSULT that should be billed as bundled code BUNDLE-CARDIAC-CHECK."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-01855",
+      "risk_score": 64,
+      "flags": [
+        {
+          "rule": "upcoding",
+          "severity": 4,
+          "evidence": "Submitted amount 180000 for procedure BUNDLE-APPENDECTOMY is 2.36 standard deviations above the mean of 55528. Standard deviation: 52768."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-01856",
+      "risk_score": 64,
+      "flags": [
+        {
+          "rule": "upcoding",
+          "severity": 4,
+          "evidence": "Submitted amount 181000 for procedure BUNDLE-APPENDECTOMY is 2.38 standard deviations above the mean of 55528. Standard deviation: 52768."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-01857",
+      "risk_score": 64,
+      "flags": [
+        {
+          "rule": "upcoding",
+          "severity": 4,
+          "evidence": "Submitted amount 182000 for procedure BUNDLE-APPENDECTOMY is 2.40 standard deviations above the mean of 55528. Standard deviation: 52768."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-01858",
+      "risk_score": 64,
+      "flags": [
+        {
+          "rule": "upcoding",
+          "severity": 4,
+          "evidence": "Submitted amount 183000 for procedure BUNDLE-APPENDECTOMY is 2.42 standard deviations above the mean of 55528. Standard deviation: 52768."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-01859",
+      "risk_score": 64,
+      "flags": [
+        {
+          "rule": "upcoding",
+          "severity": 4,
+          "evidence": "Submitted amount 184000 for procedure BUNDLE-APPENDECTOMY is 2.43 standard deviations above the mean of 55528. Standard deviation: 52768."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-01860",
+      "risk_score": 64,
+      "flags": [
+        {
+          "rule": "upcoding",
+          "severity": 4,
+          "evidence": "Submitted amount 185000 for procedure BUNDLE-APPENDECTOMY is 2.45 standard deviations above the mean of 55528. Standard deviation: 52768."
         }
       ]
     },
@@ -1689,7 +1819,7 @@
         {
           "rule": "upcoding",
           "severity": 4,
-          "evidence": "Submitted amount 180000 for procedure BUNDLE-APPENDECTOMY is 2.30 standard deviations above the mean of 55950. Standard deviation: 53849."
+          "evidence": "Submitted amount 186000 for procedure BUNDLE-APPENDECTOMY is 2.47 standard deviations above the mean of 55528. Standard deviation: 52768."
         }
       ]
     },
@@ -1700,7 +1830,7 @@
         {
           "rule": "upcoding",
           "severity": 4,
-          "evidence": "Submitted amount 181000 for procedure BUNDLE-APPENDECTOMY is 2.32 standard deviations above the mean of 55950. Standard deviation: 53849."
+          "evidence": "Submitted amount 187000 for procedure BUNDLE-APPENDECTOMY is 2.49 standard deviations above the mean of 55528. Standard deviation: 52768."
         }
       ]
     },
@@ -1711,7 +1841,7 @@
         {
           "rule": "upcoding",
           "severity": 4,
-          "evidence": "Submitted amount 182000 for procedure BUNDLE-APPENDECTOMY is 2.34 standard deviations above the mean of 55950. Standard deviation: 53849."
+          "evidence": "Submitted amount 188000 for procedure BUNDLE-APPENDECTOMY is 2.51 standard deviations above the mean of 55528. Standard deviation: 52768."
         }
       ]
     },
@@ -1722,7 +1852,7 @@
         {
           "rule": "upcoding",
           "severity": 4,
-          "evidence": "Submitted amount 183000 for procedure BUNDLE-APPENDECTOMY is 2.36 standard deviations above the mean of 55950. Standard deviation: 53849."
+          "evidence": "Submitted amount 189000 for procedure BUNDLE-APPENDECTOMY is 2.53 standard deviations above the mean of 55528. Standard deviation: 52768."
         }
       ]
     },
@@ -1733,7 +1863,7 @@
         {
           "rule": "upcoding",
           "severity": 4,
-          "evidence": "Submitted amount 184000 for procedure BUNDLE-APPENDECTOMY is 2.38 standard deviations above the mean of 55950. Standard deviation: 53849."
+          "evidence": "Submitted amount 190000 for procedure BUNDLE-APPENDECTOMY is 2.55 standard deviations above the mean of 55528. Standard deviation: 52768."
         }
       ]
     },
@@ -1744,7 +1874,7 @@
         {
           "rule": "upcoding",
           "severity": 4,
-          "evidence": "Submitted amount 185000 for procedure BUNDLE-APPENDECTOMY is 2.40 standard deviations above the mean of 55950. Standard deviation: 53849."
+          "evidence": "Submitted amount 191000 for procedure BUNDLE-APPENDECTOMY is 2.57 standard deviations above the mean of 55528. Standard deviation: 52768."
         }
       ]
     },
@@ -1755,7 +1885,7 @@
         {
           "rule": "upcoding",
           "severity": 4,
-          "evidence": "Submitted amount 186000 for procedure BUNDLE-APPENDECTOMY is 2.42 standard deviations above the mean of 55950. Standard deviation: 53849."
+          "evidence": "Submitted amount 192000 for procedure BUNDLE-APPENDECTOMY is 2.59 standard deviations above the mean of 55528. Standard deviation: 52768."
         }
       ]
     },
@@ -1766,7 +1896,7 @@
         {
           "rule": "upcoding",
           "severity": 4,
-          "evidence": "Submitted amount 187000 for procedure BUNDLE-APPENDECTOMY is 2.43 standard deviations above the mean of 55950. Standard deviation: 53849."
+          "evidence": "Submitted amount 193000 for procedure BUNDLE-APPENDECTOMY is 2.61 standard deviations above the mean of 55528. Standard deviation: 52768."
         }
       ]
     },
@@ -1777,7 +1907,7 @@
         {
           "rule": "upcoding",
           "severity": 4,
-          "evidence": "Submitted amount 188000 for procedure BUNDLE-APPENDECTOMY is 2.45 standard deviations above the mean of 55950. Standard deviation: 53849."
+          "evidence": "Submitted amount 194000 for procedure BUNDLE-APPENDECTOMY is 2.62 standard deviations above the mean of 55528. Standard deviation: 52768."
         }
       ]
     },
@@ -1788,7 +1918,7 @@
         {
           "rule": "upcoding",
           "severity": 4,
-          "evidence": "Submitted amount 189000 for procedure BUNDLE-APPENDECTOMY is 2.47 standard deviations above the mean of 55950. Standard deviation: 53849."
+          "evidence": "Submitted amount 195000 for procedure BUNDLE-APPENDECTOMY is 2.64 standard deviations above the mean of 55528. Standard deviation: 52768."
         }
       ]
     },
@@ -1799,7 +1929,7 @@
         {
           "rule": "upcoding",
           "severity": 4,
-          "evidence": "Submitted amount 190000 for procedure BUNDLE-APPENDECTOMY is 2.49 standard deviations above the mean of 55950. Standard deviation: 53849."
+          "evidence": "Submitted amount 196000 for procedure BUNDLE-APPENDECTOMY is 2.66 standard deviations above the mean of 55528. Standard deviation: 52768."
         }
       ]
     },
@@ -1810,7 +1940,7 @@
         {
           "rule": "upcoding",
           "severity": 4,
-          "evidence": "Submitted amount 191000 for procedure BUNDLE-APPENDECTOMY is 2.51 standard deviations above the mean of 55950. Standard deviation: 53849."
+          "evidence": "Submitted amount 197000 for procedure BUNDLE-APPENDECTOMY is 2.68 standard deviations above the mean of 55528. Standard deviation: 52768."
         }
       ]
     },
@@ -1821,7 +1951,7 @@
         {
           "rule": "upcoding",
           "severity": 4,
-          "evidence": "Submitted amount 192000 for procedure BUNDLE-APPENDECTOMY is 2.53 standard deviations above the mean of 55950. Standard deviation: 53849."
+          "evidence": "Submitted amount 198000 for procedure BUNDLE-APPENDECTOMY is 2.70 standard deviations above the mean of 55528. Standard deviation: 52768."
         }
       ]
     },
@@ -1832,7 +1962,7 @@
         {
           "rule": "upcoding",
           "severity": 4,
-          "evidence": "Submitted amount 193000 for procedure BUNDLE-APPENDECTOMY is 2.55 standard deviations above the mean of 55950. Standard deviation: 53849."
+          "evidence": "Submitted amount 199000 for procedure BUNDLE-APPENDECTOMY is 2.72 standard deviations above the mean of 55528. Standard deviation: 52768."
         }
       ]
     },
@@ -1843,7 +1973,7 @@
         {
           "rule": "upcoding",
           "severity": 4,
-          "evidence": "Submitted amount 194000 for procedure BUNDLE-APPENDECTOMY is 2.56 standard deviations above the mean of 55950. Standard deviation: 53849."
+          "evidence": "Submitted amount 200000 for procedure BUNDLE-APPENDECTOMY is 2.74 standard deviations above the mean of 55528. Standard deviation: 52768."
         }
       ]
     },
@@ -1854,7 +1984,7 @@
         {
           "rule": "upcoding",
           "severity": 4,
-          "evidence": "Submitted amount 195000 for procedure BUNDLE-APPENDECTOMY is 2.58 standard deviations above the mean of 55950. Standard deviation: 53849."
+          "evidence": "Submitted amount 201000 for procedure BUNDLE-APPENDECTOMY is 2.76 standard deviations above the mean of 55528. Standard deviation: 52768."
         }
       ]
     },
@@ -1865,7 +1995,7 @@
         {
           "rule": "upcoding",
           "severity": 4,
-          "evidence": "Submitted amount 196000 for procedure BUNDLE-APPENDECTOMY is 2.60 standard deviations above the mean of 55950. Standard deviation: 53849."
+          "evidence": "Submitted amount 202000 for procedure BUNDLE-APPENDECTOMY is 2.78 standard deviations above the mean of 55528. Standard deviation: 52768."
         }
       ]
     },
@@ -1876,7 +2006,7 @@
         {
           "rule": "upcoding",
           "severity": 4,
-          "evidence": "Submitted amount 197000 for procedure BUNDLE-APPENDECTOMY is 2.62 standard deviations above the mean of 55950. Standard deviation: 53849."
+          "evidence": "Submitted amount 203000 for procedure BUNDLE-APPENDECTOMY is 2.79 standard deviations above the mean of 55528. Standard deviation: 52768."
         }
       ]
     },
@@ -1887,7 +2017,7 @@
         {
           "rule": "upcoding",
           "severity": 4,
-          "evidence": "Submitted amount 198000 for procedure BUNDLE-APPENDECTOMY is 2.64 standard deviations above the mean of 55950. Standard deviation: 53849."
+          "evidence": "Submitted amount 204000 for procedure BUNDLE-APPENDECTOMY is 2.81 standard deviations above the mean of 55528. Standard deviation: 52768."
         }
       ]
     },
@@ -1898,7 +2028,7 @@
         {
           "rule": "upcoding",
           "severity": 4,
-          "evidence": "Submitted amount 199000 for procedure BUNDLE-APPENDECTOMY is 2.66 standard deviations above the mean of 55950. Standard deviation: 53849."
+          "evidence": "Submitted amount 205000 for procedure BUNDLE-APPENDECTOMY is 2.83 standard deviations above the mean of 55528. Standard deviation: 52768."
         }
       ]
     },
@@ -1909,7 +2039,7 @@
         {
           "rule": "upcoding",
           "severity": 4,
-          "evidence": "Submitted amount 200000 for procedure BUNDLE-APPENDECTOMY is 2.68 standard deviations above the mean of 55950. Standard deviation: 53849."
+          "evidence": "Submitted amount 206000 for procedure BUNDLE-APPENDECTOMY is 2.85 standard deviations above the mean of 55528. Standard deviation: 52768."
         }
       ]
     },
@@ -1920,7 +2050,7 @@
         {
           "rule": "upcoding",
           "severity": 4,
-          "evidence": "Submitted amount 201000 for procedure BUNDLE-APPENDECTOMY is 2.69 standard deviations above the mean of 55950. Standard deviation: 53849."
+          "evidence": "Submitted amount 207000 for procedure BUNDLE-APPENDECTOMY is 2.87 standard deviations above the mean of 55528. Standard deviation: 52768."
         }
       ]
     },
@@ -1931,7 +2061,7 @@
         {
           "rule": "upcoding",
           "severity": 4,
-          "evidence": "Submitted amount 202000 for procedure BUNDLE-APPENDECTOMY is 2.71 standard deviations above the mean of 55950. Standard deviation: 53849."
+          "evidence": "Submitted amount 208000 for procedure BUNDLE-APPENDECTOMY is 2.89 standard deviations above the mean of 55528. Standard deviation: 52768."
         }
       ]
     },
@@ -1942,73 +2072,73 @@
         {
           "rule": "upcoding",
           "severity": 4,
-          "evidence": "Submitted amount 203000 for procedure BUNDLE-APPENDECTOMY is 2.73 standard deviations above the mean of 55950. Standard deviation: 53849."
+          "evidence": "Submitted amount 209000 for procedure BUNDLE-APPENDECTOMY is 2.91 standard deviations above the mean of 55528. Standard deviation: 52768."
         }
       ]
     },
     {
-      "claim_id": "CLM-01885",
+      "claim_id": "CLM-01961",
       "risk_score": 64,
       "flags": [
         {
-          "rule": "upcoding",
+          "rule": "diagnosis_procedure_mismatch",
           "severity": 4,
-          "evidence": "Submitted amount 204000 for procedure BUNDLE-APPENDECTOMY is 2.75 standard deviations above the mean of 55950. Standard deviation: 53849."
+          "evidence": "Diagnosis-procedure mismatch detected. Diagnosis J20 is not clinically associated with procedure(s): PROC-ROOT-CANAL. Valid procedure(s): PROC-CONSULT, PROC-CHEST-XRAY, PROC-BLOOD."
         }
       ]
     },
     {
-      "claim_id": "CLM-01886",
+      "claim_id": "CLM-01962",
       "risk_score": 64,
       "flags": [
         {
-          "rule": "upcoding",
+          "rule": "diagnosis_procedure_mismatch",
           "severity": 4,
-          "evidence": "Submitted amount 205000 for procedure BUNDLE-APPENDECTOMY is 2.77 standard deviations above the mean of 55950. Standard deviation: 53849."
+          "evidence": "Diagnosis-procedure mismatch detected. Diagnosis K02 is not clinically associated with procedure(s): PROC-ARTHROSCOPY. Valid procedure(s): PROC-FILLING, PROC-XRAY."
         }
       ]
     },
     {
-      "claim_id": "CLM-01887",
+      "claim_id": "CLM-01963",
       "risk_score": 64,
       "flags": [
         {
-          "rule": "upcoding",
+          "rule": "diagnosis_procedure_mismatch",
           "severity": 4,
-          "evidence": "Submitted amount 206000 for procedure BUNDLE-APPENDECTOMY is 2.79 standard deviations above the mean of 55950. Standard deviation: 53849."
+          "evidence": "Diagnosis-procedure mismatch detected. Diagnosis H52 is not clinically associated with procedure(s): PROC-APPENDIX. Valid procedure(s): PROC-EYE-EXAM, PROC-LENS."
         }
       ]
     },
     {
-      "claim_id": "CLM-01888",
+      "claim_id": "CLM-01964",
       "risk_score": 64,
       "flags": [
         {
-          "rule": "upcoding",
+          "rule": "diagnosis_procedure_mismatch",
           "severity": 4,
-          "evidence": "Submitted amount 207000 for procedure BUNDLE-APPENDECTOMY is 2.81 standard deviations above the mean of 55950. Standard deviation: 53849."
+          "evidence": "Diagnosis-procedure mismatch detected. Diagnosis E11 is not clinically associated with procedure(s): PROC-LENS. Valid procedure(s): PROC-BLOOD, PROC-CONSULT."
         }
       ]
     },
     {
-      "claim_id": "CLM-01889",
+      "claim_id": "CLM-01965",
       "risk_score": 64,
       "flags": [
         {
-          "rule": "upcoding",
+          "rule": "diagnosis_procedure_mismatch",
           "severity": 4,
-          "evidence": "Submitted amount 208000 for procedure BUNDLE-APPENDECTOMY is 2.82 standard deviations above the mean of 55950. Standard deviation: 53849."
+          "evidence": "Diagnosis-procedure mismatch detected. Diagnosis I10 is not clinically associated with procedure(s): PROC-ROOT-CANAL. Valid procedure(s): PROC-CONSULT, PROC-BLOOD, PROC-ECG."
         }
       ]
     },
     {
-      "claim_id": "CLM-01890",
+      "claim_id": "CLM-01966",
       "risk_score": 64,
       "flags": [
         {
-          "rule": "upcoding",
+          "rule": "diagnosis_procedure_mismatch",
           "severity": 4,
-          "evidence": "Submitted amount 209000 for procedure BUNDLE-APPENDECTOMY is 2.84 standard deviations above the mean of 55950. Standard deviation: 53849."
+          "evidence": "Diagnosis-procedure mismatch detected. Diagnosis J20 is not clinically associated with procedure(s): PROC-ROOT-CANAL. Valid procedure(s): PROC-CONSULT, PROC-CHEST-XRAY, PROC-BLOOD."
         }
       ]
     },
@@ -2019,7 +2149,7 @@
         {
           "rule": "diagnosis_procedure_mismatch",
           "severity": 4,
-          "evidence": "Diagnosis-procedure mismatch detected. Diagnosis J20 is not clinically associated with procedure(s): PROC-ROOT-CANAL. Valid procedure(s): PROC-CONSULT, PROC-CHEST-XRAY, PROC-BLOOD."
+          "evidence": "Diagnosis-procedure mismatch detected. Diagnosis K02 is not clinically associated with procedure(s): PROC-ARTHROSCOPY. Valid procedure(s): PROC-FILLING, PROC-XRAY."
         }
       ]
     },
@@ -2030,18 +2160,18 @@
         {
           "rule": "diagnosis_procedure_mismatch",
           "severity": 4,
-          "evidence": "Diagnosis-procedure mismatch detected. Diagnosis K02 is not clinically associated with procedure(s): PROC-ARTHROSCOPY. Valid procedure(s): PROC-FILLING, PROC-XRAY."
+          "evidence": "Diagnosis-procedure mismatch detected. Diagnosis H52 is not clinically associated with procedure(s): PROC-APPENDIX. Valid procedure(s): PROC-EYE-EXAM, PROC-LENS."
         }
       ]
     },
     {
-      "claim_id": "CLM-01969",
+      "claim_id": "CLM-01970",
       "risk_score": 64,
       "flags": [
         {
           "rule": "diagnosis_procedure_mismatch",
           "severity": 4,
-          "evidence": "Diagnosis-procedure mismatch detected. Diagnosis H52 is not clinically associated with procedure(s): PROC-APPENDIX. Valid procedure(s): PROC-EYE-EXAM, PROC-LENS."
+          "evidence": "Diagnosis-procedure mismatch detected. Diagnosis I10 is not clinically associated with procedure(s): PROC-ROOT-CANAL. Valid procedure(s): PROC-CONSULT, PROC-BLOOD, PROC-ECG."
         }
       ]
     },
@@ -2052,7 +2182,7 @@
         {
           "rule": "diagnosis_procedure_mismatch",
           "severity": 4,
-          "evidence": "Diagnosis-procedure mismatch detected. Diagnosis I10 is not clinically associated with procedure(s): PROC-ROOT-CANAL. Valid procedure(s): PROC-CONSULT, PROC-BLOOD, PROC-ECG."
+          "evidence": "Diagnosis-procedure mismatch detected. Diagnosis J20 is not clinically associated with procedure(s): PROC-ROOT-CANAL. Valid procedure(s): PROC-CONSULT, PROC-CHEST-XRAY, PROC-BLOOD."
         }
       ]
     },
@@ -2063,7 +2193,7 @@
         {
           "rule": "diagnosis_procedure_mismatch",
           "severity": 4,
-          "evidence": "Diagnosis-procedure mismatch detected. Diagnosis J20 is not clinically associated with procedure(s): PROC-ROOT-CANAL. Valid procedure(s): PROC-CONSULT, PROC-CHEST-XRAY, PROC-BLOOD."
+          "evidence": "Diagnosis-procedure mismatch detected. Diagnosis K02 is not clinically associated with procedure(s): PROC-ARTHROSCOPY. Valid procedure(s): PROC-FILLING, PROC-XRAY."
         }
       ]
     },
@@ -2074,23 +2204,12 @@
         {
           "rule": "diagnosis_procedure_mismatch",
           "severity": 4,
-          "evidence": "Diagnosis-procedure mismatch detected. Diagnosis K02 is not clinically associated with procedure(s): PROC-ARTHROSCOPY. Valid procedure(s): PROC-FILLING, PROC-XRAY."
-        }
-      ]
-    },
-    {
-      "claim_id": "CLM-01974",
-      "risk_score": 64,
-      "flags": [
-        {
-          "rule": "diagnosis_procedure_mismatch",
-          "severity": 4,
           "evidence": "Diagnosis-procedure mismatch detected. Diagnosis H52 is not clinically associated with procedure(s): PROC-APPENDIX. Valid procedure(s): PROC-EYE-EXAM, PROC-LENS."
         }
       ]
     },
     {
-      "claim_id": "CLM-01976",
+      "claim_id": "CLM-01975",
       "risk_score": 64,
       "flags": [
         {
@@ -2101,7 +2220,7 @@
       ]
     },
     {
-      "claim_id": "CLM-01977",
+      "claim_id": "CLM-01976",
       "risk_score": 64,
       "flags": [
         {
@@ -2112,7 +2231,7 @@
       ]
     },
     {
-      "claim_id": "CLM-01978",
+      "claim_id": "CLM-01977",
       "risk_score": 64,
       "flags": [
         {
@@ -2123,7 +2242,7 @@
       ]
     },
     {
-      "claim_id": "CLM-01979",
+      "claim_id": "CLM-01978",
       "risk_score": 64,
       "flags": [
         {
@@ -2135,61 +2254,6 @@
     },
     {
       "claim_id": "CLM-01980",
-      "risk_score": 64,
-      "flags": [
-        {
-          "rule": "diagnosis_procedure_mismatch",
-          "severity": 4,
-          "evidence": "Diagnosis-procedure mismatch detected. Diagnosis E11 is not clinically associated with procedure(s): PROC-LENS. Valid procedure(s): PROC-BLOOD, PROC-CONSULT."
-        }
-      ]
-    },
-    {
-      "claim_id": "CLM-01981",
-      "risk_score": 64,
-      "flags": [
-        {
-          "rule": "diagnosis_procedure_mismatch",
-          "severity": 4,
-          "evidence": "Diagnosis-procedure mismatch detected. Diagnosis I10 is not clinically associated with procedure(s): PROC-ROOT-CANAL. Valid procedure(s): PROC-CONSULT, PROC-BLOOD, PROC-ECG."
-        }
-      ]
-    },
-    {
-      "claim_id": "CLM-01982",
-      "risk_score": 64,
-      "flags": [
-        {
-          "rule": "diagnosis_procedure_mismatch",
-          "severity": 4,
-          "evidence": "Diagnosis-procedure mismatch detected. Diagnosis J20 is not clinically associated with procedure(s): PROC-ROOT-CANAL. Valid procedure(s): PROC-CONSULT, PROC-CHEST-XRAY, PROC-BLOOD."
-        }
-      ]
-    },
-    {
-      "claim_id": "CLM-01983",
-      "risk_score": 64,
-      "flags": [
-        {
-          "rule": "diagnosis_procedure_mismatch",
-          "severity": 4,
-          "evidence": "Diagnosis-procedure mismatch detected. Diagnosis K02 is not clinically associated with procedure(s): PROC-ARTHROSCOPY. Valid procedure(s): PROC-FILLING, PROC-XRAY."
-        }
-      ]
-    },
-    {
-      "claim_id": "CLM-01984",
-      "risk_score": 64,
-      "flags": [
-        {
-          "rule": "diagnosis_procedure_mismatch",
-          "severity": 4,
-          "evidence": "Diagnosis-procedure mismatch detected. Diagnosis H52 is not clinically associated with procedure(s): PROC-APPENDIX. Valid procedure(s): PROC-EYE-EXAM, PROC-LENS."
-        }
-      ]
-    },
-    {
-      "claim_id": "CLM-01986",
       "risk_score": 64,
       "flags": [
         {
@@ -2222,281 +2286,6 @@
       ]
     },
     {
-      "claim_id": "CLM-00051",
-      "risk_score": 36,
-      "flags": [
-        {
-          "rule": "rapid_resubmission",
-          "severity": 3,
-          "evidence": "Rapid re-submission detected for member MEM-0051 and diagnosis S83. Claim CLM-00051 was submitted 4.0 day(s) from claim CLM-01831."
-        }
-      ]
-    },
-    {
-      "claim_id": "CLM-00052",
-      "risk_score": 36,
-      "flags": [
-        {
-          "rule": "rapid_resubmission",
-          "severity": 3,
-          "evidence": "Rapid re-submission detected for member MEM-0052 and diagnosis M23. Claim CLM-00052 was submitted 2.0 day(s) from claim CLM-01832."
-        }
-      ]
-    },
-    {
-      "claim_id": "CLM-00053",
-      "risk_score": 36,
-      "flags": [
-        {
-          "rule": "rapid_resubmission",
-          "severity": 3,
-          "evidence": "Rapid re-submission detected for member MEM-0053 and diagnosis M23. Claim CLM-00053 was submitted 6.0 day(s) from claim CLM-01833."
-        }
-      ]
-    },
-    {
-      "claim_id": "CLM-00054",
-      "risk_score": 36,
-      "flags": [
-        {
-          "rule": "rapid_resubmission",
-          "severity": 3,
-          "evidence": "Rapid re-submission detected for member MEM-0054 and diagnosis E11. Claim CLM-00054 was submitted 4.0 day(s) from claim CLM-01834."
-        }
-      ]
-    },
-    {
-      "claim_id": "CLM-00055",
-      "risk_score": 36,
-      "flags": [
-        {
-          "rule": "rapid_resubmission",
-          "severity": 3,
-          "evidence": "Rapid re-submission detected for member MEM-0055 and diagnosis S83. Claim CLM-00055 was submitted 4.0 day(s) from claim CLM-01835."
-        }
-      ]
-    },
-    {
-      "claim_id": "CLM-00056",
-      "risk_score": 36,
-      "flags": [
-        {
-          "rule": "rapid_resubmission",
-          "severity": 3,
-          "evidence": "Rapid re-submission detected for member MEM-0056 and diagnosis K35. Claim CLM-00056 was submitted 4.0 day(s) from claim CLM-01836."
-        }
-      ]
-    },
-    {
-      "claim_id": "CLM-00057",
-      "risk_score": 36,
-      "flags": [
-        {
-          "rule": "rapid_resubmission",
-          "severity": 3,
-          "evidence": "Rapid re-submission detected for member MEM-0057 and diagnosis J20. Claim CLM-00057 was submitted 2.0 day(s) from claim CLM-01837."
-        }
-      ]
-    },
-    {
-      "claim_id": "CLM-00058",
-      "risk_score": 36,
-      "flags": [
-        {
-          "rule": "rapid_resubmission",
-          "severity": 3,
-          "evidence": "Rapid re-submission detected for member MEM-0058 and diagnosis J20. Claim CLM-00058 was submitted 3.0 day(s) from claim CLM-01838."
-        }
-      ]
-    },
-    {
-      "claim_id": "CLM-00059",
-      "risk_score": 36,
-      "flags": [
-        {
-          "rule": "rapid_resubmission",
-          "severity": 3,
-          "evidence": "Rapid re-submission detected for member MEM-0059 and diagnosis O80. Claim CLM-00059 was submitted 6.0 day(s) from claim CLM-01839."
-        }
-      ]
-    },
-    {
-      "claim_id": "CLM-00060",
-      "risk_score": 36,
-      "flags": [
-        {
-          "rule": "rapid_resubmission",
-          "severity": 3,
-          "evidence": "Rapid re-submission detected for member MEM-0060 and diagnosis H52. Claim CLM-00060 was submitted 3.0 day(s) from claim CLM-01840."
-        }
-      ]
-    },
-    {
-      "claim_id": "CLM-00061",
-      "risk_score": 36,
-      "flags": [
-        {
-          "rule": "rapid_resubmission",
-          "severity": 3,
-          "evidence": "Rapid re-submission detected for member MEM-0061 and diagnosis O80. Claim CLM-00061 was submitted 4.0 day(s) from claim CLM-01841."
-        }
-      ]
-    },
-    {
-      "claim_id": "CLM-00062",
-      "risk_score": 36,
-      "flags": [
-        {
-          "rule": "rapid_resubmission",
-          "severity": 3,
-          "evidence": "Rapid re-submission detected for member MEM-0062 and diagnosis K02. Claim CLM-00062 was submitted 1.0 day(s) from claim CLM-01842."
-        }
-      ]
-    },
-    {
-      "claim_id": "CLM-00063",
-      "risk_score": 36,
-      "flags": [
-        {
-          "rule": "rapid_resubmission",
-          "severity": 3,
-          "evidence": "Rapid re-submission detected for member MEM-0063 and diagnosis O80. Claim CLM-00063 was submitted 3.0 day(s) from claim CLM-01843."
-        }
-      ]
-    },
-    {
-      "claim_id": "CLM-00064",
-      "risk_score": 36,
-      "flags": [
-        {
-          "rule": "rapid_resubmission",
-          "severity": 3,
-          "evidence": "Rapid re-submission detected for member MEM-0064 and diagnosis O80. Claim CLM-00064 was submitted 5.0 day(s) from claim CLM-01844."
-        }
-      ]
-    },
-    {
-      "claim_id": "CLM-00065",
-      "risk_score": 36,
-      "flags": [
-        {
-          "rule": "rapid_resubmission",
-          "severity": 3,
-          "evidence": "Rapid re-submission detected for member MEM-0065 and diagnosis S83. Claim CLM-00065 was submitted 2.0 day(s) from claim CLM-01845."
-        }
-      ]
-    },
-    {
-      "claim_id": "CLM-00066",
-      "risk_score": 36,
-      "flags": [
-        {
-          "rule": "rapid_resubmission",
-          "severity": 3,
-          "evidence": "Rapid re-submission detected for member MEM-0066 and diagnosis K02. Claim CLM-00066 was submitted 1.0 day(s) from claim CLM-01846."
-        }
-      ]
-    },
-    {
-      "claim_id": "CLM-00067",
-      "risk_score": 36,
-      "flags": [
-        {
-          "rule": "rapid_resubmission",
-          "severity": 3,
-          "evidence": "Rapid re-submission detected for member MEM-0067 and diagnosis J20. Claim CLM-00067 was submitted 2.0 day(s) from claim CLM-01847."
-        }
-      ]
-    },
-    {
-      "claim_id": "CLM-00068",
-      "risk_score": 36,
-      "flags": [
-        {
-          "rule": "rapid_resubmission",
-          "severity": 3,
-          "evidence": "Rapid re-submission detected for member MEM-0068 and diagnosis J20. Claim CLM-00068 was submitted 7.0 day(s) from claim CLM-01848."
-        }
-      ]
-    },
-    {
-      "claim_id": "CLM-00069",
-      "risk_score": 36,
-      "flags": [
-        {
-          "rule": "rapid_resubmission",
-          "severity": 3,
-          "evidence": "Rapid re-submission detected for member MEM-0069 and diagnosis K04. Claim CLM-00069 was submitted 1.0 day(s) from claim CLM-01849."
-        }
-      ]
-    },
-    {
-      "claim_id": "CLM-00070",
-      "risk_score": 36,
-      "flags": [
-        {
-          "rule": "rapid_resubmission",
-          "severity": 3,
-          "evidence": "Rapid re-submission detected for member MEM-0070 and diagnosis E11. Claim CLM-00070 was submitted 1.0 day(s) from claim CLM-01850."
-        }
-      ]
-    },
-    {
-      "claim_id": "CLM-00071",
-      "risk_score": 36,
-      "flags": [
-        {
-          "rule": "rapid_resubmission",
-          "severity": 3,
-          "evidence": "Rapid re-submission detected for member MEM-0071 and diagnosis K04. Claim CLM-00071 was submitted 5.0 day(s) from claim CLM-01851."
-        }
-      ]
-    },
-    {
-      "claim_id": "CLM-00072",
-      "risk_score": 36,
-      "flags": [
-        {
-          "rule": "rapid_resubmission",
-          "severity": 3,
-          "evidence": "Rapid re-submission detected for member MEM-0072 and diagnosis M23. Claim CLM-00072 was submitted 2.0 day(s) from claim CLM-01852."
-        }
-      ]
-    },
-    {
-      "claim_id": "CLM-00073",
-      "risk_score": 36,
-      "flags": [
-        {
-          "rule": "rapid_resubmission",
-          "severity": 3,
-          "evidence": "Rapid re-submission detected for member MEM-0073 and diagnosis J20. Claim CLM-00073 was submitted 3.0 day(s) from claim CLM-01853."
-        }
-      ]
-    },
-    {
-      "claim_id": "CLM-00074",
-      "risk_score": 36,
-      "flags": [
-        {
-          "rule": "rapid_resubmission",
-          "severity": 3,
-          "evidence": "Rapid re-submission detected for member MEM-0074 and diagnosis O80. Claim CLM-00074 was submitted 4.0 day(s) from claim CLM-01854."
-        }
-      ]
-    },
-    {
-      "claim_id": "CLM-00075",
-      "risk_score": 36,
-      "flags": [
-        {
-          "rule": "rapid_resubmission",
-          "severity": 3,
-          "evidence": "Rapid re-submission detected for member MEM-0075 and diagnosis H52. Claim CLM-00075 was submitted 7.0 day(s) from claim CLM-01855."
-        }
-      ]
-    },
-    {
       "claim_id": "CLM-00076",
       "risk_score": 36,
       "flags": [
@@ -2508,35 +2297,13 @@
       ]
     },
     {
-      "claim_id": "CLM-00078",
+      "claim_id": "CLM-00077",
       "risk_score": 36,
       "flags": [
         {
-          "rule": "rapid_resubmission",
+          "rule": "unbundling",
           "severity": 3,
-          "evidence": "Rapid re-submission detected for member MEM-0078 and diagnosis K35. Claim CLM-00078 was submitted 3.0 day(s) from claim CLM-01858."
-        }
-      ]
-    },
-    {
-      "claim_id": "CLM-00079",
-      "risk_score": 36,
-      "flags": [
-        {
-          "rule": "rapid_resubmission",
-          "severity": 3,
-          "evidence": "Rapid re-submission detected for member MEM-0079 and diagnosis M23. Claim CLM-00079 was submitted 1.0 day(s) from claim CLM-01859."
-        }
-      ]
-    },
-    {
-      "claim_id": "CLM-00080",
-      "risk_score": 36,
-      "flags": [
-        {
-          "rule": "rapid_resubmission",
-          "severity": 3,
-          "evidence": "Rapid re-submission detected for member MEM-0080 and diagnosis K35. Claim CLM-00080 was submitted 6.0 day(s) from claim CLM-01860."
+          "evidence": "Possible unbundling detected. Claim includes individual procedures PROC-ECG, PROC-BLOOD, PROC-CONSULT that should be billed as bundled code BUNDLE-CARDIAC-CHECK."
         }
       ]
     },
@@ -3069,24 +2836,321 @@
       ]
     },
     {
-      "claim_id": "CLM-00460",
+      "claim_id": "CLM-00444",
       "risk_score": 36,
       "flags": [
         {
-          "rule": "unbundling",
+          "rule": "rapid_resubmission",
           "severity": 3,
-          "evidence": "Possible unbundling detected. Claim includes individual procedures PROC-ECG, PROC-BLOOD, PROC-CONSULT that should be billed as bundled code BUNDLE-CARDIAC-CHECK."
+          "evidence": "Rapid re-submission detected for member MEM-0444 and diagnosis E11. Claim CLM-00444 was submitted 4.0 day(s) from claim CLM-01974."
         }
       ]
     },
     {
-      "claim_id": "CLM-00478",
+      "claim_id": "CLM-00451",
       "risk_score": 36,
       "flags": [
         {
-          "rule": "unbundling",
+          "rule": "rapid_resubmission",
           "severity": 3,
-          "evidence": "Possible unbundling detected. Claim includes individual procedures PROC-ECG, PROC-BLOOD, PROC-CONSULT that should be billed as bundled code BUNDLE-CARDIAC-CHECK."
+          "evidence": "Rapid re-submission detected for member MEM-0451 and diagnosis M23. Claim CLM-00451 was submitted 6.0 day(s) from claim CLM-01825."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-00452",
+      "risk_score": 36,
+      "flags": [
+        {
+          "rule": "rapid_resubmission",
+          "severity": 3,
+          "evidence": "Rapid re-submission detected for member MEM-0452 and diagnosis M23. Claim CLM-00452 was submitted 6.0 day(s) from claim CLM-01826."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-00453",
+      "risk_score": 36,
+      "flags": [
+        {
+          "rule": "rapid_resubmission",
+          "severity": 3,
+          "evidence": "Rapid re-submission detected for member MEM-0453 and diagnosis E11. Claim CLM-00453 was submitted 3.0 day(s) from claim CLM-01827."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-00454",
+      "risk_score": 36,
+      "flags": [
+        {
+          "rule": "rapid_resubmission",
+          "severity": 3,
+          "evidence": "Rapid re-submission detected for member MEM-0454 and diagnosis J20. Claim CLM-00454 was submitted 4.0 day(s) from claim CLM-01828."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-00455",
+      "risk_score": 36,
+      "flags": [
+        {
+          "rule": "rapid_resubmission",
+          "severity": 3,
+          "evidence": "Rapid re-submission detected for member MEM-0455 and diagnosis K02. Claim CLM-00455 was submitted 2.0 day(s) from claim CLM-01829."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-00456",
+      "risk_score": 36,
+      "flags": [
+        {
+          "rule": "rapid_resubmission",
+          "severity": 3,
+          "evidence": "Rapid re-submission detected for member MEM-0456 and diagnosis J20. Claim CLM-00456 was submitted 6.0 day(s) from claim CLM-01830."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-00457",
+      "risk_score": 36,
+      "flags": [
+        {
+          "rule": "rapid_resubmission",
+          "severity": 3,
+          "evidence": "Rapid re-submission detected for member MEM-0457 and diagnosis K02. Claim CLM-00457 was submitted 7.0 day(s) from claim CLM-01831."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-00458",
+      "risk_score": 36,
+      "flags": [
+        {
+          "rule": "rapid_resubmission",
+          "severity": 3,
+          "evidence": "Rapid re-submission detected for member MEM-0458 and diagnosis M23. Claim CLM-00458 was submitted 4.0 day(s) from claim CLM-01832."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-00459",
+      "risk_score": 36,
+      "flags": [
+        {
+          "rule": "rapid_resubmission",
+          "severity": 3,
+          "evidence": "Rapid re-submission detected for member MEM-0459 and diagnosis K35. Claim CLM-00459 was submitted 5.0 day(s) from claim CLM-01833."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-00461",
+      "risk_score": 36,
+      "flags": [
+        {
+          "rule": "rapid_resubmission",
+          "severity": 3,
+          "evidence": "Rapid re-submission detected for member MEM-0461 and diagnosis K35. Claim CLM-00461 was submitted 6.0 day(s) from claim CLM-01835."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-00462",
+      "risk_score": 36,
+      "flags": [
+        {
+          "rule": "rapid_resubmission",
+          "severity": 3,
+          "evidence": "Rapid re-submission detected for member MEM-0462 and diagnosis K04. Claim CLM-00462 was submitted 4.0 day(s) from claim CLM-01836."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-00463",
+      "risk_score": 36,
+      "flags": [
+        {
+          "rule": "rapid_resubmission",
+          "severity": 3,
+          "evidence": "Rapid re-submission detected for member MEM-0463 and diagnosis K35. Claim CLM-00463 was submitted 7.0 day(s) from claim CLM-01837."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-00464",
+      "risk_score": 36,
+      "flags": [
+        {
+          "rule": "rapid_resubmission",
+          "severity": 3,
+          "evidence": "Rapid re-submission detected for member MEM-0464 and diagnosis M23. Claim CLM-00464 was submitted 1.0 day(s) from claim CLM-01838."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-00465",
+      "risk_score": 36,
+      "flags": [
+        {
+          "rule": "rapid_resubmission",
+          "severity": 3,
+          "evidence": "Rapid re-submission detected for member MEM-0465 and diagnosis E11. Claim CLM-00465 was submitted 2.0 day(s) from claim CLM-01839."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-00466",
+      "risk_score": 36,
+      "flags": [
+        {
+          "rule": "rapid_resubmission",
+          "severity": 3,
+          "evidence": "Rapid re-submission detected for member MEM-0466 and diagnosis K35. Claim CLM-00466 was submitted 7.0 day(s) from claim CLM-01840."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-00467",
+      "risk_score": 36,
+      "flags": [
+        {
+          "rule": "rapid_resubmission",
+          "severity": 3,
+          "evidence": "Rapid re-submission detected for member MEM-0467 and diagnosis E11. Claim CLM-00467 was submitted 6.0 day(s) from claim CLM-01841."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-00468",
+      "risk_score": 36,
+      "flags": [
+        {
+          "rule": "rapid_resubmission",
+          "severity": 3,
+          "evidence": "Rapid re-submission detected for member MEM-0468 and diagnosis O80. Claim CLM-00468 was submitted 3.0 day(s) from claim CLM-01842."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-00469",
+      "risk_score": 36,
+      "flags": [
+        {
+          "rule": "rapid_resubmission",
+          "severity": 3,
+          "evidence": "Rapid re-submission detected for member MEM-0469 and diagnosis M23. Claim CLM-00469 was submitted 6.0 day(s) from claim CLM-01843."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-00470",
+      "risk_score": 36,
+      "flags": [
+        {
+          "rule": "rapid_resubmission",
+          "severity": 3,
+          "evidence": "Rapid re-submission detected for member MEM-0470 and diagnosis S83. Claim CLM-00470 was submitted 6.0 day(s) from claim CLM-01844."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-00471",
+      "risk_score": 36,
+      "flags": [
+        {
+          "rule": "rapid_resubmission",
+          "severity": 3,
+          "evidence": "Rapid re-submission detected for member MEM-0471 and diagnosis K35. Claim CLM-00471 was submitted 6.0 day(s) from claim CLM-01845."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-00472",
+      "risk_score": 36,
+      "flags": [
+        {
+          "rule": "rapid_resubmission",
+          "severity": 3,
+          "evidence": "Rapid re-submission detected for member MEM-0472 and diagnosis J20. Claim CLM-00472 was submitted 5.0 day(s) from claim CLM-01846."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-00473",
+      "risk_score": 36,
+      "flags": [
+        {
+          "rule": "rapid_resubmission",
+          "severity": 3,
+          "evidence": "Rapid re-submission detected for member MEM-0473 and diagnosis O80. Claim CLM-00473 was submitted 6.0 day(s) from claim CLM-01847."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-00474",
+      "risk_score": 36,
+      "flags": [
+        {
+          "rule": "rapid_resubmission",
+          "severity": 3,
+          "evidence": "Rapid re-submission detected for member MEM-0474 and diagnosis K02. Claim CLM-00474 was submitted 4.0 day(s) from claim CLM-01848."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-00475",
+      "risk_score": 36,
+      "flags": [
+        {
+          "rule": "rapid_resubmission",
+          "severity": 3,
+          "evidence": "Rapid re-submission detected for member MEM-0475 and diagnosis K35. Claim CLM-00475 was submitted 2.0 day(s) from claim CLM-01849."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-00476",
+      "risk_score": 36,
+      "flags": [
+        {
+          "rule": "rapid_resubmission",
+          "severity": 3,
+          "evidence": "Rapid re-submission detected for member MEM-0476 and diagnosis K35. Claim CLM-00476 was submitted 5.0 day(s) from claim CLM-01850."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-00477",
+      "risk_score": 36,
+      "flags": [
+        {
+          "rule": "rapid_resubmission",
+          "severity": 3,
+          "evidence": "Rapid re-submission detected for member MEM-0477 and diagnosis J20. Claim CLM-00477 was submitted 7.0 day(s) from claim CLM-01851."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-00479",
+      "risk_score": 36,
+      "flags": [
+        {
+          "rule": "rapid_resubmission",
+          "severity": 3,
+          "evidence": "Rapid re-submission detected for member MEM-0479 and diagnosis E11. Claim CLM-00479 was submitted 5.0 day(s) from claim CLM-01853."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-00480",
+      "risk_score": 36,
+      "flags": [
+        {
+          "rule": "rapid_resubmission",
+          "severity": 3,
+          "evidence": "Rapid re-submission detected for member MEM-0480 and diagnosis H52. Claim CLM-00480 was submitted 7.0 day(s) from claim CLM-01854."
         }
       ]
     },
@@ -3164,17 +3228,6 @@
           "rule": "unbundling",
           "severity": 3,
           "evidence": "Possible unbundling detected. Claim includes individual procedures PROC-ECG, PROC-BLOOD, PROC-CONSULT that should be billed as bundled code BUNDLE-CARDIAC-CHECK."
-        }
-      ]
-    },
-    {
-      "claim_id": "CLM-00551",
-      "risk_score": 36,
-      "flags": [
-        {
-          "rule": "rapid_resubmission",
-          "severity": 3,
-          "evidence": "Rapid re-submission detected for member MEM-0051 and diagnosis S83. Claim CLM-00551 was submitted 4.0 day(s) from claim CLM-01831."
         }
       ]
     },
@@ -4741,13 +4794,68 @@
       ]
     },
     {
-      "claim_id": "CLM-01796",
+      "claim_id": "CLM-01825",
       "risk_score": 36,
       "flags": [
         {
-          "rule": "unbundling",
+          "rule": "rapid_resubmission",
           "severity": 3,
-          "evidence": "Possible unbundling detected. Claim includes individual procedures PROC-ECG, PROC-BLOOD, PROC-CONSULT that should be billed as bundled code BUNDLE-CARDIAC-CHECK."
+          "evidence": "Rapid re-submission detected for member MEM-0451 and diagnosis M23. Claim CLM-01825 was submitted 6.0 day(s) from claim CLM-00451."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-01826",
+      "risk_score": 36,
+      "flags": [
+        {
+          "rule": "rapid_resubmission",
+          "severity": 3,
+          "evidence": "Rapid re-submission detected for member MEM-0452 and diagnosis M23. Claim CLM-01826 was submitted 6.0 day(s) from claim CLM-00452."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-01827",
+      "risk_score": 36,
+      "flags": [
+        {
+          "rule": "rapid_resubmission",
+          "severity": 3,
+          "evidence": "Rapid re-submission detected for member MEM-0453 and diagnosis E11. Claim CLM-01827 was submitted 3.0 day(s) from claim CLM-00453."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-01828",
+      "risk_score": 36,
+      "flags": [
+        {
+          "rule": "rapid_resubmission",
+          "severity": 3,
+          "evidence": "Rapid re-submission detected for member MEM-0454 and diagnosis J20. Claim CLM-01828 was submitted 4.0 day(s) from claim CLM-00454."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-01829",
+      "risk_score": 36,
+      "flags": [
+        {
+          "rule": "rapid_resubmission",
+          "severity": 3,
+          "evidence": "Rapid re-submission detected for member MEM-0455 and diagnosis K02. Claim CLM-01829 was submitted 2.0 day(s) from claim CLM-00455."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-01830",
+      "risk_score": 36,
+      "flags": [
+        {
+          "rule": "rapid_resubmission",
+          "severity": 3,
+          "evidence": "Rapid re-submission detected for member MEM-0456 and diagnosis J20. Claim CLM-01830 was submitted 6.0 day(s) from claim CLM-00456."
         }
       ]
     },
@@ -4758,7 +4866,7 @@
         {
           "rule": "rapid_resubmission",
           "severity": 3,
-          "evidence": "Rapid re-submission detected for member MEM-0051 and diagnosis S83. Claim CLM-01831 was submitted 4.0 day(s) from claim CLM-00051."
+          "evidence": "Rapid re-submission detected for member MEM-0457 and diagnosis K02. Claim CLM-01831 was submitted 7.0 day(s) from claim CLM-00457."
         }
       ]
     },
@@ -4769,18 +4877,7 @@
         {
           "rule": "rapid_resubmission",
           "severity": 3,
-          "evidence": "Rapid re-submission detected for member MEM-0052 and diagnosis M23. Claim CLM-01832 was submitted 2.0 day(s) from claim CLM-00052."
-        }
-      ]
-    },
-    {
-      "claim_id": "CLM-01834",
-      "risk_score": 36,
-      "flags": [
-        {
-          "rule": "rapid_resubmission",
-          "severity": 3,
-          "evidence": "Rapid re-submission detected for member MEM-0054 and diagnosis E11. Claim CLM-01834 was submitted 4.0 day(s) from claim CLM-00054."
+          "evidence": "Rapid re-submission detected for member MEM-0458 and diagnosis M23. Claim CLM-01832 was submitted 4.0 day(s) from claim CLM-00458."
         }
       ]
     },
@@ -4791,7 +4888,7 @@
         {
           "rule": "rapid_resubmission",
           "severity": 3,
-          "evidence": "Rapid re-submission detected for member MEM-0055 and diagnosis S83. Claim CLM-01835 was submitted 4.0 day(s) from claim CLM-00055."
+          "evidence": "Rapid re-submission detected for member MEM-0461 and diagnosis K35. Claim CLM-01835 was submitted 6.0 day(s) from claim CLM-00461."
         }
       ]
     },
@@ -4802,7 +4899,7 @@
         {
           "rule": "rapid_resubmission",
           "severity": 3,
-          "evidence": "Rapid re-submission detected for member MEM-0056 and diagnosis K35. Claim CLM-01836 was submitted 4.0 day(s) from claim CLM-00056."
+          "evidence": "Rapid re-submission detected for member MEM-0462 and diagnosis K04. Claim CLM-01836 was submitted 4.0 day(s) from claim CLM-00462."
         }
       ]
     },
@@ -4813,7 +4910,7 @@
         {
           "rule": "rapid_resubmission",
           "severity": 3,
-          "evidence": "Rapid re-submission detected for member MEM-0057 and diagnosis J20. Claim CLM-01837 was submitted 2.0 day(s) from claim CLM-00057."
+          "evidence": "Rapid re-submission detected for member MEM-0463 and diagnosis K35. Claim CLM-01837 was submitted 7.0 day(s) from claim CLM-00463."
         }
       ]
     },
@@ -4824,7 +4921,7 @@
         {
           "rule": "rapid_resubmission",
           "severity": 3,
-          "evidence": "Rapid re-submission detected for member MEM-0058 and diagnosis J20. Claim CLM-01838 was submitted 3.0 day(s) from claim CLM-00058."
+          "evidence": "Rapid re-submission detected for member MEM-0464 and diagnosis M23. Claim CLM-01838 was submitted 1.0 day(s) from claim CLM-00464."
         }
       ]
     },
@@ -4835,7 +4932,7 @@
         {
           "rule": "rapid_resubmission",
           "severity": 3,
-          "evidence": "Rapid re-submission detected for member MEM-0059 and diagnosis O80. Claim CLM-01839 was submitted 6.0 day(s) from claim CLM-00059."
+          "evidence": "Rapid re-submission detected for member MEM-0465 and diagnosis E11. Claim CLM-01839 was submitted 2.0 day(s) from claim CLM-00465."
         }
       ]
     },
@@ -4846,7 +4943,18 @@
         {
           "rule": "rapid_resubmission",
           "severity": 3,
-          "evidence": "Rapid re-submission detected for member MEM-0060 and diagnosis H52. Claim CLM-01840 was submitted 3.0 day(s) from claim CLM-00060."
+          "evidence": "Rapid re-submission detected for member MEM-0466 and diagnosis K35. Claim CLM-01840 was submitted 7.0 day(s) from claim CLM-00466."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-01841",
+      "risk_score": 36,
+      "flags": [
+        {
+          "rule": "rapid_resubmission",
+          "severity": 3,
+          "evidence": "Rapid re-submission detected for member MEM-0467 and diagnosis E11. Claim CLM-01841 was submitted 6.0 day(s) from claim CLM-00467."
         }
       ]
     },
@@ -4857,18 +4965,7 @@
         {
           "rule": "rapid_resubmission",
           "severity": 3,
-          "evidence": "Rapid re-submission detected for member MEM-0062 and diagnosis K02. Claim CLM-01842 was submitted 1.0 day(s) from claim CLM-00062."
-        }
-      ]
-    },
-    {
-      "claim_id": "CLM-01843",
-      "risk_score": 36,
-      "flags": [
-        {
-          "rule": "rapid_resubmission",
-          "severity": 3,
-          "evidence": "Rapid re-submission detected for member MEM-0063 and diagnosis O80. Claim CLM-01843 was submitted 3.0 day(s) from claim CLM-00063."
+          "evidence": "Rapid re-submission detected for member MEM-0468 and diagnosis O80. Claim CLM-01842 was submitted 3.0 day(s) from claim CLM-00468."
         }
       ]
     },
@@ -4879,7 +4976,7 @@
         {
           "rule": "rapid_resubmission",
           "severity": 3,
-          "evidence": "Rapid re-submission detected for member MEM-0064 and diagnosis O80. Claim CLM-01844 was submitted 5.0 day(s) from claim CLM-00064."
+          "evidence": "Rapid re-submission detected for member MEM-0470 and diagnosis S83. Claim CLM-01844 was submitted 6.0 day(s) from claim CLM-00470."
         }
       ]
     },
@@ -4890,7 +4987,7 @@
         {
           "rule": "rapid_resubmission",
           "severity": 3,
-          "evidence": "Rapid re-submission detected for member MEM-0065 and diagnosis S83. Claim CLM-01845 was submitted 2.0 day(s) from claim CLM-00065."
+          "evidence": "Rapid re-submission detected for member MEM-0471 and diagnosis K35. Claim CLM-01845 was submitted 6.0 day(s) from claim CLM-00471."
         }
       ]
     },
@@ -4901,7 +4998,7 @@
         {
           "rule": "rapid_resubmission",
           "severity": 3,
-          "evidence": "Rapid re-submission detected for member MEM-0066 and diagnosis K02. Claim CLM-01846 was submitted 1.0 day(s) from claim CLM-00066."
+          "evidence": "Rapid re-submission detected for member MEM-0472 and diagnosis J20. Claim CLM-01846 was submitted 5.0 day(s) from claim CLM-00472."
         }
       ]
     },
@@ -4912,7 +5009,7 @@
         {
           "rule": "rapid_resubmission",
           "severity": 3,
-          "evidence": "Rapid re-submission detected for member MEM-0067 and diagnosis J20. Claim CLM-01847 was submitted 2.0 day(s) from claim CLM-00067."
+          "evidence": "Rapid re-submission detected for member MEM-0473 and diagnosis O80. Claim CLM-01847 was submitted 6.0 day(s) from claim CLM-00473."
         }
       ]
     },
@@ -4923,29 +5020,7 @@
         {
           "rule": "rapid_resubmission",
           "severity": 3,
-          "evidence": "Rapid re-submission detected for member MEM-0068 and diagnosis J20. Claim CLM-01848 was submitted 7.0 day(s) from claim CLM-00068."
-        }
-      ]
-    },
-    {
-      "claim_id": "CLM-01849",
-      "risk_score": 36,
-      "flags": [
-        {
-          "rule": "rapid_resubmission",
-          "severity": 3,
-          "evidence": "Rapid re-submission detected for member MEM-0069 and diagnosis K04. Claim CLM-01849 was submitted 1.0 day(s) from claim CLM-00069."
-        }
-      ]
-    },
-    {
-      "claim_id": "CLM-01850",
-      "risk_score": 36,
-      "flags": [
-        {
-          "rule": "rapid_resubmission",
-          "severity": 3,
-          "evidence": "Rapid re-submission detected for member MEM-0070 and diagnosis E11. Claim CLM-01850 was submitted 1.0 day(s) from claim CLM-00070."
+          "evidence": "Rapid re-submission detected for member MEM-0474 and diagnosis K02. Claim CLM-01848 was submitted 4.0 day(s) from claim CLM-00474."
         }
       ]
     },
@@ -4956,18 +5031,7 @@
         {
           "rule": "rapid_resubmission",
           "severity": 3,
-          "evidence": "Rapid re-submission detected for member MEM-0071 and diagnosis K04. Claim CLM-01851 was submitted 5.0 day(s) from claim CLM-00071."
-        }
-      ]
-    },
-    {
-      "claim_id": "CLM-01852",
-      "risk_score": 36,
-      "flags": [
-        {
-          "rule": "rapid_resubmission",
-          "severity": 3,
-          "evidence": "Rapid re-submission detected for member MEM-0072 and diagnosis M23. Claim CLM-01852 was submitted 2.0 day(s) from claim CLM-00072."
+          "evidence": "Rapid re-submission detected for member MEM-0477 and diagnosis J20. Claim CLM-01851 was submitted 7.0 day(s) from claim CLM-00477."
         }
       ]
     },
@@ -4978,7 +5042,7 @@
         {
           "rule": "rapid_resubmission",
           "severity": 3,
-          "evidence": "Rapid re-submission detected for member MEM-0073 and diagnosis J20. Claim CLM-01853 was submitted 3.0 day(s) from claim CLM-00073."
+          "evidence": "Rapid re-submission detected for member MEM-0479 and diagnosis E11. Claim CLM-01853 was submitted 5.0 day(s) from claim CLM-00479."
         }
       ]
     },
@@ -4989,62 +5053,73 @@
         {
           "rule": "rapid_resubmission",
           "severity": 3,
-          "evidence": "Rapid re-submission detected for member MEM-0074 and diagnosis O80. Claim CLM-01854 was submitted 4.0 day(s) from claim CLM-00074."
+          "evidence": "Rapid re-submission detected for member MEM-0480 and diagnosis H52. Claim CLM-01854 was submitted 7.0 day(s) from claim CLM-00480."
         }
       ]
     },
     {
-      "claim_id": "CLM-01855",
+      "claim_id": "CLM-01941",
       "risk_score": 36,
       "flags": [
         {
-          "rule": "rapid_resubmission",
+          "rule": "weekend_anomaly",
           "severity": 3,
-          "evidence": "Rapid re-submission detected for member MEM-0075 and diagnosis H52. Claim CLM-01855 was submitted 7.0 day(s) from claim CLM-00075."
+          "evidence": "Weekend surgical anomaly detected. Claim contains surgical procedure(s) BUNDLE-KNEE-SURGERY on weekend date 2024-02-03, while provider PRV-046 has only 4.30% historical weekend volume."
         }
       ]
     },
     {
-      "claim_id": "CLM-01856",
+      "claim_id": "CLM-01942",
       "risk_score": 36,
       "flags": [
         {
-          "rule": "rapid_resubmission",
+          "rule": "weekend_anomaly",
           "severity": 3,
-          "evidence": "Rapid re-submission detected for member MEM-0076 and diagnosis K04. Claim CLM-01856 was submitted 2.0 day(s) from claim CLM-00076."
+          "evidence": "Weekend surgical anomaly detected. Claim contains surgical procedure(s) BUNDLE-KNEE-SURGERY on weekend date 2024-02-04, while provider PRV-047 has only 4.40% historical weekend volume."
         }
       ]
     },
     {
-      "claim_id": "CLM-01858",
+      "claim_id": "CLM-01943",
       "risk_score": 36,
       "flags": [
         {
-          "rule": "rapid_resubmission",
+          "rule": "weekend_anomaly",
           "severity": 3,
-          "evidence": "Rapid re-submission detected for member MEM-0078 and diagnosis K35. Claim CLM-01858 was submitted 3.0 day(s) from claim CLM-00078."
+          "evidence": "Weekend surgical anomaly detected. Claim contains surgical procedure(s) BUNDLE-KNEE-SURGERY on weekend date 2024-03-02, while provider PRV-048 has only 4.35% historical weekend volume."
         }
       ]
     },
     {
-      "claim_id": "CLM-01859",
+      "claim_id": "CLM-01944",
       "risk_score": 36,
       "flags": [
         {
-          "rule": "rapid_resubmission",
+          "rule": "weekend_anomaly",
           "severity": 3,
-          "evidence": "Rapid re-submission detected for member MEM-0079 and diagnosis M23. Claim CLM-01859 was submitted 1.0 day(s) from claim CLM-00079."
+          "evidence": "Weekend surgical anomaly detected. Claim contains surgical procedure(s) BUNDLE-KNEE-SURGERY on weekend date 2024-03-03, while provider PRV-049 has only 4.21% historical weekend volume."
         }
       ]
     },
     {
-      "claim_id": "CLM-01860",
+      "claim_id": "CLM-01945",
       "risk_score": 36,
       "flags": [
         {
-          "rule": "rapid_resubmission",
+          "rule": "weekend_anomaly",
           "severity": 3,
-          "evidence": "Rapid re-submission detected for member MEM-0080 and diagnosis K35. Claim CLM-01860 was submitted 6.0 day(s) from claim CLM-00080."
+          "evidence": "Weekend surgical anomaly detected. Claim contains surgical procedure(s) BUNDLE-KNEE-SURGERY on weekend date 2024-04-06, while provider PRV-050 has only 4.40% historical weekend volume."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-01946",
+      "risk_score": 36,
+      "flags": [
+        {
+          "rule": "weekend_anomaly",
+          "severity": 3,
+          "evidence": "Weekend surgical anomaly detected. Claim contains surgical procedure(s) BUNDLE-KNEE-SURGERY on weekend date 2024-04-07, while provider PRV-046 has only 4.30% historical weekend volume."
         }
       ]
     },
@@ -5055,7 +5130,7 @@
         {
           "rule": "weekend_anomaly",
           "severity": 3,
-          "evidence": "Weekend surgical anomaly detected. Claim contains surgical procedure(s) BUNDLE-KNEE-SURGERY on weekend date 2024-02-03, while provider PRV-046 has only 4.90% historical weekend volume."
+          "evidence": "Weekend surgical anomaly detected. Claim contains surgical procedure(s) BUNDLE-KNEE-SURGERY on weekend date 2024-05-04, while provider PRV-047 has only 4.40% historical weekend volume."
         }
       ]
     },
@@ -5066,7 +5141,7 @@
         {
           "rule": "weekend_anomaly",
           "severity": 3,
-          "evidence": "Weekend surgical anomaly detected. Claim contains surgical procedure(s) BUNDLE-KNEE-SURGERY on weekend date 2024-02-04, while provider PRV-047 has only 4.12% historical weekend volume."
+          "evidence": "Weekend surgical anomaly detected. Claim contains surgical procedure(s) BUNDLE-KNEE-SURGERY on weekend date 2024-05-05, while provider PRV-048 has only 4.35% historical weekend volume."
         }
       ]
     },
@@ -5077,7 +5152,7 @@
         {
           "rule": "weekend_anomaly",
           "severity": 3,
-          "evidence": "Weekend surgical anomaly detected. Claim contains surgical procedure(s) BUNDLE-KNEE-SURGERY on weekend date 2024-03-02, while provider PRV-048 has only 4.08% historical weekend volume."
+          "evidence": "Weekend surgical anomaly detected. Claim contains surgical procedure(s) BUNDLE-KNEE-SURGERY on weekend date 2024-06-01, while provider PRV-049 has only 4.21% historical weekend volume."
         }
       ]
     },
@@ -5088,7 +5163,18 @@
         {
           "rule": "weekend_anomaly",
           "severity": 3,
-          "evidence": "Weekend surgical anomaly detected. Claim contains surgical procedure(s) BUNDLE-KNEE-SURGERY on weekend date 2024-03-03, while provider PRV-049 has only 4.95% historical weekend volume."
+          "evidence": "Weekend surgical anomaly detected. Claim contains surgical procedure(s) BUNDLE-KNEE-SURGERY on weekend date 2024-06-02, while provider PRV-050 has only 4.40% historical weekend volume."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-01951",
+      "risk_score": 36,
+      "flags": [
+        {
+          "rule": "weekend_anomaly",
+          "severity": 3,
+          "evidence": "Weekend surgical anomaly detected. Claim contains surgical procedure(s) BUNDLE-KNEE-SURGERY on weekend date 2024-02-03, while provider PRV-046 has only 4.30% historical weekend volume."
         }
       ]
     },
@@ -5099,7 +5185,7 @@
         {
           "rule": "weekend_anomaly",
           "severity": 3,
-          "evidence": "Weekend surgical anomaly detected. Claim contains surgical procedure(s) BUNDLE-KNEE-SURGERY on weekend date 2024-04-07, while provider PRV-046 has only 4.90% historical weekend volume."
+          "evidence": "Weekend surgical anomaly detected. Claim contains surgical procedure(s) BUNDLE-KNEE-SURGERY on weekend date 2024-02-04, while provider PRV-047 has only 4.40% historical weekend volume."
         }
       ]
     },
@@ -5110,7 +5196,7 @@
         {
           "rule": "weekend_anomaly",
           "severity": 3,
-          "evidence": "Weekend surgical anomaly detected. Claim contains surgical procedure(s) BUNDLE-KNEE-SURGERY on weekend date 2024-05-04, while provider PRV-047 has only 4.12% historical weekend volume."
+          "evidence": "Weekend surgical anomaly detected. Claim contains surgical procedure(s) BUNDLE-KNEE-SURGERY on weekend date 2024-03-02, while provider PRV-048 has only 4.35% historical weekend volume."
         }
       ]
     },
@@ -5121,7 +5207,7 @@
         {
           "rule": "weekend_anomaly",
           "severity": 3,
-          "evidence": "Weekend surgical anomaly detected. Claim contains surgical procedure(s) BUNDLE-KNEE-SURGERY on weekend date 2024-05-05, while provider PRV-048 has only 4.08% historical weekend volume."
+          "evidence": "Weekend surgical anomaly detected. Claim contains surgical procedure(s) BUNDLE-KNEE-SURGERY on weekend date 2024-03-03, while provider PRV-049 has only 4.21% historical weekend volume."
         }
       ]
     },
@@ -5132,7 +5218,18 @@
         {
           "rule": "weekend_anomaly",
           "severity": 3,
-          "evidence": "Weekend surgical anomaly detected. Claim contains surgical procedure(s) BUNDLE-KNEE-SURGERY on weekend date 2024-06-01, while provider PRV-049 has only 4.95% historical weekend volume."
+          "evidence": "Weekend surgical anomaly detected. Claim contains surgical procedure(s) BUNDLE-KNEE-SURGERY on weekend date 2024-04-06, while provider PRV-050 has only 4.40% historical weekend volume."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-01956",
+      "risk_score": 36,
+      "flags": [
+        {
+          "rule": "weekend_anomaly",
+          "severity": 3,
+          "evidence": "Weekend surgical anomaly detected. Claim contains surgical procedure(s) BUNDLE-KNEE-SURGERY on weekend date 2024-04-07, while provider PRV-046 has only 4.30% historical weekend volume."
         }
       ]
     },
@@ -5143,7 +5240,7 @@
         {
           "rule": "weekend_anomaly",
           "severity": 3,
-          "evidence": "Weekend surgical anomaly detected. Claim contains surgical procedure(s) BUNDLE-KNEE-SURGERY on weekend date 2024-02-03, while provider PRV-046 has only 4.90% historical weekend volume."
+          "evidence": "Weekend surgical anomaly detected. Claim contains surgical procedure(s) BUNDLE-KNEE-SURGERY on weekend date 2024-05-04, while provider PRV-047 has only 4.40% historical weekend volume."
         }
       ]
     },
@@ -5154,7 +5251,7 @@
         {
           "rule": "weekend_anomaly",
           "severity": 3,
-          "evidence": "Weekend surgical anomaly detected. Claim contains surgical procedure(s) BUNDLE-KNEE-SURGERY on weekend date 2024-02-04, while provider PRV-047 has only 4.12% historical weekend volume."
+          "evidence": "Weekend surgical anomaly detected. Claim contains surgical procedure(s) BUNDLE-KNEE-SURGERY on weekend date 2024-05-05, while provider PRV-048 has only 4.35% historical weekend volume."
         }
       ]
     },
@@ -5165,7 +5262,7 @@
         {
           "rule": "weekend_anomaly",
           "severity": 3,
-          "evidence": "Weekend surgical anomaly detected. Claim contains surgical procedure(s) BUNDLE-KNEE-SURGERY on weekend date 2024-03-02, while provider PRV-048 has only 4.08% historical weekend volume."
+          "evidence": "Weekend surgical anomaly detected. Claim contains surgical procedure(s) BUNDLE-KNEE-SURGERY on weekend date 2024-06-01, while provider PRV-049 has only 4.21% historical weekend volume."
         }
       ]
     },
@@ -5176,51 +5273,73 @@
         {
           "rule": "weekend_anomaly",
           "severity": 3,
-          "evidence": "Weekend surgical anomaly detected. Claim contains surgical procedure(s) BUNDLE-KNEE-SURGERY on weekend date 2024-03-03, while provider PRV-049 has only 4.95% historical weekend volume."
+          "evidence": "Weekend surgical anomaly detected. Claim contains surgical procedure(s) BUNDLE-KNEE-SURGERY on weekend date 2024-06-02, while provider PRV-050 has only 4.40% historical weekend volume."
         }
       ]
     },
     {
-      "claim_id": "CLM-01962",
-      "risk_score": 36,
+      "claim_id": "CLM-01981",
+      "risk_score": 16,
       "flags": [
         {
-          "rule": "weekend_anomaly",
-          "severity": 3,
-          "evidence": "Weekend surgical anomaly detected. Claim contains surgical procedure(s) BUNDLE-KNEE-SURGERY on weekend date 2024-04-07, while provider PRV-046 has only 4.90% historical weekend volume."
+          "rule": "amount_clustering",
+          "severity": 2,
+          "evidence": "Amount clustering detected. Submitted amount 49967 is 99.93% of the 50000 auto-approval threshold."
         }
       ]
     },
     {
-      "claim_id": "CLM-01963",
-      "risk_score": 36,
+      "claim_id": "CLM-01982",
+      "risk_score": 16,
       "flags": [
         {
-          "rule": "weekend_anomaly",
-          "severity": 3,
-          "evidence": "Weekend surgical anomaly detected. Claim contains surgical procedure(s) BUNDLE-KNEE-SURGERY on weekend date 2024-05-04, while provider PRV-047 has only 4.12% historical weekend volume."
+          "rule": "amount_clustering",
+          "severity": 2,
+          "evidence": "Amount clustering detected. Submitted amount 48923 is 97.85% of the 50000 auto-approval threshold."
         }
       ]
     },
     {
-      "claim_id": "CLM-01964",
-      "risk_score": 36,
+      "claim_id": "CLM-01983",
+      "risk_score": 16,
       "flags": [
         {
-          "rule": "weekend_anomaly",
-          "severity": 3,
-          "evidence": "Weekend surgical anomaly detected. Claim contains surgical procedure(s) BUNDLE-KNEE-SURGERY on weekend date 2024-05-05, while provider PRV-048 has only 4.08% historical weekend volume."
+          "rule": "amount_clustering",
+          "severity": 2,
+          "evidence": "Amount clustering detected. Submitted amount 48616 is 97.23% of the 50000 auto-approval threshold."
         }
       ]
     },
     {
-      "claim_id": "CLM-01965",
-      "risk_score": 36,
+      "claim_id": "CLM-01984",
+      "risk_score": 16,
       "flags": [
         {
-          "rule": "weekend_anomaly",
-          "severity": 3,
-          "evidence": "Weekend surgical anomaly detected. Claim contains surgical procedure(s) BUNDLE-KNEE-SURGERY on weekend date 2024-06-01, while provider PRV-049 has only 4.95% historical weekend volume."
+          "rule": "amount_clustering",
+          "severity": 2,
+          "evidence": "Amount clustering detected. Submitted amount 47800 is 95.60% of the 50000 auto-approval threshold."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-01985",
+      "risk_score": 16,
+      "flags": [
+        {
+          "rule": "amount_clustering",
+          "severity": 2,
+          "evidence": "Amount clustering detected. Submitted amount 48989 is 97.98% of the 50000 auto-approval threshold."
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-01986",
+      "risk_score": 16,
+      "flags": [
+        {
+          "rule": "amount_clustering",
+          "severity": 2,
+          "evidence": "Amount clustering detected. Submitted amount 49865 is 99.73% of the 50000 auto-approval threshold."
         }
       ]
     },
@@ -5465,6 +5584,146 @@
     },
     {
       "claim_id": "CLM-00050",
+      "risk_score": 0,
+      "flags": []
+    },
+    {
+      "claim_id": "CLM-00051",
+      "risk_score": 0,
+      "flags": []
+    },
+    {
+      "claim_id": "CLM-00052",
+      "risk_score": 0,
+      "flags": []
+    },
+    {
+      "claim_id": "CLM-00053",
+      "risk_score": 0,
+      "flags": []
+    },
+    {
+      "claim_id": "CLM-00054",
+      "risk_score": 0,
+      "flags": []
+    },
+    {
+      "claim_id": "CLM-00055",
+      "risk_score": 0,
+      "flags": []
+    },
+    {
+      "claim_id": "CLM-00056",
+      "risk_score": 0,
+      "flags": []
+    },
+    {
+      "claim_id": "CLM-00057",
+      "risk_score": 0,
+      "flags": []
+    },
+    {
+      "claim_id": "CLM-00058",
+      "risk_score": 0,
+      "flags": []
+    },
+    {
+      "claim_id": "CLM-00059",
+      "risk_score": 0,
+      "flags": []
+    },
+    {
+      "claim_id": "CLM-00060",
+      "risk_score": 0,
+      "flags": []
+    },
+    {
+      "claim_id": "CLM-00061",
+      "risk_score": 0,
+      "flags": []
+    },
+    {
+      "claim_id": "CLM-00062",
+      "risk_score": 0,
+      "flags": []
+    },
+    {
+      "claim_id": "CLM-00063",
+      "risk_score": 0,
+      "flags": []
+    },
+    {
+      "claim_id": "CLM-00064",
+      "risk_score": 0,
+      "flags": []
+    },
+    {
+      "claim_id": "CLM-00065",
+      "risk_score": 0,
+      "flags": []
+    },
+    {
+      "claim_id": "CLM-00066",
+      "risk_score": 0,
+      "flags": []
+    },
+    {
+      "claim_id": "CLM-00067",
+      "risk_score": 0,
+      "flags": []
+    },
+    {
+      "claim_id": "CLM-00068",
+      "risk_score": 0,
+      "flags": []
+    },
+    {
+      "claim_id": "CLM-00069",
+      "risk_score": 0,
+      "flags": []
+    },
+    {
+      "claim_id": "CLM-00070",
+      "risk_score": 0,
+      "flags": []
+    },
+    {
+      "claim_id": "CLM-00071",
+      "risk_score": 0,
+      "flags": []
+    },
+    {
+      "claim_id": "CLM-00072",
+      "risk_score": 0,
+      "flags": []
+    },
+    {
+      "claim_id": "CLM-00073",
+      "risk_score": 0,
+      "flags": []
+    },
+    {
+      "claim_id": "CLM-00074",
+      "risk_score": 0,
+      "flags": []
+    },
+    {
+      "claim_id": "CLM-00075",
+      "risk_score": 0,
+      "flags": []
+    },
+    {
+      "claim_id": "CLM-00078",
+      "risk_score": 0,
+      "flags": []
+    },
+    {
+      "claim_id": "CLM-00079",
+      "risk_score": 0,
+      "flags": []
+    },
+    {
+      "claim_id": "CLM-00080",
       "risk_score": 0,
       "flags": []
     },
@@ -7044,11 +7303,6 @@
       "flags": []
     },
     {
-      "claim_id": "CLM-00444",
-      "risk_score": 0,
-      "flags": []
-    },
-    {
       "claim_id": "CLM-00445",
       "risk_score": 0,
       "flags": []
@@ -7075,146 +7329,6 @@
     },
     {
       "claim_id": "CLM-00450",
-      "risk_score": 0,
-      "flags": []
-    },
-    {
-      "claim_id": "CLM-00451",
-      "risk_score": 0,
-      "flags": []
-    },
-    {
-      "claim_id": "CLM-00452",
-      "risk_score": 0,
-      "flags": []
-    },
-    {
-      "claim_id": "CLM-00453",
-      "risk_score": 0,
-      "flags": []
-    },
-    {
-      "claim_id": "CLM-00454",
-      "risk_score": 0,
-      "flags": []
-    },
-    {
-      "claim_id": "CLM-00455",
-      "risk_score": 0,
-      "flags": []
-    },
-    {
-      "claim_id": "CLM-00456",
-      "risk_score": 0,
-      "flags": []
-    },
-    {
-      "claim_id": "CLM-00457",
-      "risk_score": 0,
-      "flags": []
-    },
-    {
-      "claim_id": "CLM-00458",
-      "risk_score": 0,
-      "flags": []
-    },
-    {
-      "claim_id": "CLM-00459",
-      "risk_score": 0,
-      "flags": []
-    },
-    {
-      "claim_id": "CLM-00461",
-      "risk_score": 0,
-      "flags": []
-    },
-    {
-      "claim_id": "CLM-00462",
-      "risk_score": 0,
-      "flags": []
-    },
-    {
-      "claim_id": "CLM-00463",
-      "risk_score": 0,
-      "flags": []
-    },
-    {
-      "claim_id": "CLM-00464",
-      "risk_score": 0,
-      "flags": []
-    },
-    {
-      "claim_id": "CLM-00465",
-      "risk_score": 0,
-      "flags": []
-    },
-    {
-      "claim_id": "CLM-00466",
-      "risk_score": 0,
-      "flags": []
-    },
-    {
-      "claim_id": "CLM-00467",
-      "risk_score": 0,
-      "flags": []
-    },
-    {
-      "claim_id": "CLM-00468",
-      "risk_score": 0,
-      "flags": []
-    },
-    {
-      "claim_id": "CLM-00469",
-      "risk_score": 0,
-      "flags": []
-    },
-    {
-      "claim_id": "CLM-00470",
-      "risk_score": 0,
-      "flags": []
-    },
-    {
-      "claim_id": "CLM-00471",
-      "risk_score": 0,
-      "flags": []
-    },
-    {
-      "claim_id": "CLM-00472",
-      "risk_score": 0,
-      "flags": []
-    },
-    {
-      "claim_id": "CLM-00473",
-      "risk_score": 0,
-      "flags": []
-    },
-    {
-      "claim_id": "CLM-00474",
-      "risk_score": 0,
-      "flags": []
-    },
-    {
-      "claim_id": "CLM-00475",
-      "risk_score": 0,
-      "flags": []
-    },
-    {
-      "claim_id": "CLM-00476",
-      "risk_score": 0,
-      "flags": []
-    },
-    {
-      "claim_id": "CLM-00477",
-      "risk_score": 0,
-      "flags": []
-    },
-    {
-      "claim_id": "CLM-00479",
-      "risk_score": 0,
-      "flags": []
-    },
-    {
-      "claim_id": "CLM-00480",
       "risk_score": 0,
       "flags": []
     },
@@ -7525,6 +7639,11 @@
     },
     {
       "claim_id": "CLM-00550",
+      "risk_score": 0,
+      "flags": []
+    },
+    {
+      "claim_id": "CLM-00551",
       "risk_score": 0,
       "flags": []
     },
@@ -13025,51 +13144,6 @@
     },
     {
       "claim_id": "CLM-01793",
-      "risk_score": 0,
-      "flags": []
-    },
-    {
-      "claim_id": "CLM-01795",
-      "risk_score": 0,
-      "flags": []
-    },
-    {
-      "claim_id": "CLM-01797",
-      "risk_score": 0,
-      "flags": []
-    },
-    {
-      "claim_id": "CLM-01798",
-      "risk_score": 0,
-      "flags": []
-    },
-    {
-      "claim_id": "CLM-01799",
-      "risk_score": 0,
-      "flags": []
-    },
-    {
-      "claim_id": "CLM-01800",
-      "risk_score": 0,
-      "flags": []
-    },
-    {
-      "claim_id": "CLM-01951",
-      "risk_score": 0,
-      "flags": []
-    },
-    {
-      "claim_id": "CLM-01956",
-      "risk_score": 0,
-      "flags": []
-    },
-    {
-      "claim_id": "CLM-01961",
-      "risk_score": 0,
-      "flags": []
-    },
-    {
-      "claim_id": "CLM-01966",
       "risk_score": 0,
       "flags": []
     }

@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-06-11T00:07:47.077Z",
+  "generated_at": "2026-06-11T00:25:49.124Z",
   "totalClaims": 2000,
-  "actualFraudCount": 194,
-  "predictedFraudCount": 447,
-  "truePositive": 176,
-  "falsePositive": 271,
-  "trueNegative": 1535,
-  "falseNegative": 18,
-  "precision": 0.3937,
-  "recall": 0.9072,
-  "falsePositiveRate": 0.1501,
+  "actualFraudCount": 200,
+  "predictedFraudCount": 450,
+  "truePositive": 180,
+  "falsePositive": 270,
+  "trueNegative": 1530,
+  "falseNegative": 20,
+  "precision": 0.4,
+  "recall": 0.9,
+  "falsePositiveRate": 0.15,
   "threshold": 35,
   "meetsRecallTarget": true,
   "meetsFalsePositiveRateTarget": true,
-  "processingTimeMs": 37
+  "processingTimeMs": 39
 }

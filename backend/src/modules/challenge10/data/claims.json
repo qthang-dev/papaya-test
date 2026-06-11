@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-06-11T00:07:47.069Z",
+  "generated_at": "2026-06-11T00:25:49.116Z",
   "total_claims": 2000,
   "fraud_summary": {
     "duplicate_claim": 30,
@@ -28005,99 +28005,6 @@
     },
     {
       "claim_id": "CLM-01795",
-      "member_id": "MEM-0295",
-      "provider_id": "PRV-034",
-      "provider_name": "Provider 034 Medical Center",
-      "claim_date": "2024-03-22",
-      "claim_type": "INPATIENT",
-      "diagnosis_code": "O80",
-      "procedure_codes": [
-        "BUNDLE-MATERNITY"
-      ],
-      "submitted_amount": 40731,
-      "is_weekend": false,
-      "is_fraud": false
-    },
-    {
-      "claim_id": "CLM-01796",
-      "member_id": "MEM-0296",
-      "provider_id": "PRV-027",
-      "provider_name": "Provider 027 Medical Center",
-      "claim_date": "2024-05-22",
-      "claim_type": "OUTPATIENT",
-      "diagnosis_code": "I10",
-      "procedure_codes": [
-        "PROC-CONSULT",
-        "PROC-BLOOD",
-        "PROC-ECG"
-      ],
-      "submitted_amount": 4674,
-      "is_weekend": false,
-      "is_fraud": false
-    },
-    {
-      "claim_id": "CLM-01797",
-      "member_id": "MEM-0297",
-      "provider_id": "PRV-007",
-      "provider_name": "Provider 007 Medical Center",
-      "claim_date": "2024-04-25",
-      "claim_type": "INPATIENT",
-      "diagnosis_code": "S83",
-      "procedure_codes": [
-        "BUNDLE-KNEE-SURGERY"
-      ],
-      "submitted_amount": 40764,
-      "is_weekend": false,
-      "is_fraud": false
-    },
-    {
-      "claim_id": "CLM-01798",
-      "member_id": "MEM-0298",
-      "provider_id": "PRV-037",
-      "provider_name": "Provider 037 Medical Center",
-      "claim_date": "2024-10-24",
-      "claim_type": "DENTAL",
-      "diagnosis_code": "K02",
-      "procedure_codes": [
-        "PROC-FILLING",
-        "PROC-XRAY"
-      ],
-      "submitted_amount": 4674,
-      "is_weekend": false,
-      "is_fraud": false
-    },
-    {
-      "claim_id": "CLM-01799",
-      "member_id": "MEM-0299",
-      "provider_id": "PRV-021",
-      "provider_name": "Provider 021 Medical Center",
-      "claim_date": "2024-12-06",
-      "claim_type": "INPATIENT",
-      "diagnosis_code": "O80",
-      "procedure_codes": [
-        "BUNDLE-MATERNITY"
-      ],
-      "submitted_amount": 35145,
-      "is_weekend": false,
-      "is_fraud": false
-    },
-    {
-      "claim_id": "CLM-01800",
-      "member_id": "MEM-0300",
-      "provider_id": "PRV-034",
-      "provider_name": "Provider 034 Medical Center",
-      "claim_date": "2024-10-08",
-      "claim_type": "INPATIENT",
-      "diagnosis_code": "S83",
-      "procedure_codes": [
-        "BUNDLE-KNEE-SURGERY"
-      ],
-      "submitted_amount": 40772,
-      "is_weekend": false,
-      "is_fraud": false
-    },
-    {
-      "claim_id": "CLM-01801",
       "member_id": "MEM-0001",
       "provider_id": "PRV-046",
       "provider_name": "Provider 046 Medical Center",
@@ -28115,7 +28022,7 @@
       "fraud_pattern": "duplicate_claim"
     },
     {
-      "claim_id": "CLM-01802",
+      "claim_id": "CLM-01796",
       "member_id": "MEM-0002",
       "provider_id": "PRV-047",
       "provider_name": "Provider 047 Medical Center",
@@ -28132,7 +28039,7 @@
       "fraud_pattern": "duplicate_claim"
     },
     {
-      "claim_id": "CLM-01803",
+      "claim_id": "CLM-01797",
       "member_id": "MEM-0003",
       "provider_id": "PRV-048",
       "provider_name": "Provider 048 Medical Center",
@@ -28149,7 +28056,7 @@
       "fraud_pattern": "duplicate_claim"
     },
     {
-      "claim_id": "CLM-01804",
+      "claim_id": "CLM-01798",
       "member_id": "MEM-0004",
       "provider_id": "PRV-049",
       "provider_name": "Provider 049 Medical Center",
@@ -28165,7 +28072,7 @@
       "fraud_pattern": "duplicate_claim"
     },
     {
-      "claim_id": "CLM-01805",
+      "claim_id": "CLM-01799",
       "member_id": "MEM-0005",
       "provider_id": "PRV-050",
       "provider_name": "Provider 050 Medical Center",
@@ -28183,7 +28090,7 @@
       "fraud_pattern": "duplicate_claim"
     },
     {
-      "claim_id": "CLM-01806",
+      "claim_id": "CLM-01800",
       "member_id": "MEM-0006",
       "provider_id": "PRV-046",
       "provider_name": "Provider 046 Medical Center",
@@ -28200,7 +28107,7 @@
       "fraud_pattern": "duplicate_claim"
     },
     {
-      "claim_id": "CLM-01807",
+      "claim_id": "CLM-01801",
       "member_id": "MEM-0007",
       "provider_id": "PRV-047",
       "provider_name": "Provider 047 Medical Center",
@@ -28217,7 +28124,7 @@
       "fraud_pattern": "duplicate_claim"
     },
     {
-      "claim_id": "CLM-01808",
+      "claim_id": "CLM-01802",
       "member_id": "MEM-0008",
       "provider_id": "PRV-048",
       "provider_name": "Provider 048 Medical Center",
@@ -28233,7 +28140,7 @@
       "fraud_pattern": "duplicate_claim"
     },
     {
-      "claim_id": "CLM-01809",
+      "claim_id": "CLM-01803",
       "member_id": "MEM-0009",
       "provider_id": "PRV-049",
       "provider_name": "Provider 049 Medical Center",
@@ -28249,7 +28156,7 @@
       "fraud_pattern": "duplicate_claim"
     },
     {
-      "claim_id": "CLM-01810",
+      "claim_id": "CLM-01804",
       "member_id": "MEM-0010",
       "provider_id": "PRV-050",
       "provider_name": "Provider 050 Medical Center",
@@ -28266,7 +28173,7 @@
       "fraud_pattern": "duplicate_claim"
     },
     {
-      "claim_id": "CLM-01811",
+      "claim_id": "CLM-01805",
       "member_id": "MEM-0011",
       "provider_id": "PRV-046",
       "provider_name": "Provider 046 Medical Center",
@@ -28283,7 +28190,7 @@
       "fraud_pattern": "duplicate_claim"
     },
     {
-      "claim_id": "CLM-01812",
+      "claim_id": "CLM-01806",
       "member_id": "MEM-0012",
       "provider_id": "PRV-047",
       "provider_name": "Provider 047 Medical Center",
@@ -28300,7 +28207,7 @@
       "fraud_pattern": "duplicate_claim"
     },
     {
-      "claim_id": "CLM-01813",
+      "claim_id": "CLM-01807",
       "member_id": "MEM-0013",
       "provider_id": "PRV-048",
       "provider_name": "Provider 048 Medical Center",
@@ -28316,7 +28223,7 @@
       "fraud_pattern": "duplicate_claim"
     },
     {
-      "claim_id": "CLM-01814",
+      "claim_id": "CLM-01808",
       "member_id": "MEM-0014",
       "provider_id": "PRV-049",
       "provider_name": "Provider 049 Medical Center",
@@ -28334,7 +28241,7 @@
       "fraud_pattern": "duplicate_claim"
     },
     {
-      "claim_id": "CLM-01815",
+      "claim_id": "CLM-01809",
       "member_id": "MEM-0015",
       "provider_id": "PRV-050",
       "provider_name": "Provider 050 Medical Center",
@@ -28350,7 +28257,7 @@
       "fraud_pattern": "duplicate_claim"
     },
     {
-      "claim_id": "CLM-01816",
+      "claim_id": "CLM-01810",
       "member_id": "MEM-0016",
       "provider_id": "PRV-046",
       "provider_name": "Provider 046 Medical Center",
@@ -28367,7 +28274,7 @@
       "fraud_pattern": "duplicate_claim"
     },
     {
-      "claim_id": "CLM-01817",
+      "claim_id": "CLM-01811",
       "member_id": "MEM-0017",
       "provider_id": "PRV-047",
       "provider_name": "Provider 047 Medical Center",
@@ -28383,7 +28290,7 @@
       "fraud_pattern": "duplicate_claim"
     },
     {
-      "claim_id": "CLM-01818",
+      "claim_id": "CLM-01812",
       "member_id": "MEM-0018",
       "provider_id": "PRV-048",
       "provider_name": "Provider 048 Medical Center",
@@ -28400,7 +28307,7 @@
       "fraud_pattern": "duplicate_claim"
     },
     {
-      "claim_id": "CLM-01819",
+      "claim_id": "CLM-01813",
       "member_id": "MEM-0019",
       "provider_id": "PRV-049",
       "provider_name": "Provider 049 Medical Center",
@@ -28416,7 +28323,7 @@
       "fraud_pattern": "duplicate_claim"
     },
     {
-      "claim_id": "CLM-01820",
+      "claim_id": "CLM-01814",
       "member_id": "MEM-0020",
       "provider_id": "PRV-050",
       "provider_name": "Provider 050 Medical Center",
@@ -28433,7 +28340,7 @@
       "fraud_pattern": "duplicate_claim"
     },
     {
-      "claim_id": "CLM-01821",
+      "claim_id": "CLM-01815",
       "member_id": "MEM-0021",
       "provider_id": "PRV-046",
       "provider_name": "Provider 046 Medical Center",
@@ -28450,7 +28357,7 @@
       "fraud_pattern": "duplicate_claim"
     },
     {
-      "claim_id": "CLM-01822",
+      "claim_id": "CLM-01816",
       "member_id": "MEM-0022",
       "provider_id": "PRV-047",
       "provider_name": "Provider 047 Medical Center",
@@ -28467,7 +28374,7 @@
       "fraud_pattern": "duplicate_claim"
     },
     {
-      "claim_id": "CLM-01823",
+      "claim_id": "CLM-01817",
       "member_id": "MEM-0023",
       "provider_id": "PRV-048",
       "provider_name": "Provider 048 Medical Center",
@@ -28484,7 +28391,7 @@
       "fraud_pattern": "duplicate_claim"
     },
     {
-      "claim_id": "CLM-01824",
+      "claim_id": "CLM-01818",
       "member_id": "MEM-0024",
       "provider_id": "PRV-049",
       "provider_name": "Provider 049 Medical Center",
@@ -28501,7 +28408,7 @@
       "fraud_pattern": "duplicate_claim"
     },
     {
-      "claim_id": "CLM-01825",
+      "claim_id": "CLM-01819",
       "member_id": "MEM-0025",
       "provider_id": "PRV-050",
       "provider_name": "Provider 050 Medical Center",
@@ -28519,7 +28426,7 @@
       "fraud_pattern": "duplicate_claim"
     },
     {
-      "claim_id": "CLM-01826",
+      "claim_id": "CLM-01820",
       "member_id": "MEM-0026",
       "provider_id": "PRV-046",
       "provider_name": "Provider 046 Medical Center",
@@ -28535,7 +28442,7 @@
       "fraud_pattern": "duplicate_claim"
     },
     {
-      "claim_id": "CLM-01827",
+      "claim_id": "CLM-01821",
       "member_id": "MEM-0027",
       "provider_id": "PRV-047",
       "provider_name": "Provider 047 Medical Center",
@@ -28551,7 +28458,7 @@
       "fraud_pattern": "duplicate_claim"
     },
     {
-      "claim_id": "CLM-01828",
+      "claim_id": "CLM-01822",
       "member_id": "MEM-0028",
       "provider_id": "PRV-048",
       "provider_name": "Provider 048 Medical Center",
@@ -28568,7 +28475,7 @@
       "fraud_pattern": "duplicate_claim"
     },
     {
-      "claim_id": "CLM-01829",
+      "claim_id": "CLM-01823",
       "member_id": "MEM-0029",
       "provider_id": "PRV-049",
       "provider_name": "Provider 049 Medical Center",
@@ -28584,7 +28491,7 @@
       "fraud_pattern": "duplicate_claim"
     },
     {
-      "claim_id": "CLM-01830",
+      "claim_id": "CLM-01824",
       "member_id": "MEM-0030",
       "provider_id": "PRV-050",
       "provider_name": "Provider 050 Medical Center",
@@ -28600,438 +28507,160 @@
       "fraud_pattern": "duplicate_claim"
     },
     {
-      "claim_id": "CLM-01831",
-      "member_id": "MEM-0051",
-      "provider_id": "PRV-046",
-      "provider_name": "Provider 046 Medical Center",
-      "claim_date": "2024-05-21",
+      "claim_id": "CLM-01825",
+      "member_id": "MEM-0451",
+      "provider_id": "PRV-019",
+      "provider_name": "Provider 019 Medical Center",
+      "claim_date": "2024-11-12",
       "claim_type": "INPATIENT",
-      "diagnosis_code": "S83",
+      "diagnosis_code": "M23",
       "procedure_codes": [
         "BUNDLE-KNEE-SURGERY"
       ],
-      "submitted_amount": 31769,
+      "submitted_amount": 39314,
+      "is_weekend": false,
+      "is_fraud": true,
+      "fraud_pattern": "rapid_resubmission"
+    },
+    {
+      "claim_id": "CLM-01826",
+      "member_id": "MEM-0452",
+      "provider_id": "PRV-032",
+      "provider_name": "Provider 032 Medical Center",
+      "claim_date": "2024-06-03",
+      "claim_type": "INPATIENT",
+      "diagnosis_code": "M23",
+      "procedure_codes": [
+        "BUNDLE-KNEE-SURGERY"
+      ],
+      "submitted_amount": 38848,
+      "is_weekend": false,
+      "is_fraud": true,
+      "fraud_pattern": "rapid_resubmission"
+    },
+    {
+      "claim_id": "CLM-01827",
+      "member_id": "MEM-0453",
+      "provider_id": "PRV-015",
+      "provider_name": "Provider 015 Medical Center",
+      "claim_date": "2024-12-19",
+      "claim_type": "OUTPATIENT",
+      "diagnosis_code": "E11",
+      "procedure_codes": [
+        "PROC-BLOOD",
+        "PROC-CONSULT"
+      ],
+      "submitted_amount": 4541,
+      "is_weekend": false,
+      "is_fraud": true,
+      "fraud_pattern": "rapid_resubmission"
+    },
+    {
+      "claim_id": "CLM-01828",
+      "member_id": "MEM-0454",
+      "provider_id": "PRV-036",
+      "provider_name": "Provider 036 Medical Center",
+      "claim_date": "2024-12-21",
+      "claim_type": "OUTPATIENT",
+      "diagnosis_code": "J20",
+      "procedure_codes": [
+        "PROC-CONSULT",
+        "PROC-CHEST-XRAY"
+      ],
+      "submitted_amount": 4661,
+      "is_weekend": true,
+      "is_fraud": true,
+      "fraud_pattern": "rapid_resubmission"
+    },
+    {
+      "claim_id": "CLM-01829",
+      "member_id": "MEM-0455",
+      "provider_id": "PRV-006",
+      "provider_name": "Provider 006 Medical Center",
+      "claim_date": "2024-06-13",
+      "claim_type": "DENTAL",
+      "diagnosis_code": "K02",
+      "procedure_codes": [
+        "PROC-FILLING",
+        "PROC-XRAY"
+      ],
+      "submitted_amount": 2654,
+      "is_weekend": false,
+      "is_fraud": true,
+      "fraud_pattern": "rapid_resubmission"
+    },
+    {
+      "claim_id": "CLM-01830",
+      "member_id": "MEM-0456",
+      "provider_id": "PRV-037",
+      "provider_name": "Provider 037 Medical Center",
+      "claim_date": "2024-09-15",
+      "claim_type": "OUTPATIENT",
+      "diagnosis_code": "J20",
+      "procedure_codes": [
+        "PROC-CONSULT",
+        "PROC-CHEST-XRAY"
+      ],
+      "submitted_amount": 3816,
+      "is_weekend": true,
+      "is_fraud": true,
+      "fraud_pattern": "rapid_resubmission"
+    },
+    {
+      "claim_id": "CLM-01831",
+      "member_id": "MEM-0457",
+      "provider_id": "PRV-012",
+      "provider_name": "Provider 012 Medical Center",
+      "claim_date": "2024-06-28",
+      "claim_type": "DENTAL",
+      "diagnosis_code": "K02",
+      "procedure_codes": [
+        "PROC-FILLING",
+        "PROC-XRAY"
+      ],
+      "submitted_amount": 2651,
       "is_weekend": false,
       "is_fraud": true,
       "fraud_pattern": "rapid_resubmission"
     },
     {
       "claim_id": "CLM-01832",
-      "member_id": "MEM-0052",
-      "provider_id": "PRV-047",
-      "provider_name": "Provider 047 Medical Center",
-      "claim_date": "2024-11-22",
+      "member_id": "MEM-0458",
+      "provider_id": "PRV-001",
+      "provider_name": "Provider 001 Medical Center",
+      "claim_date": "2024-07-23",
       "claim_type": "INPATIENT",
       "diagnosis_code": "M23",
       "procedure_codes": [
         "BUNDLE-KNEE-SURGERY"
       ],
-      "submitted_amount": 40620,
+      "submitted_amount": 32071,
       "is_weekend": false,
       "is_fraud": true,
       "fraud_pattern": "rapid_resubmission"
     },
     {
       "claim_id": "CLM-01833",
-      "member_id": "MEM-0053",
-      "provider_id": "PRV-048",
-      "provider_name": "Provider 048 Medical Center",
-      "claim_date": "2024-05-02",
-      "claim_type": "INPATIENT",
-      "diagnosis_code": "M23",
-      "procedure_codes": [
-        "BUNDLE-KNEE-SURGERY"
-      ],
-      "submitted_amount": 47469,
-      "is_weekend": false,
-      "is_fraud": true,
-      "fraud_pattern": "rapid_resubmission"
-    },
-    {
-      "claim_id": "CLM-01834",
-      "member_id": "MEM-0054",
-      "provider_id": "PRV-049",
-      "provider_name": "Provider 049 Medical Center",
-      "claim_date": "2024-09-13",
-      "claim_type": "OUTPATIENT",
-      "diagnosis_code": "E11",
-      "procedure_codes": [
-        "PROC-BLOOD",
-        "PROC-CONSULT"
-      ],
-      "submitted_amount": 3267,
-      "is_weekend": false,
-      "is_fraud": true,
-      "fraud_pattern": "rapid_resubmission"
-    },
-    {
-      "claim_id": "CLM-01835",
-      "member_id": "MEM-0055",
-      "provider_id": "PRV-050",
-      "provider_name": "Provider 050 Medical Center",
-      "claim_date": "2024-01-12",
-      "claim_type": "INPATIENT",
-      "diagnosis_code": "S83",
-      "procedure_codes": [
-        "BUNDLE-KNEE-SURGERY"
-      ],
-      "submitted_amount": 31297,
-      "is_weekend": false,
-      "is_fraud": true,
-      "fraud_pattern": "rapid_resubmission"
-    },
-    {
-      "claim_id": "CLM-01836",
-      "member_id": "MEM-0056",
-      "provider_id": "PRV-046",
-      "provider_name": "Provider 046 Medical Center",
-      "claim_date": "2024-03-08",
+      "member_id": "MEM-0459",
+      "provider_id": "PRV-017",
+      "provider_name": "Provider 017 Medical Center",
+      "claim_date": "2024-12-22",
       "claim_type": "INPATIENT",
       "diagnosis_code": "K35",
       "procedure_codes": [
         "BUNDLE-APPENDECTOMY"
       ],
-      "submitted_amount": 31170,
-      "is_weekend": false,
-      "is_fraud": true,
-      "fraud_pattern": "rapid_resubmission"
-    },
-    {
-      "claim_id": "CLM-01837",
-      "member_id": "MEM-0057",
-      "provider_id": "PRV-047",
-      "provider_name": "Provider 047 Medical Center",
-      "claim_date": "2024-11-27",
-      "claim_type": "OUTPATIENT",
-      "diagnosis_code": "J20",
-      "procedure_codes": [
-        "PROC-CONSULT",
-        "PROC-CHEST-XRAY"
-      ],
-      "submitted_amount": 3094,
-      "is_weekend": false,
-      "is_fraud": true,
-      "fraud_pattern": "rapid_resubmission"
-    },
-    {
-      "claim_id": "CLM-01838",
-      "member_id": "MEM-0058",
-      "provider_id": "PRV-048",
-      "provider_name": "Provider 048 Medical Center",
-      "claim_date": "2024-03-15",
-      "claim_type": "OUTPATIENT",
-      "diagnosis_code": "J20",
-      "procedure_codes": [
-        "PROC-CONSULT",
-        "PROC-CHEST-XRAY"
-      ],
-      "submitted_amount": 3989,
-      "is_weekend": false,
-      "is_fraud": true,
-      "fraud_pattern": "rapid_resubmission"
-    },
-    {
-      "claim_id": "CLM-01839",
-      "member_id": "MEM-0059",
-      "provider_id": "PRV-049",
-      "provider_name": "Provider 049 Medical Center",
-      "claim_date": "2024-03-11",
-      "claim_type": "INPATIENT",
-      "diagnosis_code": "O80",
-      "procedure_codes": [
-        "BUNDLE-MATERNITY"
-      ],
-      "submitted_amount": 38320,
-      "is_weekend": false,
-      "is_fraud": true,
-      "fraud_pattern": "rapid_resubmission"
-    },
-    {
-      "claim_id": "CLM-01840",
-      "member_id": "MEM-0060",
-      "provider_id": "PRV-050",
-      "provider_name": "Provider 050 Medical Center",
-      "claim_date": "2024-01-18",
-      "claim_type": "OUTPATIENT",
-      "diagnosis_code": "H52",
-      "procedure_codes": [
-        "PROC-EYE-EXAM",
-        "PROC-LENS"
-      ],
-      "submitted_amount": 4015,
-      "is_weekend": false,
-      "is_fraud": true,
-      "fraud_pattern": "rapid_resubmission"
-    },
-    {
-      "claim_id": "CLM-01841",
-      "member_id": "MEM-0061",
-      "provider_id": "PRV-046",
-      "provider_name": "Provider 046 Medical Center",
-      "claim_date": "2024-01-29",
-      "claim_type": "INPATIENT",
-      "diagnosis_code": "O80",
-      "procedure_codes": [
-        "BUNDLE-MATERNITY"
-      ],
-      "submitted_amount": 42798,
-      "is_weekend": false,
-      "is_fraud": true,
-      "fraud_pattern": "rapid_resubmission"
-    },
-    {
-      "claim_id": "CLM-01842",
-      "member_id": "MEM-0062",
-      "provider_id": "PRV-047",
-      "provider_name": "Provider 047 Medical Center",
-      "claim_date": "2024-05-29",
-      "claim_type": "DENTAL",
-      "diagnosis_code": "K02",
-      "procedure_codes": [
-        "PROC-FILLING",
-        "PROC-XRAY"
-      ],
-      "submitted_amount": 2819,
-      "is_weekend": false,
-      "is_fraud": true,
-      "fraud_pattern": "rapid_resubmission"
-    },
-    {
-      "claim_id": "CLM-01843",
-      "member_id": "MEM-0063",
-      "provider_id": "PRV-048",
-      "provider_name": "Provider 048 Medical Center",
-      "claim_date": "2024-06-13",
-      "claim_type": "INPATIENT",
-      "diagnosis_code": "O80",
-      "procedure_codes": [
-        "BUNDLE-MATERNITY"
-      ],
-      "submitted_amount": 29801,
-      "is_weekend": false,
-      "is_fraud": true,
-      "fraud_pattern": "rapid_resubmission"
-    },
-    {
-      "claim_id": "CLM-01844",
-      "member_id": "MEM-0064",
-      "provider_id": "PRV-049",
-      "provider_name": "Provider 049 Medical Center",
-      "claim_date": "2024-05-27",
-      "claim_type": "INPATIENT",
-      "diagnosis_code": "O80",
-      "procedure_codes": [
-        "BUNDLE-MATERNITY"
-      ],
-      "submitted_amount": 28969,
-      "is_weekend": false,
-      "is_fraud": true,
-      "fraud_pattern": "rapid_resubmission"
-    },
-    {
-      "claim_id": "CLM-01845",
-      "member_id": "MEM-0065",
-      "provider_id": "PRV-050",
-      "provider_name": "Provider 050 Medical Center",
-      "claim_date": "2024-02-03",
-      "claim_type": "INPATIENT",
-      "diagnosis_code": "S83",
-      "procedure_codes": [
-        "BUNDLE-KNEE-SURGERY"
-      ],
-      "submitted_amount": 34373,
+      "submitted_amount": 38969,
       "is_weekend": true,
       "is_fraud": true,
       "fraud_pattern": "rapid_resubmission"
     },
     {
-      "claim_id": "CLM-01846",
-      "member_id": "MEM-0066",
-      "provider_id": "PRV-046",
-      "provider_name": "Provider 046 Medical Center",
-      "claim_date": "2024-02-13",
-      "claim_type": "DENTAL",
-      "diagnosis_code": "K02",
-      "procedure_codes": [
-        "PROC-FILLING",
-        "PROC-XRAY"
-      ],
-      "submitted_amount": 6609,
-      "is_weekend": false,
-      "is_fraud": true,
-      "fraud_pattern": "rapid_resubmission"
-    },
-    {
-      "claim_id": "CLM-01847",
-      "member_id": "MEM-0067",
-      "provider_id": "PRV-047",
-      "provider_name": "Provider 047 Medical Center",
-      "claim_date": "2024-05-15",
-      "claim_type": "OUTPATIENT",
-      "diagnosis_code": "J20",
-      "procedure_codes": [
-        "PROC-CONSULT",
-        "PROC-CHEST-XRAY"
-      ],
-      "submitted_amount": 5644,
-      "is_weekend": false,
-      "is_fraud": true,
-      "fraud_pattern": "rapid_resubmission"
-    },
-    {
-      "claim_id": "CLM-01848",
-      "member_id": "MEM-0068",
-      "provider_id": "PRV-048",
-      "provider_name": "Provider 048 Medical Center",
-      "claim_date": "2024-11-04",
-      "claim_type": "OUTPATIENT",
-      "diagnosis_code": "J20",
-      "procedure_codes": [
-        "PROC-CONSULT",
-        "PROC-CHEST-XRAY"
-      ],
-      "submitted_amount": 1546,
-      "is_weekend": false,
-      "is_fraud": true,
-      "fraud_pattern": "rapid_resubmission"
-    },
-    {
-      "claim_id": "CLM-01849",
-      "member_id": "MEM-0069",
-      "provider_id": "PRV-049",
-      "provider_name": "Provider 049 Medical Center",
-      "claim_date": "2024-06-20",
-      "claim_type": "DENTAL",
-      "diagnosis_code": "K04",
-      "procedure_codes": [
-        "BUNDLE-DENTAL-ROOT"
-      ],
-      "submitted_amount": 9529,
-      "is_weekend": false,
-      "is_fraud": true,
-      "fraud_pattern": "rapid_resubmission"
-    },
-    {
-      "claim_id": "CLM-01850",
-      "member_id": "MEM-0070",
-      "provider_id": "PRV-050",
-      "provider_name": "Provider 050 Medical Center",
-      "claim_date": "2024-07-11",
-      "claim_type": "OUTPATIENT",
-      "diagnosis_code": "E11",
-      "procedure_codes": [
-        "PROC-BLOOD",
-        "PROC-CONSULT"
-      ],
-      "submitted_amount": 6714,
-      "is_weekend": false,
-      "is_fraud": true,
-      "fraud_pattern": "rapid_resubmission"
-    },
-    {
-      "claim_id": "CLM-01851",
-      "member_id": "MEM-0071",
-      "provider_id": "PRV-046",
-      "provider_name": "Provider 046 Medical Center",
-      "claim_date": "2024-07-17",
-      "claim_type": "DENTAL",
-      "diagnosis_code": "K04",
-      "procedure_codes": [
-        "BUNDLE-DENTAL-ROOT"
-      ],
-      "submitted_amount": 9020,
-      "is_weekend": false,
-      "is_fraud": true,
-      "fraud_pattern": "rapid_resubmission"
-    },
-    {
-      "claim_id": "CLM-01852",
-      "member_id": "MEM-0072",
-      "provider_id": "PRV-047",
-      "provider_name": "Provider 047 Medical Center",
-      "claim_date": "2024-09-25",
-      "claim_type": "INPATIENT",
-      "diagnosis_code": "M23",
-      "procedure_codes": [
-        "BUNDLE-KNEE-SURGERY"
-      ],
-      "submitted_amount": 31137,
-      "is_weekend": false,
-      "is_fraud": true,
-      "fraud_pattern": "rapid_resubmission"
-    },
-    {
-      "claim_id": "CLM-01853",
-      "member_id": "MEM-0073",
-      "provider_id": "PRV-048",
-      "provider_name": "Provider 048 Medical Center",
-      "claim_date": "2024-10-31",
-      "claim_type": "OUTPATIENT",
-      "diagnosis_code": "J20",
-      "procedure_codes": [
-        "PROC-CONSULT",
-        "PROC-CHEST-XRAY"
-      ],
-      "submitted_amount": 3139,
-      "is_weekend": false,
-      "is_fraud": true,
-      "fraud_pattern": "rapid_resubmission"
-    },
-    {
-      "claim_id": "CLM-01854",
-      "member_id": "MEM-0074",
-      "provider_id": "PRV-049",
-      "provider_name": "Provider 049 Medical Center",
-      "claim_date": "2024-10-20",
-      "claim_type": "INPATIENT",
-      "diagnosis_code": "O80",
-      "procedure_codes": [
-        "BUNDLE-MATERNITY"
-      ],
-      "submitted_amount": 34862,
-      "is_weekend": true,
-      "is_fraud": true,
-      "fraud_pattern": "rapid_resubmission"
-    },
-    {
-      "claim_id": "CLM-01855",
-      "member_id": "MEM-0075",
-      "provider_id": "PRV-050",
-      "provider_name": "Provider 050 Medical Center",
-      "claim_date": "2024-09-18",
-      "claim_type": "OUTPATIENT",
-      "diagnosis_code": "H52",
-      "procedure_codes": [
-        "PROC-EYE-EXAM",
-        "PROC-LENS"
-      ],
-      "submitted_amount": 6301,
-      "is_weekend": false,
-      "is_fraud": true,
-      "fraud_pattern": "rapid_resubmission"
-    },
-    {
-      "claim_id": "CLM-01856",
-      "member_id": "MEM-0076",
-      "provider_id": "PRV-046",
-      "provider_name": "Provider 046 Medical Center",
-      "claim_date": "2024-07-06",
-      "claim_type": "DENTAL",
-      "diagnosis_code": "K04",
-      "procedure_codes": [
-        "BUNDLE-DENTAL-ROOT"
-      ],
-      "submitted_amount": 17114,
-      "is_weekend": true,
-      "is_fraud": true,
-      "fraud_pattern": "rapid_resubmission"
-    },
-    {
-      "claim_id": "CLM-01857",
-      "member_id": "MEM-0077",
-      "provider_id": "PRV-047",
-      "provider_name": "Provider 047 Medical Center",
-      "claim_date": "2024-10-22",
+      "claim_id": "CLM-01834",
+      "member_id": "MEM-0460",
+      "provider_id": "PRV-033",
+      "provider_name": "Provider 033 Medical Center",
+      "claim_date": "2024-12-22",
       "claim_type": "OUTPATIENT",
       "diagnosis_code": "I10",
       "procedure_codes": [
@@ -29039,65 +28668,346 @@
         "PROC-BLOOD",
         "PROC-ECG"
       ],
-      "submitted_amount": 4500,
-      "is_weekend": false,
-      "is_fraud": true,
-      "fraud_pattern": "rapid_resubmission"
-    },
-    {
-      "claim_id": "CLM-01858",
-      "member_id": "MEM-0078",
-      "provider_id": "PRV-048",
-      "provider_name": "Provider 048 Medical Center",
-      "claim_date": "2024-05-31",
-      "claim_type": "INPATIENT",
-      "diagnosis_code": "K35",
-      "procedure_codes": [
-        "BUNDLE-APPENDECTOMY"
-      ],
-      "submitted_amount": 36803,
-      "is_weekend": false,
-      "is_fraud": true,
-      "fraud_pattern": "rapid_resubmission"
-    },
-    {
-      "claim_id": "CLM-01859",
-      "member_id": "MEM-0079",
-      "provider_id": "PRV-049",
-      "provider_name": "Provider 049 Medical Center",
-      "claim_date": "2024-01-10",
-      "claim_type": "INPATIENT",
-      "diagnosis_code": "M23",
-      "procedure_codes": [
-        "BUNDLE-KNEE-SURGERY"
-      ],
-      "submitted_amount": 39997,
-      "is_weekend": false,
-      "is_fraud": true,
-      "fraud_pattern": "rapid_resubmission"
-    },
-    {
-      "claim_id": "CLM-01860",
-      "member_id": "MEM-0080",
-      "provider_id": "PRV-050",
-      "provider_name": "Provider 050 Medical Center",
-      "claim_date": "2024-12-08",
-      "claim_type": "INPATIENT",
-      "diagnosis_code": "K35",
-      "procedure_codes": [
-        "BUNDLE-APPENDECTOMY"
-      ],
-      "submitted_amount": 36653,
+      "submitted_amount": 3952,
       "is_weekend": true,
       "is_fraud": true,
       "fraud_pattern": "rapid_resubmission"
     },
     {
-      "claim_id": "CLM-01861",
-      "member_id": "MEM-0151",
+      "claim_id": "CLM-01835",
+      "member_id": "MEM-0461",
+      "provider_id": "PRV-008",
+      "provider_name": "Provider 008 Medical Center",
+      "claim_date": "2024-04-24",
+      "claim_type": "INPATIENT",
+      "diagnosis_code": "K35",
+      "procedure_codes": [
+        "BUNDLE-APPENDECTOMY"
+      ],
+      "submitted_amount": 33299,
+      "is_weekend": false,
+      "is_fraud": true,
+      "fraud_pattern": "rapid_resubmission"
+    },
+    {
+      "claim_id": "CLM-01836",
+      "member_id": "MEM-0462",
+      "provider_id": "PRV-044",
+      "provider_name": "Provider 044 Medical Center",
+      "claim_date": "2024-01-12",
+      "claim_type": "DENTAL",
+      "diagnosis_code": "K04",
+      "procedure_codes": [
+        "BUNDLE-DENTAL-ROOT"
+      ],
+      "submitted_amount": 17380,
+      "is_weekend": false,
+      "is_fraud": true,
+      "fraud_pattern": "rapid_resubmission"
+    },
+    {
+      "claim_id": "CLM-01837",
+      "member_id": "MEM-0463",
+      "provider_id": "PRV-022",
+      "provider_name": "Provider 022 Medical Center",
+      "claim_date": "2024-10-31",
+      "claim_type": "INPATIENT",
+      "diagnosis_code": "K35",
+      "procedure_codes": [
+        "BUNDLE-APPENDECTOMY"
+      ],
+      "submitted_amount": 35842,
+      "is_weekend": false,
+      "is_fraud": true,
+      "fraud_pattern": "rapid_resubmission"
+    },
+    {
+      "claim_id": "CLM-01838",
+      "member_id": "MEM-0464",
+      "provider_id": "PRV-018",
+      "provider_name": "Provider 018 Medical Center",
+      "claim_date": "2024-12-12",
+      "claim_type": "INPATIENT",
+      "diagnosis_code": "M23",
+      "procedure_codes": [
+        "BUNDLE-KNEE-SURGERY"
+      ],
+      "submitted_amount": 29926,
+      "is_weekend": false,
+      "is_fraud": true,
+      "fraud_pattern": "rapid_resubmission"
+    },
+    {
+      "claim_id": "CLM-01839",
+      "member_id": "MEM-0465",
+      "provider_id": "PRV-025",
+      "provider_name": "Provider 025 Medical Center",
+      "claim_date": "2024-03-23",
+      "claim_type": "OUTPATIENT",
+      "diagnosis_code": "E11",
+      "procedure_codes": [
+        "PROC-BLOOD",
+        "PROC-CONSULT"
+      ],
+      "submitted_amount": 3427,
+      "is_weekend": true,
+      "is_fraud": true,
+      "fraud_pattern": "rapid_resubmission"
+    },
+    {
+      "claim_id": "CLM-01840",
+      "member_id": "MEM-0466",
+      "provider_id": "PRV-001",
+      "provider_name": "Provider 001 Medical Center",
+      "claim_date": "2024-01-31",
+      "claim_type": "INPATIENT",
+      "diagnosis_code": "K35",
+      "procedure_codes": [
+        "BUNDLE-APPENDECTOMY"
+      ],
+      "submitted_amount": 36123,
+      "is_weekend": false,
+      "is_fraud": true,
+      "fraud_pattern": "rapid_resubmission"
+    },
+    {
+      "claim_id": "CLM-01841",
+      "member_id": "MEM-0467",
+      "provider_id": "PRV-021",
+      "provider_name": "Provider 021 Medical Center",
+      "claim_date": "2024-07-25",
+      "claim_type": "OUTPATIENT",
+      "diagnosis_code": "E11",
+      "procedure_codes": [
+        "PROC-BLOOD",
+        "PROC-CONSULT"
+      ],
+      "submitted_amount": 3710,
+      "is_weekend": false,
+      "is_fraud": true,
+      "fraud_pattern": "rapid_resubmission"
+    },
+    {
+      "claim_id": "CLM-01842",
+      "member_id": "MEM-0468",
+      "provider_id": "PRV-021",
+      "provider_name": "Provider 021 Medical Center",
+      "claim_date": "2024-03-02",
+      "claim_type": "INPATIENT",
+      "diagnosis_code": "O80",
+      "procedure_codes": [
+        "BUNDLE-MATERNITY"
+      ],
+      "submitted_amount": 41296,
+      "is_weekend": true,
+      "is_fraud": true,
+      "fraud_pattern": "rapid_resubmission"
+    },
+    {
+      "claim_id": "CLM-01843",
+      "member_id": "MEM-0469",
+      "provider_id": "PRV-023",
+      "provider_name": "Provider 023 Medical Center",
+      "claim_date": "2024-02-25",
+      "claim_type": "INPATIENT",
+      "diagnosis_code": "M23",
+      "procedure_codes": [
+        "BUNDLE-KNEE-SURGERY"
+      ],
+      "submitted_amount": 31558,
+      "is_weekend": true,
+      "is_fraud": true,
+      "fraud_pattern": "rapid_resubmission"
+    },
+    {
+      "claim_id": "CLM-01844",
+      "member_id": "MEM-0470",
+      "provider_id": "PRV-043",
+      "provider_name": "Provider 043 Medical Center",
+      "claim_date": "2024-11-18",
+      "claim_type": "INPATIENT",
+      "diagnosis_code": "S83",
+      "procedure_codes": [
+        "BUNDLE-KNEE-SURGERY"
+      ],
+      "submitted_amount": 30001,
+      "is_weekend": false,
+      "is_fraud": true,
+      "fraud_pattern": "rapid_resubmission"
+    },
+    {
+      "claim_id": "CLM-01845",
+      "member_id": "MEM-0471",
+      "provider_id": "PRV-033",
+      "provider_name": "Provider 033 Medical Center",
+      "claim_date": "2024-08-20",
+      "claim_type": "INPATIENT",
+      "diagnosis_code": "K35",
+      "procedure_codes": [
+        "BUNDLE-APPENDECTOMY"
+      ],
+      "submitted_amount": 39808,
+      "is_weekend": false,
+      "is_fraud": true,
+      "fraud_pattern": "rapid_resubmission"
+    },
+    {
+      "claim_id": "CLM-01846",
+      "member_id": "MEM-0472",
+      "provider_id": "PRV-030",
+      "provider_name": "Provider 030 Medical Center",
+      "claim_date": "2024-03-23",
+      "claim_type": "OUTPATIENT",
+      "diagnosis_code": "J20",
+      "procedure_codes": [
+        "PROC-CONSULT",
+        "PROC-CHEST-XRAY"
+      ],
+      "submitted_amount": 5189,
+      "is_weekend": true,
+      "is_fraud": true,
+      "fraud_pattern": "rapid_resubmission"
+    },
+    {
+      "claim_id": "CLM-01847",
+      "member_id": "MEM-0473",
+      "provider_id": "PRV-030",
+      "provider_name": "Provider 030 Medical Center",
+      "claim_date": "2024-02-29",
+      "claim_type": "INPATIENT",
+      "diagnosis_code": "O80",
+      "procedure_codes": [
+        "BUNDLE-MATERNITY"
+      ],
+      "submitted_amount": 28966,
+      "is_weekend": false,
+      "is_fraud": true,
+      "fraud_pattern": "rapid_resubmission"
+    },
+    {
+      "claim_id": "CLM-01848",
+      "member_id": "MEM-0474",
+      "provider_id": "PRV-009",
+      "provider_name": "Provider 009 Medical Center",
+      "claim_date": "2024-09-13",
+      "claim_type": "DENTAL",
+      "diagnosis_code": "K02",
+      "procedure_codes": [
+        "PROC-FILLING",
+        "PROC-XRAY"
+      ],
+      "submitted_amount": 2888,
+      "is_weekend": false,
+      "is_fraud": true,
+      "fraud_pattern": "rapid_resubmission"
+    },
+    {
+      "claim_id": "CLM-01849",
+      "member_id": "MEM-0475",
+      "provider_id": "PRV-040",
+      "provider_name": "Provider 040 Medical Center",
+      "claim_date": "2024-05-19",
+      "claim_type": "INPATIENT",
+      "diagnosis_code": "K35",
+      "procedure_codes": [
+        "BUNDLE-APPENDECTOMY"
+      ],
+      "submitted_amount": 45007,
+      "is_weekend": true,
+      "is_fraud": true,
+      "fraud_pattern": "rapid_resubmission"
+    },
+    {
+      "claim_id": "CLM-01850",
+      "member_id": "MEM-0476",
+      "provider_id": "PRV-042",
+      "provider_name": "Provider 042 Medical Center",
+      "claim_date": "2024-06-08",
+      "claim_type": "INPATIENT",
+      "diagnosis_code": "K35",
+      "procedure_codes": [
+        "BUNDLE-APPENDECTOMY"
+      ],
+      "submitted_amount": 37114,
+      "is_weekend": true,
+      "is_fraud": true,
+      "fraud_pattern": "rapid_resubmission"
+    },
+    {
+      "claim_id": "CLM-01851",
+      "member_id": "MEM-0477",
+      "provider_id": "PRV-031",
+      "provider_name": "Provider 031 Medical Center",
+      "claim_date": "2024-12-17",
+      "claim_type": "OUTPATIENT",
+      "diagnosis_code": "J20",
+      "procedure_codes": [
+        "PROC-CONSULT",
+        "PROC-CHEST-XRAY"
+      ],
+      "submitted_amount": 4376,
+      "is_weekend": false,
+      "is_fraud": true,
+      "fraud_pattern": "rapid_resubmission"
+    },
+    {
+      "claim_id": "CLM-01852",
+      "member_id": "MEM-0478",
+      "provider_id": "PRV-028",
+      "provider_name": "Provider 028 Medical Center",
+      "claim_date": "2024-10-27",
+      "claim_type": "OUTPATIENT",
+      "diagnosis_code": "I10",
+      "procedure_codes": [
+        "PROC-CONSULT",
+        "PROC-BLOOD",
+        "PROC-ECG"
+      ],
+      "submitted_amount": 2919,
+      "is_weekend": true,
+      "is_fraud": true,
+      "fraud_pattern": "rapid_resubmission"
+    },
+    {
+      "claim_id": "CLM-01853",
+      "member_id": "MEM-0479",
+      "provider_id": "PRV-033",
+      "provider_name": "Provider 033 Medical Center",
+      "claim_date": "2024-01-22",
+      "claim_type": "OUTPATIENT",
+      "diagnosis_code": "E11",
+      "procedure_codes": [
+        "PROC-BLOOD",
+        "PROC-CONSULT"
+      ],
+      "submitted_amount": 2103,
+      "is_weekend": false,
+      "is_fraud": true,
+      "fraud_pattern": "rapid_resubmission"
+    },
+    {
+      "claim_id": "CLM-01854",
+      "member_id": "MEM-0480",
       "provider_id": "PRV-011",
       "provider_name": "Provider 011 Medical Center",
-      "claim_date": "2024-07-03",
+      "claim_date": "2024-04-25",
+      "claim_type": "OUTPATIENT",
+      "diagnosis_code": "H52",
+      "procedure_codes": [
+        "PROC-EYE-EXAM",
+        "PROC-LENS"
+      ],
+      "submitted_amount": 6569,
+      "is_weekend": false,
+      "is_fraud": true,
+      "fraud_pattern": "rapid_resubmission"
+    },
+    {
+      "claim_id": "CLM-01855",
+      "member_id": "MEM-0151",
+      "provider_id": "PRV-038",
+      "provider_name": "Provider 038 Medical Center",
+      "claim_date": "2024-10-08",
       "claim_type": "INPATIENT",
       "diagnosis_code": "K35",
       "procedure_codes": [
@@ -29109,11 +29019,11 @@
       "fraud_pattern": "upcoding"
     },
     {
-      "claim_id": "CLM-01862",
+      "claim_id": "CLM-01856",
       "member_id": "MEM-0152",
-      "provider_id": "PRV-005",
-      "provider_name": "Provider 005 Medical Center",
-      "claim_date": "2024-12-25",
+      "provider_id": "PRV-042",
+      "provider_name": "Provider 042 Medical Center",
+      "claim_date": "2024-07-08",
       "claim_type": "INPATIENT",
       "diagnosis_code": "K35",
       "procedure_codes": [
@@ -29125,11 +29035,11 @@
       "fraud_pattern": "upcoding"
     },
     {
-      "claim_id": "CLM-01863",
+      "claim_id": "CLM-01857",
       "member_id": "MEM-0153",
-      "provider_id": "PRV-027",
-      "provider_name": "Provider 027 Medical Center",
-      "claim_date": "2024-03-05",
+      "provider_id": "PRV-043",
+      "provider_name": "Provider 043 Medical Center",
+      "claim_date": "2024-04-23",
       "claim_type": "INPATIENT",
       "diagnosis_code": "K35",
       "procedure_codes": [
@@ -29141,11 +29051,11 @@
       "fraud_pattern": "upcoding"
     },
     {
-      "claim_id": "CLM-01864",
+      "claim_id": "CLM-01858",
       "member_id": "MEM-0154",
-      "provider_id": "PRV-026",
-      "provider_name": "Provider 026 Medical Center",
-      "claim_date": "2024-02-22",
+      "provider_id": "PRV-018",
+      "provider_name": "Provider 018 Medical Center",
+      "claim_date": "2024-06-04",
       "claim_type": "INPATIENT",
       "diagnosis_code": "K35",
       "procedure_codes": [
@@ -29157,11 +29067,11 @@
       "fraud_pattern": "upcoding"
     },
     {
-      "claim_id": "CLM-01865",
+      "claim_id": "CLM-01859",
       "member_id": "MEM-0155",
-      "provider_id": "PRV-019",
-      "provider_name": "Provider 019 Medical Center",
-      "claim_date": "2024-09-02",
+      "provider_id": "PRV-016",
+      "provider_name": "Provider 016 Medical Center",
+      "claim_date": "2024-02-05",
       "claim_type": "INPATIENT",
       "diagnosis_code": "K35",
       "procedure_codes": [
@@ -29173,11 +29083,11 @@
       "fraud_pattern": "upcoding"
     },
     {
-      "claim_id": "CLM-01866",
+      "claim_id": "CLM-01860",
       "member_id": "MEM-0156",
-      "provider_id": "PRV-019",
-      "provider_name": "Provider 019 Medical Center",
-      "claim_date": "2024-06-25",
+      "provider_id": "PRV-045",
+      "provider_name": "Provider 045 Medical Center",
+      "claim_date": "2024-01-04",
       "claim_type": "INPATIENT",
       "diagnosis_code": "K35",
       "procedure_codes": [
@@ -29189,11 +29099,11 @@
       "fraud_pattern": "upcoding"
     },
     {
-      "claim_id": "CLM-01867",
+      "claim_id": "CLM-01861",
       "member_id": "MEM-0157",
-      "provider_id": "PRV-049",
-      "provider_name": "Provider 049 Medical Center",
-      "claim_date": "2024-08-23",
+      "provider_id": "PRV-035",
+      "provider_name": "Provider 035 Medical Center",
+      "claim_date": "2024-02-12",
       "claim_type": "INPATIENT",
       "diagnosis_code": "K35",
       "procedure_codes": [
@@ -29205,11 +29115,11 @@
       "fraud_pattern": "upcoding"
     },
     {
-      "claim_id": "CLM-01868",
+      "claim_id": "CLM-01862",
       "member_id": "MEM-0158",
-      "provider_id": "PRV-013",
-      "provider_name": "Provider 013 Medical Center",
-      "claim_date": "2024-12-04",
+      "provider_id": "PRV-026",
+      "provider_name": "Provider 026 Medical Center",
+      "claim_date": "2024-11-06",
       "claim_type": "INPATIENT",
       "diagnosis_code": "K35",
       "procedure_codes": [
@@ -29221,11 +29131,11 @@
       "fraud_pattern": "upcoding"
     },
     {
-      "claim_id": "CLM-01869",
+      "claim_id": "CLM-01863",
       "member_id": "MEM-0159",
-      "provider_id": "PRV-019",
-      "provider_name": "Provider 019 Medical Center",
-      "claim_date": "2024-07-10",
+      "provider_id": "PRV-049",
+      "provider_name": "Provider 049 Medical Center",
+      "claim_date": "2024-04-04",
       "claim_type": "INPATIENT",
       "diagnosis_code": "K35",
       "procedure_codes": [
@@ -29237,11 +29147,11 @@
       "fraud_pattern": "upcoding"
     },
     {
-      "claim_id": "CLM-01870",
+      "claim_id": "CLM-01864",
       "member_id": "MEM-0160",
-      "provider_id": "PRV-007",
-      "provider_name": "Provider 007 Medical Center",
-      "claim_date": "2024-05-09",
+      "provider_id": "PRV-037",
+      "provider_name": "Provider 037 Medical Center",
+      "claim_date": "2024-03-15",
       "claim_type": "INPATIENT",
       "diagnosis_code": "K35",
       "procedure_codes": [
@@ -29253,11 +29163,11 @@
       "fraud_pattern": "upcoding"
     },
     {
-      "claim_id": "CLM-01871",
+      "claim_id": "CLM-01865",
       "member_id": "MEM-0161",
-      "provider_id": "PRV-001",
-      "provider_name": "Provider 001 Medical Center",
-      "claim_date": "2024-09-05",
+      "provider_id": "PRV-006",
+      "provider_name": "Provider 006 Medical Center",
+      "claim_date": "2024-11-15",
       "claim_type": "INPATIENT",
       "diagnosis_code": "K35",
       "procedure_codes": [
@@ -29269,11 +29179,11 @@
       "fraud_pattern": "upcoding"
     },
     {
-      "claim_id": "CLM-01872",
+      "claim_id": "CLM-01866",
       "member_id": "MEM-0162",
       "provider_id": "PRV-011",
       "provider_name": "Provider 011 Medical Center",
-      "claim_date": "2024-10-23",
+      "claim_date": "2024-03-15",
       "claim_type": "INPATIENT",
       "diagnosis_code": "K35",
       "procedure_codes": [
@@ -29285,11 +29195,11 @@
       "fraud_pattern": "upcoding"
     },
     {
-      "claim_id": "CLM-01873",
+      "claim_id": "CLM-01867",
       "member_id": "MEM-0163",
-      "provider_id": "PRV-004",
-      "provider_name": "Provider 004 Medical Center",
-      "claim_date": "2024-06-13",
+      "provider_id": "PRV-007",
+      "provider_name": "Provider 007 Medical Center",
+      "claim_date": "2024-10-11",
       "claim_type": "INPATIENT",
       "diagnosis_code": "K35",
       "procedure_codes": [
@@ -29301,11 +29211,11 @@
       "fraud_pattern": "upcoding"
     },
     {
-      "claim_id": "CLM-01874",
+      "claim_id": "CLM-01868",
       "member_id": "MEM-0164",
-      "provider_id": "PRV-013",
-      "provider_name": "Provider 013 Medical Center",
-      "claim_date": "2024-02-23",
+      "provider_id": "PRV-034",
+      "provider_name": "Provider 034 Medical Center",
+      "claim_date": "2024-01-11",
       "claim_type": "INPATIENT",
       "diagnosis_code": "K35",
       "procedure_codes": [
@@ -29317,11 +29227,11 @@
       "fraud_pattern": "upcoding"
     },
     {
-      "claim_id": "CLM-01875",
+      "claim_id": "CLM-01869",
       "member_id": "MEM-0165",
-      "provider_id": "PRV-010",
-      "provider_name": "Provider 010 Medical Center",
-      "claim_date": "2024-06-14",
+      "provider_id": "PRV-022",
+      "provider_name": "Provider 022 Medical Center",
+      "claim_date": "2024-11-28",
       "claim_type": "INPATIENT",
       "diagnosis_code": "K35",
       "procedure_codes": [
@@ -29333,11 +29243,11 @@
       "fraud_pattern": "upcoding"
     },
     {
-      "claim_id": "CLM-01876",
+      "claim_id": "CLM-01870",
       "member_id": "MEM-0166",
-      "provider_id": "PRV-016",
-      "provider_name": "Provider 016 Medical Center",
-      "claim_date": "2024-07-09",
+      "provider_id": "PRV-032",
+      "provider_name": "Provider 032 Medical Center",
+      "claim_date": "2024-10-08",
       "claim_type": "INPATIENT",
       "diagnosis_code": "K35",
       "procedure_codes": [
@@ -29349,11 +29259,11 @@
       "fraud_pattern": "upcoding"
     },
     {
-      "claim_id": "CLM-01877",
+      "claim_id": "CLM-01871",
       "member_id": "MEM-0167",
-      "provider_id": "PRV-014",
-      "provider_name": "Provider 014 Medical Center",
-      "claim_date": "2024-02-21",
+      "provider_id": "PRV-049",
+      "provider_name": "Provider 049 Medical Center",
+      "claim_date": "2024-07-10",
       "claim_type": "INPATIENT",
       "diagnosis_code": "K35",
       "procedure_codes": [
@@ -29365,11 +29275,11 @@
       "fraud_pattern": "upcoding"
     },
     {
-      "claim_id": "CLM-01878",
+      "claim_id": "CLM-01872",
       "member_id": "MEM-0168",
-      "provider_id": "PRV-008",
-      "provider_name": "Provider 008 Medical Center",
-      "claim_date": "2024-09-26",
+      "provider_id": "PRV-007",
+      "provider_name": "Provider 007 Medical Center",
+      "claim_date": "2024-05-09",
       "claim_type": "INPATIENT",
       "diagnosis_code": "K35",
       "procedure_codes": [
@@ -29381,11 +29291,11 @@
       "fraud_pattern": "upcoding"
     },
     {
-      "claim_id": "CLM-01879",
+      "claim_id": "CLM-01873",
       "member_id": "MEM-0169",
-      "provider_id": "PRV-021",
-      "provider_name": "Provider 021 Medical Center",
-      "claim_date": "2024-02-02",
+      "provider_id": "PRV-001",
+      "provider_name": "Provider 001 Medical Center",
+      "claim_date": "2024-09-05",
       "claim_type": "INPATIENT",
       "diagnosis_code": "K35",
       "procedure_codes": [
@@ -29397,11 +29307,11 @@
       "fraud_pattern": "upcoding"
     },
     {
-      "claim_id": "CLM-01880",
+      "claim_id": "CLM-01874",
       "member_id": "MEM-0170",
-      "provider_id": "PRV-041",
-      "provider_name": "Provider 041 Medical Center",
-      "claim_date": "2024-11-15",
+      "provider_id": "PRV-011",
+      "provider_name": "Provider 011 Medical Center",
+      "claim_date": "2024-10-23",
       "claim_type": "INPATIENT",
       "diagnosis_code": "K35",
       "procedure_codes": [
@@ -29413,11 +29323,11 @@
       "fraud_pattern": "upcoding"
     },
     {
-      "claim_id": "CLM-01881",
+      "claim_id": "CLM-01875",
       "member_id": "MEM-0171",
-      "provider_id": "PRV-047",
-      "provider_name": "Provider 047 Medical Center",
-      "claim_date": "2024-05-21",
+      "provider_id": "PRV-004",
+      "provider_name": "Provider 004 Medical Center",
+      "claim_date": "2024-06-13",
       "claim_type": "INPATIENT",
       "diagnosis_code": "K35",
       "procedure_codes": [
@@ -29429,11 +29339,11 @@
       "fraud_pattern": "upcoding"
     },
     {
-      "claim_id": "CLM-01882",
+      "claim_id": "CLM-01876",
       "member_id": "MEM-0172",
-      "provider_id": "PRV-033",
-      "provider_name": "Provider 033 Medical Center",
-      "claim_date": "2024-04-01",
+      "provider_id": "PRV-013",
+      "provider_name": "Provider 013 Medical Center",
+      "claim_date": "2024-02-23",
       "claim_type": "INPATIENT",
       "diagnosis_code": "K35",
       "procedure_codes": [
@@ -29445,11 +29355,11 @@
       "fraud_pattern": "upcoding"
     },
     {
-      "claim_id": "CLM-01883",
+      "claim_id": "CLM-01877",
       "member_id": "MEM-0173",
-      "provider_id": "PRV-018",
-      "provider_name": "Provider 018 Medical Center",
-      "claim_date": "2024-06-28",
+      "provider_id": "PRV-010",
+      "provider_name": "Provider 010 Medical Center",
+      "claim_date": "2024-06-14",
       "claim_type": "INPATIENT",
       "diagnosis_code": "K35",
       "procedure_codes": [
@@ -29461,11 +29371,11 @@
       "fraud_pattern": "upcoding"
     },
     {
-      "claim_id": "CLM-01884",
+      "claim_id": "CLM-01878",
       "member_id": "MEM-0174",
-      "provider_id": "PRV-011",
-      "provider_name": "Provider 011 Medical Center",
-      "claim_date": "2024-01-05",
+      "provider_id": "PRV-016",
+      "provider_name": "Provider 016 Medical Center",
+      "claim_date": "2024-07-09",
       "claim_type": "INPATIENT",
       "diagnosis_code": "K35",
       "procedure_codes": [
@@ -29477,11 +29387,11 @@
       "fraud_pattern": "upcoding"
     },
     {
-      "claim_id": "CLM-01885",
+      "claim_id": "CLM-01879",
       "member_id": "MEM-0175",
-      "provider_id": "PRV-048",
-      "provider_name": "Provider 048 Medical Center",
-      "claim_date": "2024-08-08",
+      "provider_id": "PRV-014",
+      "provider_name": "Provider 014 Medical Center",
+      "claim_date": "2024-02-21",
       "claim_type": "INPATIENT",
       "diagnosis_code": "K35",
       "procedure_codes": [
@@ -29493,11 +29403,11 @@
       "fraud_pattern": "upcoding"
     },
     {
-      "claim_id": "CLM-01886",
+      "claim_id": "CLM-01880",
       "member_id": "MEM-0176",
       "provider_id": "PRV-008",
       "provider_name": "Provider 008 Medical Center",
-      "claim_date": "2024-10-18",
+      "claim_date": "2024-09-26",
       "claim_type": "INPATIENT",
       "diagnosis_code": "K35",
       "procedure_codes": [
@@ -29509,11 +29419,11 @@
       "fraud_pattern": "upcoding"
     },
     {
-      "claim_id": "CLM-01887",
+      "claim_id": "CLM-01881",
       "member_id": "MEM-0177",
-      "provider_id": "PRV-017",
-      "provider_name": "Provider 017 Medical Center",
-      "claim_date": "2024-03-28",
+      "provider_id": "PRV-021",
+      "provider_name": "Provider 021 Medical Center",
+      "claim_date": "2024-02-02",
       "claim_type": "INPATIENT",
       "diagnosis_code": "K35",
       "procedure_codes": [
@@ -29525,11 +29435,11 @@
       "fraud_pattern": "upcoding"
     },
     {
-      "claim_id": "CLM-01888",
+      "claim_id": "CLM-01882",
       "member_id": "MEM-0178",
-      "provider_id": "PRV-046",
-      "provider_name": "Provider 046 Medical Center",
-      "claim_date": "2024-09-20",
+      "provider_id": "PRV-041",
+      "provider_name": "Provider 041 Medical Center",
+      "claim_date": "2024-11-15",
       "claim_type": "INPATIENT",
       "diagnosis_code": "K35",
       "procedure_codes": [
@@ -29541,11 +29451,11 @@
       "fraud_pattern": "upcoding"
     },
     {
-      "claim_id": "CLM-01889",
+      "claim_id": "CLM-01883",
       "member_id": "MEM-0179",
-      "provider_id": "PRV-046",
-      "provider_name": "Provider 046 Medical Center",
-      "claim_date": "2024-10-14",
+      "provider_id": "PRV-047",
+      "provider_name": "Provider 047 Medical Center",
+      "claim_date": "2024-05-21",
       "claim_type": "INPATIENT",
       "diagnosis_code": "K35",
       "procedure_codes": [
@@ -29557,11 +29467,11 @@
       "fraud_pattern": "upcoding"
     },
     {
-      "claim_id": "CLM-01890",
+      "claim_id": "CLM-01884",
       "member_id": "MEM-0180",
-      "provider_id": "PRV-041",
-      "provider_name": "Provider 041 Medical Center",
-      "claim_date": "2024-02-19",
+      "provider_id": "PRV-033",
+      "provider_name": "Provider 033 Medical Center",
+      "claim_date": "2024-04-01",
       "claim_type": "INPATIENT",
       "diagnosis_code": "K35",
       "procedure_codes": [
@@ -29573,17 +29483,125 @@
       "fraud_pattern": "upcoding"
     },
     {
-      "claim_id": "CLM-01891",
+      "claim_id": "CLM-01885",
       "member_id": "MEM-0221",
-      "provider_id": "PRV-006",
-      "provider_name": "Provider 006 Medical Center",
-      "claim_date": "2024-02-14",
+      "provider_id": "PRV-018",
+      "provider_name": "Provider 018 Medical Center",
+      "claim_date": "2024-06-28",
       "claim_type": "INPATIENT",
       "diagnosis_code": "K35",
       "procedure_codes": [
         "PROC-ANESTHESIA",
         "PROC-INCISION",
         "PROC-APPENDIX"
+      ],
+      "submitted_amount": 18136,
+      "is_weekend": false,
+      "is_fraud": true,
+      "fraud_pattern": "unbundling"
+    },
+    {
+      "claim_id": "CLM-01886",
+      "member_id": "MEM-0222",
+      "provider_id": "PRV-004",
+      "provider_name": "Provider 004 Medical Center",
+      "claim_date": "2024-02-27",
+      "claim_type": "INPATIENT",
+      "diagnosis_code": "M23",
+      "procedure_codes": [
+        "PROC-ANESTHESIA",
+        "PROC-ARTHROSCOPY",
+        "PROC-SUTURE"
+      ],
+      "submitted_amount": 30983,
+      "is_weekend": false,
+      "is_fraud": true,
+      "fraud_pattern": "unbundling"
+    },
+    {
+      "claim_id": "CLM-01887",
+      "member_id": "MEM-0223",
+      "provider_id": "PRV-014",
+      "provider_name": "Provider 014 Medical Center",
+      "claim_date": "2024-02-22",
+      "claim_type": "DENTAL",
+      "diagnosis_code": "K04",
+      "procedure_codes": [
+        "PROC-XRAY",
+        "PROC-ROOT-CANAL",
+        "PROC-FILLING"
+      ],
+      "submitted_amount": 31230,
+      "is_weekend": false,
+      "is_fraud": true,
+      "fraud_pattern": "unbundling"
+    },
+    {
+      "claim_id": "CLM-01888",
+      "member_id": "MEM-0224",
+      "provider_id": "PRV-017",
+      "provider_name": "Provider 017 Medical Center",
+      "claim_date": "2024-03-28",
+      "claim_type": "INPATIENT",
+      "diagnosis_code": "K35",
+      "procedure_codes": [
+        "PROC-ECG",
+        "PROC-BLOOD",
+        "PROC-CONSULT"
+      ],
+      "submitted_amount": 39493,
+      "is_weekend": false,
+      "is_fraud": true,
+      "fraud_pattern": "unbundling"
+    },
+    {
+      "claim_id": "CLM-01889",
+      "member_id": "MEM-0225",
+      "provider_id": "PRV-037",
+      "provider_name": "Provider 037 Medical Center",
+      "claim_date": "2024-09-26",
+      "claim_type": "INPATIENT",
+      "diagnosis_code": "O80",
+      "procedure_codes": [
+        "PROC-ULTRASOUND",
+        "PROC-BLOOD",
+        "PROC-CONSULT"
+      ],
+      "submitted_amount": 36511,
+      "is_weekend": false,
+      "is_fraud": true,
+      "fraud_pattern": "unbundling"
+    },
+    {
+      "claim_id": "CLM-01890",
+      "member_id": "MEM-0226",
+      "provider_id": "PRV-025",
+      "provider_name": "Provider 025 Medical Center",
+      "claim_date": "2024-10-04",
+      "claim_type": "INPATIENT",
+      "diagnosis_code": "K35",
+      "procedure_codes": [
+        "PROC-ANESTHESIA",
+        "PROC-INCISION",
+        "PROC-APPENDIX"
+      ],
+      "submitted_amount": 31849,
+      "is_weekend": false,
+      "is_fraud": true,
+      "fraud_pattern": "unbundling"
+    },
+    {
+      "claim_id": "CLM-01891",
+      "member_id": "MEM-0227",
+      "provider_id": "PRV-006",
+      "provider_name": "Provider 006 Medical Center",
+      "claim_date": "2024-02-14",
+      "claim_type": "INPATIENT",
+      "diagnosis_code": "M23",
+      "procedure_codes": [
+        "PROC-ANESTHESIA",
+        "PROC-ARTHROSCOPY",
+        "PROC-SUTURE"
       ],
       "submitted_amount": 16614,
       "is_weekend": false,
@@ -29592,16 +29610,16 @@
     },
     {
       "claim_id": "CLM-01892",
-      "member_id": "MEM-0222",
+      "member_id": "MEM-0228",
       "provider_id": "PRV-033",
       "provider_name": "Provider 033 Medical Center",
       "claim_date": "2024-07-09",
-      "claim_type": "INPATIENT",
-      "diagnosis_code": "M23",
+      "claim_type": "DENTAL",
+      "diagnosis_code": "K04",
       "procedure_codes": [
-        "PROC-ANESTHESIA",
-        "PROC-ARTHROSCOPY",
-        "PROC-SUTURE"
+        "PROC-XRAY",
+        "PROC-ROOT-CANAL",
+        "PROC-FILLING"
       ],
       "submitted_amount": 40654,
       "is_weekend": false,
@@ -29610,16 +29628,16 @@
     },
     {
       "claim_id": "CLM-01893",
-      "member_id": "MEM-0223",
+      "member_id": "MEM-0229",
       "provider_id": "PRV-013",
       "provider_name": "Provider 013 Medical Center",
       "claim_date": "2024-09-18",
-      "claim_type": "DENTAL",
-      "diagnosis_code": "K04",
+      "claim_type": "INPATIENT",
+      "diagnosis_code": "K35",
       "procedure_codes": [
-        "PROC-XRAY",
-        "PROC-ROOT-CANAL",
-        "PROC-FILLING"
+        "PROC-ECG",
+        "PROC-BLOOD",
+        "PROC-CONSULT"
       ],
       "submitted_amount": 28911,
       "is_weekend": false,
@@ -29628,14 +29646,14 @@
     },
     {
       "claim_id": "CLM-01894",
-      "member_id": "MEM-0224",
+      "member_id": "MEM-0230",
       "provider_id": "PRV-049",
       "provider_name": "Provider 049 Medical Center",
       "claim_date": "2024-10-01",
       "claim_type": "INPATIENT",
-      "diagnosis_code": "K35",
+      "diagnosis_code": "O80",
       "procedure_codes": [
-        "PROC-ECG",
+        "PROC-ULTRASOUND",
         "PROC-BLOOD",
         "PROC-CONSULT"
       ],
@@ -29646,16 +29664,16 @@
     },
     {
       "claim_id": "CLM-01895",
-      "member_id": "MEM-0225",
+      "member_id": "MEM-0231",
       "provider_id": "PRV-012",
       "provider_name": "Provider 012 Medical Center",
       "claim_date": "2024-03-25",
       "claim_type": "INPATIENT",
-      "diagnosis_code": "O80",
+      "diagnosis_code": "K35",
       "procedure_codes": [
-        "PROC-ULTRASOUND",
-        "PROC-BLOOD",
-        "PROC-CONSULT"
+        "PROC-ANESTHESIA",
+        "PROC-INCISION",
+        "PROC-APPENDIX"
       ],
       "submitted_amount": 26063,
       "is_weekend": false,
@@ -29664,16 +29682,16 @@
     },
     {
       "claim_id": "CLM-01896",
-      "member_id": "MEM-0226",
+      "member_id": "MEM-0232",
       "provider_id": "PRV-012",
       "provider_name": "Provider 012 Medical Center",
       "claim_date": "2024-10-07",
       "claim_type": "INPATIENT",
-      "diagnosis_code": "K35",
+      "diagnosis_code": "M23",
       "procedure_codes": [
         "PROC-ANESTHESIA",
-        "PROC-INCISION",
-        "PROC-APPENDIX"
+        "PROC-ARTHROSCOPY",
+        "PROC-SUTURE"
       ],
       "submitted_amount": 39241,
       "is_weekend": false,
@@ -29682,16 +29700,16 @@
     },
     {
       "claim_id": "CLM-01897",
-      "member_id": "MEM-0227",
+      "member_id": "MEM-0233",
       "provider_id": "PRV-038",
       "provider_name": "Provider 038 Medical Center",
       "claim_date": "2024-05-03",
-      "claim_type": "INPATIENT",
-      "diagnosis_code": "M23",
+      "claim_type": "DENTAL",
+      "diagnosis_code": "K04",
       "procedure_codes": [
-        "PROC-ANESTHESIA",
-        "PROC-ARTHROSCOPY",
-        "PROC-SUTURE"
+        "PROC-XRAY",
+        "PROC-ROOT-CANAL",
+        "PROC-FILLING"
       ],
       "submitted_amount": 21997,
       "is_weekend": false,
@@ -29700,16 +29718,16 @@
     },
     {
       "claim_id": "CLM-01898",
-      "member_id": "MEM-0228",
+      "member_id": "MEM-0234",
       "provider_id": "PRV-049",
       "provider_name": "Provider 049 Medical Center",
       "claim_date": "2024-04-01",
-      "claim_type": "DENTAL",
-      "diagnosis_code": "K04",
+      "claim_type": "INPATIENT",
+      "diagnosis_code": "K35",
       "procedure_codes": [
-        "PROC-XRAY",
-        "PROC-ROOT-CANAL",
-        "PROC-FILLING"
+        "PROC-ECG",
+        "PROC-BLOOD",
+        "PROC-CONSULT"
       ],
       "submitted_amount": 26127,
       "is_weekend": false,
@@ -29718,14 +29736,14 @@
     },
     {
       "claim_id": "CLM-01899",
-      "member_id": "MEM-0229",
+      "member_id": "MEM-0235",
       "provider_id": "PRV-036",
       "provider_name": "Provider 036 Medical Center",
       "claim_date": "2024-10-16",
       "claim_type": "INPATIENT",
-      "diagnosis_code": "K35",
+      "diagnosis_code": "O80",
       "procedure_codes": [
-        "PROC-ECG",
+        "PROC-ULTRASOUND",
         "PROC-BLOOD",
         "PROC-CONSULT"
       ],
@@ -29736,16 +29754,16 @@
     },
     {
       "claim_id": "CLM-01900",
-      "member_id": "MEM-0230",
+      "member_id": "MEM-0236",
       "provider_id": "PRV-034",
       "provider_name": "Provider 034 Medical Center",
       "claim_date": "2024-04-24",
       "claim_type": "INPATIENT",
-      "diagnosis_code": "O80",
+      "diagnosis_code": "K35",
       "procedure_codes": [
-        "PROC-ULTRASOUND",
-        "PROC-BLOOD",
-        "PROC-CONSULT"
+        "PROC-ANESTHESIA",
+        "PROC-INCISION",
+        "PROC-APPENDIX"
       ],
       "submitted_amount": 13559,
       "is_weekend": false,
@@ -29754,16 +29772,16 @@
     },
     {
       "claim_id": "CLM-01901",
-      "member_id": "MEM-0231",
+      "member_id": "MEM-0237",
       "provider_id": "PRV-048",
       "provider_name": "Provider 048 Medical Center",
       "claim_date": "2024-01-16",
       "claim_type": "INPATIENT",
-      "diagnosis_code": "K35",
+      "diagnosis_code": "M23",
       "procedure_codes": [
         "PROC-ANESTHESIA",
-        "PROC-INCISION",
-        "PROC-APPENDIX"
+        "PROC-ARTHROSCOPY",
+        "PROC-SUTURE"
       ],
       "submitted_amount": 22316,
       "is_weekend": false,
@@ -29772,16 +29790,16 @@
     },
     {
       "claim_id": "CLM-01902",
-      "member_id": "MEM-0232",
+      "member_id": "MEM-0238",
       "provider_id": "PRV-043",
       "provider_name": "Provider 043 Medical Center",
       "claim_date": "2024-11-08",
-      "claim_type": "INPATIENT",
-      "diagnosis_code": "M23",
+      "claim_type": "DENTAL",
+      "diagnosis_code": "K04",
       "procedure_codes": [
-        "PROC-ANESTHESIA",
-        "PROC-ARTHROSCOPY",
-        "PROC-SUTURE"
+        "PROC-XRAY",
+        "PROC-ROOT-CANAL",
+        "PROC-FILLING"
       ],
       "submitted_amount": 20658,
       "is_weekend": false,
@@ -29790,16 +29808,16 @@
     },
     {
       "claim_id": "CLM-01903",
-      "member_id": "MEM-0233",
+      "member_id": "MEM-0239",
       "provider_id": "PRV-015",
       "provider_name": "Provider 015 Medical Center",
       "claim_date": "2024-04-16",
-      "claim_type": "DENTAL",
-      "diagnosis_code": "K04",
+      "claim_type": "INPATIENT",
+      "diagnosis_code": "K35",
       "procedure_codes": [
-        "PROC-XRAY",
-        "PROC-ROOT-CANAL",
-        "PROC-FILLING"
+        "PROC-ECG",
+        "PROC-BLOOD",
+        "PROC-CONSULT"
       ],
       "submitted_amount": 16194,
       "is_weekend": false,
@@ -29808,14 +29826,14 @@
     },
     {
       "claim_id": "CLM-01904",
-      "member_id": "MEM-0234",
+      "member_id": "MEM-0240",
       "provider_id": "PRV-036",
       "provider_name": "Provider 036 Medical Center",
       "claim_date": "2024-04-24",
       "claim_type": "INPATIENT",
-      "diagnosis_code": "K35",
+      "diagnosis_code": "O80",
       "procedure_codes": [
-        "PROC-ECG",
+        "PROC-ULTRASOUND",
         "PROC-BLOOD",
         "PROC-CONSULT"
       ],
@@ -29826,16 +29844,16 @@
     },
     {
       "claim_id": "CLM-01905",
-      "member_id": "MEM-0235",
+      "member_id": "MEM-0241",
       "provider_id": "PRV-046",
       "provider_name": "Provider 046 Medical Center",
       "claim_date": "2024-12-09",
       "claim_type": "INPATIENT",
-      "diagnosis_code": "O80",
+      "diagnosis_code": "K35",
       "procedure_codes": [
-        "PROC-ULTRASOUND",
-        "PROC-BLOOD",
-        "PROC-CONSULT"
+        "PROC-ANESTHESIA",
+        "PROC-INCISION",
+        "PROC-APPENDIX"
       ],
       "submitted_amount": 17662,
       "is_weekend": false,
@@ -29844,16 +29862,16 @@
     },
     {
       "claim_id": "CLM-01906",
-      "member_id": "MEM-0236",
+      "member_id": "MEM-0242",
       "provider_id": "PRV-016",
       "provider_name": "Provider 016 Medical Center",
       "claim_date": "2024-01-19",
       "claim_type": "INPATIENT",
-      "diagnosis_code": "K35",
+      "diagnosis_code": "M23",
       "procedure_codes": [
         "PROC-ANESTHESIA",
-        "PROC-INCISION",
-        "PROC-APPENDIX"
+        "PROC-ARTHROSCOPY",
+        "PROC-SUTURE"
       ],
       "submitted_amount": 30133,
       "is_weekend": false,
@@ -29862,16 +29880,16 @@
     },
     {
       "claim_id": "CLM-01907",
-      "member_id": "MEM-0237",
+      "member_id": "MEM-0243",
       "provider_id": "PRV-005",
       "provider_name": "Provider 005 Medical Center",
       "claim_date": "2024-06-05",
-      "claim_type": "INPATIENT",
-      "diagnosis_code": "M23",
+      "claim_type": "DENTAL",
+      "diagnosis_code": "K04",
       "procedure_codes": [
-        "PROC-ANESTHESIA",
-        "PROC-ARTHROSCOPY",
-        "PROC-SUTURE"
+        "PROC-XRAY",
+        "PROC-ROOT-CANAL",
+        "PROC-FILLING"
       ],
       "submitted_amount": 23632,
       "is_weekend": false,
@@ -29880,16 +29898,16 @@
     },
     {
       "claim_id": "CLM-01908",
-      "member_id": "MEM-0238",
+      "member_id": "MEM-0244",
       "provider_id": "PRV-020",
       "provider_name": "Provider 020 Medical Center",
       "claim_date": "2024-03-14",
-      "claim_type": "DENTAL",
-      "diagnosis_code": "K04",
+      "claim_type": "INPATIENT",
+      "diagnosis_code": "K35",
       "procedure_codes": [
-        "PROC-XRAY",
-        "PROC-ROOT-CANAL",
-        "PROC-FILLING"
+        "PROC-ECG",
+        "PROC-BLOOD",
+        "PROC-CONSULT"
       ],
       "submitted_amount": 21135,
       "is_weekend": false,
@@ -29898,14 +29916,14 @@
     },
     {
       "claim_id": "CLM-01909",
-      "member_id": "MEM-0239",
+      "member_id": "MEM-0245",
       "provider_id": "PRV-001",
       "provider_name": "Provider 001 Medical Center",
       "claim_date": "2024-03-22",
       "claim_type": "INPATIENT",
-      "diagnosis_code": "K35",
+      "diagnosis_code": "O80",
       "procedure_codes": [
-        "PROC-ECG",
+        "PROC-ULTRASOUND",
         "PROC-BLOOD",
         "PROC-CONSULT"
       ],
@@ -29916,114 +29934,6 @@
     },
     {
       "claim_id": "CLM-01910",
-      "member_id": "MEM-0240",
-      "provider_id": "PRV-043",
-      "provider_name": "Provider 043 Medical Center",
-      "claim_date": "2024-01-04",
-      "claim_type": "INPATIENT",
-      "diagnosis_code": "O80",
-      "procedure_codes": [
-        "PROC-ULTRASOUND",
-        "PROC-BLOOD",
-        "PROC-CONSULT"
-      ],
-      "submitted_amount": 28989,
-      "is_weekend": false,
-      "is_fraud": true,
-      "fraud_pattern": "unbundling"
-    },
-    {
-      "claim_id": "CLM-01911",
-      "member_id": "MEM-0241",
-      "provider_id": "PRV-023",
-      "provider_name": "Provider 023 Medical Center",
-      "claim_date": "2024-12-16",
-      "claim_type": "INPATIENT",
-      "diagnosis_code": "K35",
-      "procedure_codes": [
-        "PROC-ANESTHESIA",
-        "PROC-INCISION",
-        "PROC-APPENDIX"
-      ],
-      "submitted_amount": 41225,
-      "is_weekend": false,
-      "is_fraud": true,
-      "fraud_pattern": "unbundling"
-    },
-    {
-      "claim_id": "CLM-01912",
-      "member_id": "MEM-0242",
-      "provider_id": "PRV-002",
-      "provider_name": "Provider 002 Medical Center",
-      "claim_date": "2024-12-17",
-      "claim_type": "INPATIENT",
-      "diagnosis_code": "M23",
-      "procedure_codes": [
-        "PROC-ANESTHESIA",
-        "PROC-ARTHROSCOPY",
-        "PROC-SUTURE"
-      ],
-      "submitted_amount": 13445,
-      "is_weekend": false,
-      "is_fraud": true,
-      "fraud_pattern": "unbundling"
-    },
-    {
-      "claim_id": "CLM-01913",
-      "member_id": "MEM-0243",
-      "provider_id": "PRV-037",
-      "provider_name": "Provider 037 Medical Center",
-      "claim_date": "2024-07-10",
-      "claim_type": "DENTAL",
-      "diagnosis_code": "K04",
-      "procedure_codes": [
-        "PROC-XRAY",
-        "PROC-ROOT-CANAL",
-        "PROC-FILLING"
-      ],
-      "submitted_amount": 40286,
-      "is_weekend": false,
-      "is_fraud": true,
-      "fraud_pattern": "unbundling"
-    },
-    {
-      "claim_id": "CLM-01914",
-      "member_id": "MEM-0244",
-      "provider_id": "PRV-038",
-      "provider_name": "Provider 038 Medical Center",
-      "claim_date": "2024-04-12",
-      "claim_type": "INPATIENT",
-      "diagnosis_code": "K35",
-      "procedure_codes": [
-        "PROC-ECG",
-        "PROC-BLOOD",
-        "PROC-CONSULT"
-      ],
-      "submitted_amount": 34988,
-      "is_weekend": false,
-      "is_fraud": true,
-      "fraud_pattern": "unbundling"
-    },
-    {
-      "claim_id": "CLM-01915",
-      "member_id": "MEM-0245",
-      "provider_id": "PRV-010",
-      "provider_name": "Provider 010 Medical Center",
-      "claim_date": "2024-05-16",
-      "claim_type": "INPATIENT",
-      "diagnosis_code": "O80",
-      "procedure_codes": [
-        "PROC-ULTRASOUND",
-        "PROC-BLOOD",
-        "PROC-CONSULT"
-      ],
-      "submitted_amount": 17338,
-      "is_weekend": false,
-      "is_fraud": true,
-      "fraud_pattern": "unbundling"
-    },
-    {
-      "claim_id": "CLM-01916",
       "member_id": "MEM-0301",
       "provider_id": "PRV-001",
       "provider_name": "Provider 001 Medical Center",
@@ -30034,12 +29944,12 @@
         "PROC-CONSULT",
         "PROC-CHEST-XRAY"
       ],
-      "submitted_amount": 4106,
+      "submitted_amount": 4881,
       "is_weekend": false,
       "is_fraud": false
     },
     {
-      "claim_id": "CLM-01917",
+      "claim_id": "CLM-01911",
       "member_id": "MEM-0302",
       "provider_id": "PRV-001",
       "provider_name": "Provider 001 Medical Center",
@@ -30049,12 +29959,12 @@
       "procedure_codes": [
         "BUNDLE-APPENDECTOMY"
       ],
-      "submitted_amount": 32245,
+      "submitted_amount": 28194,
       "is_weekend": false,
       "is_fraud": false
     },
     {
-      "claim_id": "CLM-01918",
+      "claim_id": "CLM-01912",
       "member_id": "MEM-0303",
       "provider_id": "PRV-001",
       "provider_name": "Provider 001 Medical Center",
@@ -30064,12 +29974,12 @@
       "procedure_codes": [
         "BUNDLE-KNEE-SURGERY"
       ],
-      "submitted_amount": 40836,
+      "submitted_amount": 27593,
       "is_weekend": false,
       "is_fraud": false
     },
     {
-      "claim_id": "CLM-01919",
+      "claim_id": "CLM-01913",
       "member_id": "MEM-0304",
       "provider_id": "PRV-001",
       "provider_name": "Provider 001 Medical Center",
@@ -30080,12 +29990,12 @@
         "PROC-FILLING",
         "PROC-XRAY"
       ],
-      "submitted_amount": 1688,
+      "submitted_amount": 4331,
       "is_weekend": false,
       "is_fraud": false
     },
     {
-      "claim_id": "CLM-01920",
+      "claim_id": "CLM-01914",
       "member_id": "MEM-0305",
       "provider_id": "PRV-001",
       "provider_name": "Provider 001 Medical Center",
@@ -30095,12 +30005,12 @@
       "procedure_codes": [
         "BUNDLE-DENTAL-ROOT"
       ],
-      "submitted_amount": 16187,
+      "submitted_amount": 12559,
       "is_weekend": false,
       "is_fraud": false
     },
     {
-      "claim_id": "CLM-01921",
+      "claim_id": "CLM-01915",
       "member_id": "MEM-0306",
       "provider_id": "PRV-001",
       "provider_name": "Provider 001 Medical Center",
@@ -30112,12 +30022,12 @@
         "PROC-BLOOD",
         "PROC-ECG"
       ],
-      "submitted_amount": 5797,
+      "submitted_amount": 7766,
       "is_weekend": false,
       "is_fraud": false
     },
     {
-      "claim_id": "CLM-01922",
+      "claim_id": "CLM-01916",
       "member_id": "MEM-0321",
       "provider_id": "PRV-001",
       "provider_name": "Provider 001 Medical Center",
@@ -30128,13 +30038,13 @@
         "PROC-CONSULT",
         "PROC-CHEST-XRAY"
       ],
-      "submitted_amount": 1674,
+      "submitted_amount": 3578,
       "is_weekend": false,
       "is_fraud": true,
       "fraud_pattern": "phantom_billing"
     },
     {
-      "claim_id": "CLM-01923",
+      "claim_id": "CLM-01917",
       "member_id": "MEM-0322",
       "provider_id": "PRV-001",
       "provider_name": "Provider 001 Medical Center",
@@ -30144,13 +30054,13 @@
       "procedure_codes": [
         "BUNDLE-APPENDECTOMY"
       ],
-      "submitted_amount": 34217,
+      "submitted_amount": 41639,
       "is_weekend": false,
       "is_fraud": true,
       "fraud_pattern": "phantom_billing"
     },
     {
-      "claim_id": "CLM-01924",
+      "claim_id": "CLM-01918",
       "member_id": "MEM-0323",
       "provider_id": "PRV-001",
       "provider_name": "Provider 001 Medical Center",
@@ -30160,13 +30070,13 @@
       "procedure_codes": [
         "BUNDLE-KNEE-SURGERY"
       ],
-      "submitted_amount": 37614,
+      "submitted_amount": 25755,
       "is_weekend": false,
       "is_fraud": true,
       "fraud_pattern": "phantom_billing"
     },
     {
-      "claim_id": "CLM-01925",
+      "claim_id": "CLM-01919",
       "member_id": "MEM-0324",
       "provider_id": "PRV-001",
       "provider_name": "Provider 001 Medical Center",
@@ -30177,13 +30087,13 @@
         "PROC-FILLING",
         "PROC-XRAY"
       ],
-      "submitted_amount": 4397,
+      "submitted_amount": 6129,
       "is_weekend": false,
       "is_fraud": true,
       "fraud_pattern": "phantom_billing"
     },
     {
-      "claim_id": "CLM-01926",
+      "claim_id": "CLM-01920",
       "member_id": "MEM-0325",
       "provider_id": "PRV-001",
       "provider_name": "Provider 001 Medical Center",
@@ -30193,13 +30103,13 @@
       "procedure_codes": [
         "BUNDLE-DENTAL-ROOT"
       ],
-      "submitted_amount": 8967,
+      "submitted_amount": 14028,
       "is_weekend": false,
       "is_fraud": true,
       "fraud_pattern": "phantom_billing"
     },
     {
-      "claim_id": "CLM-01927",
+      "claim_id": "CLM-01921",
       "member_id": "MEM-0326",
       "provider_id": "PRV-001",
       "provider_name": "Provider 001 Medical Center",
@@ -30211,13 +30121,13 @@
         "PROC-BLOOD",
         "PROC-ECG"
       ],
-      "submitted_amount": 7098,
+      "submitted_amount": 2098,
       "is_weekend": false,
       "is_fraud": true,
       "fraud_pattern": "phantom_billing"
     },
     {
-      "claim_id": "CLM-01928",
+      "claim_id": "CLM-01922",
       "member_id": "MEM-0327",
       "provider_id": "PRV-001",
       "provider_name": "Provider 001 Medical Center",
@@ -30228,13 +30138,13 @@
         "PROC-BLOOD",
         "PROC-CONSULT"
       ],
-      "submitted_amount": 5779,
+      "submitted_amount": 5981,
       "is_weekend": false,
       "is_fraud": true,
       "fraud_pattern": "phantom_billing"
     },
     {
-      "claim_id": "CLM-01929",
+      "claim_id": "CLM-01923",
       "member_id": "MEM-0328",
       "provider_id": "PRV-001",
       "provider_name": "Provider 001 Medical Center",
@@ -30244,13 +30154,13 @@
       "procedure_codes": [
         "BUNDLE-MATERNITY"
       ],
-      "submitted_amount": 41618,
+      "submitted_amount": 33570,
       "is_weekend": false,
       "is_fraud": true,
       "fraud_pattern": "phantom_billing"
     },
     {
-      "claim_id": "CLM-01930",
+      "claim_id": "CLM-01924",
       "member_id": "MEM-0329",
       "provider_id": "PRV-001",
       "provider_name": "Provider 001 Medical Center",
@@ -30261,13 +30171,13 @@
         "PROC-EYE-EXAM",
         "PROC-LENS"
       ],
-      "submitted_amount": 4695,
+      "submitted_amount": 3204,
       "is_weekend": false,
       "is_fraud": true,
       "fraud_pattern": "phantom_billing"
     },
     {
-      "claim_id": "CLM-01931",
+      "claim_id": "CLM-01925",
       "member_id": "MEM-0330",
       "provider_id": "PRV-001",
       "provider_name": "Provider 001 Medical Center",
@@ -30277,13 +30187,13 @@
       "procedure_codes": [
         "BUNDLE-KNEE-SURGERY"
       ],
-      "submitted_amount": 40698,
+      "submitted_amount": 42972,
       "is_weekend": false,
       "is_fraud": true,
       "fraud_pattern": "phantom_billing"
     },
     {
-      "claim_id": "CLM-01932",
+      "claim_id": "CLM-01926",
       "member_id": "MEM-0331",
       "provider_id": "PRV-001",
       "provider_name": "Provider 001 Medical Center",
@@ -30294,13 +30204,13 @@
         "PROC-CONSULT",
         "PROC-CHEST-XRAY"
       ],
-      "submitted_amount": 1749,
+      "submitted_amount": 4401,
       "is_weekend": false,
       "is_fraud": true,
       "fraud_pattern": "phantom_billing"
     },
     {
-      "claim_id": "CLM-01933",
+      "claim_id": "CLM-01927",
       "member_id": "MEM-0332",
       "provider_id": "PRV-001",
       "provider_name": "Provider 001 Medical Center",
@@ -30310,13 +30220,13 @@
       "procedure_codes": [
         "BUNDLE-APPENDECTOMY"
       ],
-      "submitted_amount": 31813,
+      "submitted_amount": 31664,
       "is_weekend": false,
       "is_fraud": true,
       "fraud_pattern": "phantom_billing"
     },
     {
-      "claim_id": "CLM-01934",
+      "claim_id": "CLM-01928",
       "member_id": "MEM-0333",
       "provider_id": "PRV-001",
       "provider_name": "Provider 001 Medical Center",
@@ -30326,13 +30236,13 @@
       "procedure_codes": [
         "BUNDLE-KNEE-SURGERY"
       ],
-      "submitted_amount": 25037,
+      "submitted_amount": 32655,
       "is_weekend": false,
       "is_fraud": true,
       "fraud_pattern": "phantom_billing"
     },
     {
-      "claim_id": "CLM-01935",
+      "claim_id": "CLM-01929",
       "member_id": "MEM-0334",
       "provider_id": "PRV-001",
       "provider_name": "Provider 001 Medical Center",
@@ -30343,13 +30253,13 @@
         "PROC-FILLING",
         "PROC-XRAY"
       ],
-      "submitted_amount": 4359,
+      "submitted_amount": 5332,
       "is_weekend": false,
       "is_fraud": true,
       "fraud_pattern": "phantom_billing"
     },
     {
-      "claim_id": "CLM-01936",
+      "claim_id": "CLM-01930",
       "member_id": "MEM-0335",
       "provider_id": "PRV-001",
       "provider_name": "Provider 001 Medical Center",
@@ -30359,13 +30269,13 @@
       "procedure_codes": [
         "BUNDLE-DENTAL-ROOT"
       ],
-      "submitted_amount": 16331,
+      "submitted_amount": 9822,
       "is_weekend": false,
       "is_fraud": true,
       "fraud_pattern": "phantom_billing"
     },
     {
-      "claim_id": "CLM-01937",
+      "claim_id": "CLM-01931",
       "member_id": "MEM-0336",
       "provider_id": "PRV-001",
       "provider_name": "Provider 001 Medical Center",
@@ -30377,13 +30287,13 @@
         "PROC-BLOOD",
         "PROC-ECG"
       ],
-      "submitted_amount": 2012,
+      "submitted_amount": 5641,
       "is_weekend": false,
       "is_fraud": true,
       "fraud_pattern": "phantom_billing"
     },
     {
-      "claim_id": "CLM-01938",
+      "claim_id": "CLM-01932",
       "member_id": "MEM-0337",
       "provider_id": "PRV-001",
       "provider_name": "Provider 001 Medical Center",
@@ -30394,13 +30304,13 @@
         "PROC-BLOOD",
         "PROC-CONSULT"
       ],
-      "submitted_amount": 7317,
+      "submitted_amount": 6528,
       "is_weekend": false,
       "is_fraud": true,
       "fraud_pattern": "phantom_billing"
     },
     {
-      "claim_id": "CLM-01939",
+      "claim_id": "CLM-01933",
       "member_id": "MEM-0338",
       "provider_id": "PRV-001",
       "provider_name": "Provider 001 Medical Center",
@@ -30410,13 +30320,13 @@
       "procedure_codes": [
         "BUNDLE-MATERNITY"
       ],
-      "submitted_amount": 33527,
+      "submitted_amount": 34667,
       "is_weekend": false,
       "is_fraud": true,
       "fraud_pattern": "phantom_billing"
     },
     {
-      "claim_id": "CLM-01940",
+      "claim_id": "CLM-01934",
       "member_id": "MEM-0339",
       "provider_id": "PRV-001",
       "provider_name": "Provider 001 Medical Center",
@@ -30427,13 +30337,13 @@
         "PROC-EYE-EXAM",
         "PROC-LENS"
       ],
-      "submitted_amount": 5353,
+      "submitted_amount": 1749,
       "is_weekend": false,
       "is_fraud": true,
       "fraud_pattern": "phantom_billing"
     },
     {
-      "claim_id": "CLM-01941",
+      "claim_id": "CLM-01935",
       "member_id": "MEM-0340",
       "provider_id": "PRV-001",
       "provider_name": "Provider 001 Medical Center",
@@ -30443,13 +30353,13 @@
       "procedure_codes": [
         "BUNDLE-KNEE-SURGERY"
       ],
-      "submitted_amount": 30556,
+      "submitted_amount": 35751,
       "is_weekend": false,
       "is_fraud": true,
       "fraud_pattern": "phantom_billing"
     },
     {
-      "claim_id": "CLM-01942",
+      "claim_id": "CLM-01936",
       "member_id": "MEM-0341",
       "provider_id": "PRV-001",
       "provider_name": "Provider 001 Medical Center",
@@ -30460,13 +30370,13 @@
         "PROC-CONSULT",
         "PROC-CHEST-XRAY"
       ],
-      "submitted_amount": 1407,
+      "submitted_amount": 3173,
       "is_weekend": false,
       "is_fraud": true,
       "fraud_pattern": "phantom_billing"
     },
     {
-      "claim_id": "CLM-01943",
+      "claim_id": "CLM-01937",
       "member_id": "MEM-0342",
       "provider_id": "PRV-001",
       "provider_name": "Provider 001 Medical Center",
@@ -30476,13 +30386,13 @@
       "procedure_codes": [
         "BUNDLE-APPENDECTOMY"
       ],
-      "submitted_amount": 34299,
+      "submitted_amount": 33269,
       "is_weekend": false,
       "is_fraud": true,
       "fraud_pattern": "phantom_billing"
     },
     {
-      "claim_id": "CLM-01944",
+      "claim_id": "CLM-01938",
       "member_id": "MEM-0343",
       "provider_id": "PRV-001",
       "provider_name": "Provider 001 Medical Center",
@@ -30492,13 +30402,13 @@
       "procedure_codes": [
         "BUNDLE-KNEE-SURGERY"
       ],
-      "submitted_amount": 27795,
+      "submitted_amount": 35433,
       "is_weekend": false,
       "is_fraud": true,
       "fraud_pattern": "phantom_billing"
     },
     {
-      "claim_id": "CLM-01945",
+      "claim_id": "CLM-01939",
       "member_id": "MEM-0344",
       "provider_id": "PRV-001",
       "provider_name": "Provider 001 Medical Center",
@@ -30509,13 +30419,13 @@
         "PROC-FILLING",
         "PROC-XRAY"
       ],
-      "submitted_amount": 3258,
+      "submitted_amount": 2389,
       "is_weekend": false,
       "is_fraud": true,
       "fraud_pattern": "phantom_billing"
     },
     {
-      "claim_id": "CLM-01946",
+      "claim_id": "CLM-01940",
       "member_id": "MEM-0345",
       "provider_id": "PRV-001",
       "provider_name": "Provider 001 Medical Center",
@@ -30525,13 +30435,13 @@
       "procedure_codes": [
         "BUNDLE-DENTAL-ROOT"
       ],
-      "submitted_amount": 17094,
+      "submitted_amount": 14758,
       "is_weekend": false,
       "is_fraud": true,
       "fraud_pattern": "phantom_billing"
     },
     {
-      "claim_id": "CLM-01947",
+      "claim_id": "CLM-01941",
       "member_id": "MEM-0381",
       "provider_id": "PRV-046",
       "provider_name": "Provider 046 Medical Center",
@@ -30541,13 +30451,13 @@
       "procedure_codes": [
         "BUNDLE-KNEE-SURGERY"
       ],
-      "submitted_amount": 31603,
+      "submitted_amount": 33942,
       "is_weekend": true,
       "is_fraud": true,
       "fraud_pattern": "weekend_anomaly"
     },
     {
-      "claim_id": "CLM-01948",
+      "claim_id": "CLM-01942",
       "member_id": "MEM-0382",
       "provider_id": "PRV-047",
       "provider_name": "Provider 047 Medical Center",
@@ -30557,13 +30467,13 @@
       "procedure_codes": [
         "BUNDLE-KNEE-SURGERY"
       ],
-      "submitted_amount": 36042,
+      "submitted_amount": 40836,
       "is_weekend": true,
       "is_fraud": true,
       "fraud_pattern": "weekend_anomaly"
     },
     {
-      "claim_id": "CLM-01949",
+      "claim_id": "CLM-01943",
       "member_id": "MEM-0383",
       "provider_id": "PRV-048",
       "provider_name": "Provider 048 Medical Center",
@@ -30573,13 +30483,13 @@
       "procedure_codes": [
         "BUNDLE-KNEE-SURGERY"
       ],
-      "submitted_amount": 35107,
+      "submitted_amount": 30490,
       "is_weekend": true,
       "is_fraud": true,
       "fraud_pattern": "weekend_anomaly"
     },
     {
-      "claim_id": "CLM-01950",
+      "claim_id": "CLM-01944",
       "member_id": "MEM-0384",
       "provider_id": "PRV-049",
       "provider_name": "Provider 049 Medical Center",
@@ -30589,13 +30499,13 @@
       "procedure_codes": [
         "BUNDLE-KNEE-SURGERY"
       ],
-      "submitted_amount": 34276,
+      "submitted_amount": 40643,
       "is_weekend": true,
       "is_fraud": true,
       "fraud_pattern": "weekend_anomaly"
     },
     {
-      "claim_id": "CLM-01951",
+      "claim_id": "CLM-01945",
       "member_id": "MEM-0385",
       "provider_id": "PRV-050",
       "provider_name": "Provider 050 Medical Center",
@@ -30605,13 +30515,13 @@
       "procedure_codes": [
         "BUNDLE-KNEE-SURGERY"
       ],
-      "submitted_amount": 32554,
+      "submitted_amount": 38380,
       "is_weekend": true,
       "is_fraud": true,
       "fraud_pattern": "weekend_anomaly"
     },
     {
-      "claim_id": "CLM-01952",
+      "claim_id": "CLM-01946",
       "member_id": "MEM-0386",
       "provider_id": "PRV-046",
       "provider_name": "Provider 046 Medical Center",
@@ -30621,13 +30531,13 @@
       "procedure_codes": [
         "BUNDLE-KNEE-SURGERY"
       ],
-      "submitted_amount": 39472,
+      "submitted_amount": 31433,
       "is_weekend": true,
       "is_fraud": true,
       "fraud_pattern": "weekend_anomaly"
     },
     {
-      "claim_id": "CLM-01953",
+      "claim_id": "CLM-01947",
       "member_id": "MEM-0387",
       "provider_id": "PRV-047",
       "provider_name": "Provider 047 Medical Center",
@@ -30637,13 +30547,13 @@
       "procedure_codes": [
         "BUNDLE-KNEE-SURGERY"
       ],
-      "submitted_amount": 31268,
+      "submitted_amount": 35773,
       "is_weekend": true,
       "is_fraud": true,
       "fraud_pattern": "weekend_anomaly"
     },
     {
-      "claim_id": "CLM-01954",
+      "claim_id": "CLM-01948",
       "member_id": "MEM-0388",
       "provider_id": "PRV-048",
       "provider_name": "Provider 048 Medical Center",
@@ -30653,13 +30563,13 @@
       "procedure_codes": [
         "BUNDLE-KNEE-SURGERY"
       ],
-      "submitted_amount": 33394,
+      "submitted_amount": 38631,
       "is_weekend": true,
       "is_fraud": true,
       "fraud_pattern": "weekend_anomaly"
     },
     {
-      "claim_id": "CLM-01955",
+      "claim_id": "CLM-01949",
       "member_id": "MEM-0389",
       "provider_id": "PRV-049",
       "provider_name": "Provider 049 Medical Center",
@@ -30669,13 +30579,13 @@
       "procedure_codes": [
         "BUNDLE-KNEE-SURGERY"
       ],
-      "submitted_amount": 40072,
+      "submitted_amount": 37533,
       "is_weekend": true,
       "is_fraud": true,
       "fraud_pattern": "weekend_anomaly"
     },
     {
-      "claim_id": "CLM-01956",
+      "claim_id": "CLM-01950",
       "member_id": "MEM-0390",
       "provider_id": "PRV-050",
       "provider_name": "Provider 050 Medical Center",
@@ -30685,13 +30595,13 @@
       "procedure_codes": [
         "BUNDLE-KNEE-SURGERY"
       ],
-      "submitted_amount": 32358,
+      "submitted_amount": 31257,
       "is_weekend": true,
       "is_fraud": true,
       "fraud_pattern": "weekend_anomaly"
     },
     {
-      "claim_id": "CLM-01957",
+      "claim_id": "CLM-01951",
       "member_id": "MEM-0391",
       "provider_id": "PRV-046",
       "provider_name": "Provider 046 Medical Center",
@@ -30701,13 +30611,13 @@
       "procedure_codes": [
         "BUNDLE-KNEE-SURGERY"
       ],
-      "submitted_amount": 37343,
+      "submitted_amount": 41109,
       "is_weekend": true,
       "is_fraud": true,
       "fraud_pattern": "weekend_anomaly"
     },
     {
-      "claim_id": "CLM-01958",
+      "claim_id": "CLM-01952",
       "member_id": "MEM-0392",
       "provider_id": "PRV-047",
       "provider_name": "Provider 047 Medical Center",
@@ -30717,13 +30627,13 @@
       "procedure_codes": [
         "BUNDLE-KNEE-SURGERY"
       ],
-      "submitted_amount": 37251,
+      "submitted_amount": 39074,
       "is_weekend": true,
       "is_fraud": true,
       "fraud_pattern": "weekend_anomaly"
     },
     {
-      "claim_id": "CLM-01959",
+      "claim_id": "CLM-01953",
       "member_id": "MEM-0393",
       "provider_id": "PRV-048",
       "provider_name": "Provider 048 Medical Center",
@@ -30733,13 +30643,13 @@
       "procedure_codes": [
         "BUNDLE-KNEE-SURGERY"
       ],
-      "submitted_amount": 33867,
+      "submitted_amount": 42752,
       "is_weekend": true,
       "is_fraud": true,
       "fraud_pattern": "weekend_anomaly"
     },
     {
-      "claim_id": "CLM-01960",
+      "claim_id": "CLM-01954",
       "member_id": "MEM-0394",
       "provider_id": "PRV-049",
       "provider_name": "Provider 049 Medical Center",
@@ -30749,13 +30659,13 @@
       "procedure_codes": [
         "BUNDLE-KNEE-SURGERY"
       ],
-      "submitted_amount": 31588,
+      "submitted_amount": 37834,
       "is_weekend": true,
       "is_fraud": true,
       "fraud_pattern": "weekend_anomaly"
     },
     {
-      "claim_id": "CLM-01961",
+      "claim_id": "CLM-01955",
       "member_id": "MEM-0395",
       "provider_id": "PRV-050",
       "provider_name": "Provider 050 Medical Center",
@@ -30765,13 +30675,13 @@
       "procedure_codes": [
         "BUNDLE-KNEE-SURGERY"
       ],
-      "submitted_amount": 40901,
+      "submitted_amount": 40615,
       "is_weekend": true,
       "is_fraud": true,
       "fraud_pattern": "weekend_anomaly"
     },
     {
-      "claim_id": "CLM-01962",
+      "claim_id": "CLM-01956",
       "member_id": "MEM-0396",
       "provider_id": "PRV-046",
       "provider_name": "Provider 046 Medical Center",
@@ -30781,13 +30691,13 @@
       "procedure_codes": [
         "BUNDLE-KNEE-SURGERY"
       ],
-      "submitted_amount": 32201,
+      "submitted_amount": 31660,
       "is_weekend": true,
       "is_fraud": true,
       "fraud_pattern": "weekend_anomaly"
     },
     {
-      "claim_id": "CLM-01963",
+      "claim_id": "CLM-01957",
       "member_id": "MEM-0397",
       "provider_id": "PRV-047",
       "provider_name": "Provider 047 Medical Center",
@@ -30797,13 +30707,13 @@
       "procedure_codes": [
         "BUNDLE-KNEE-SURGERY"
       ],
-      "submitted_amount": 31647,
+      "submitted_amount": 33540,
       "is_weekend": true,
       "is_fraud": true,
       "fraud_pattern": "weekend_anomaly"
     },
     {
-      "claim_id": "CLM-01964",
+      "claim_id": "CLM-01958",
       "member_id": "MEM-0398",
       "provider_id": "PRV-048",
       "provider_name": "Provider 048 Medical Center",
@@ -30813,13 +30723,13 @@
       "procedure_codes": [
         "BUNDLE-KNEE-SURGERY"
       ],
-      "submitted_amount": 31856,
+      "submitted_amount": 30025,
       "is_weekend": true,
       "is_fraud": true,
       "fraud_pattern": "weekend_anomaly"
     },
     {
-      "claim_id": "CLM-01965",
+      "claim_id": "CLM-01959",
       "member_id": "MEM-0399",
       "provider_id": "PRV-049",
       "provider_name": "Provider 049 Medical Center",
@@ -30829,13 +30739,13 @@
       "procedure_codes": [
         "BUNDLE-KNEE-SURGERY"
       ],
-      "submitted_amount": 39211,
+      "submitted_amount": 37434,
       "is_weekend": true,
       "is_fraud": true,
       "fraud_pattern": "weekend_anomaly"
     },
     {
-      "claim_id": "CLM-01966",
+      "claim_id": "CLM-01960",
       "member_id": "MEM-0400",
       "provider_id": "PRV-050",
       "provider_name": "Provider 050 Medical Center",
@@ -30845,53 +30755,149 @@
       "procedure_codes": [
         "BUNDLE-KNEE-SURGERY"
       ],
-      "submitted_amount": 41780,
+      "submitted_amount": 40831,
       "is_weekend": true,
       "is_fraud": true,
       "fraud_pattern": "weekend_anomaly"
     },
     {
-      "claim_id": "CLM-01967",
+      "claim_id": "CLM-01961",
       "member_id": "MEM-0431",
-      "provider_id": "PRV-046",
-      "provider_name": "Provider 046 Medical Center",
-      "claim_date": "2024-12-11",
+      "provider_id": "PRV-002",
+      "provider_name": "Provider 002 Medical Center",
+      "claim_date": "2024-12-17",
       "claim_type": "OUTPATIENT",
       "diagnosis_code": "J20",
       "procedure_codes": [
         "PROC-ROOT-CANAL"
       ],
-      "submitted_amount": 7171,
+      "submitted_amount": 22901,
+      "is_weekend": false,
+      "is_fraud": true,
+      "fraud_pattern": "diagnosis_procedure_mismatch"
+    },
+    {
+      "claim_id": "CLM-01962",
+      "member_id": "MEM-0432",
+      "provider_id": "PRV-013",
+      "provider_name": "Provider 013 Medical Center",
+      "claim_date": "2024-11-04",
+      "claim_type": "DENTAL",
+      "diagnosis_code": "K02",
+      "procedure_codes": [
+        "PROC-ARTHROSCOPY"
+      ],
+      "submitted_amount": 16619,
+      "is_weekend": false,
+      "is_fraud": true,
+      "fraud_pattern": "diagnosis_procedure_mismatch"
+    },
+    {
+      "claim_id": "CLM-01963",
+      "member_id": "MEM-0433",
+      "provider_id": "PRV-020",
+      "provider_name": "Provider 020 Medical Center",
+      "claim_date": "2024-09-03",
+      "claim_type": "OUTPATIENT",
+      "diagnosis_code": "H52",
+      "procedure_codes": [
+        "PROC-APPENDIX"
+      ],
+      "submitted_amount": 11528,
+      "is_weekend": false,
+      "is_fraud": true,
+      "fraud_pattern": "diagnosis_procedure_mismatch"
+    },
+    {
+      "claim_id": "CLM-01964",
+      "member_id": "MEM-0434",
+      "provider_id": "PRV-039",
+      "provider_name": "Provider 039 Medical Center",
+      "claim_date": "2024-07-09",
+      "claim_type": "OUTPATIENT",
+      "diagnosis_code": "E11",
+      "procedure_codes": [
+        "PROC-LENS"
+      ],
+      "submitted_amount": 8055,
+      "is_weekend": false,
+      "is_fraud": true,
+      "fraud_pattern": "diagnosis_procedure_mismatch"
+    },
+    {
+      "claim_id": "CLM-01965",
+      "member_id": "MEM-0435",
+      "provider_id": "PRV-042",
+      "provider_name": "Provider 042 Medical Center",
+      "claim_date": "2024-03-04",
+      "claim_type": "OUTPATIENT",
+      "diagnosis_code": "I10",
+      "procedure_codes": [
+        "PROC-ROOT-CANAL"
+      ],
+      "submitted_amount": 8570,
+      "is_weekend": false,
+      "is_fraud": true,
+      "fraud_pattern": "diagnosis_procedure_mismatch"
+    },
+    {
+      "claim_id": "CLM-01966",
+      "member_id": "MEM-0436",
+      "provider_id": "PRV-036",
+      "provider_name": "Provider 036 Medical Center",
+      "claim_date": "2024-11-26",
+      "claim_type": "OUTPATIENT",
+      "diagnosis_code": "J20",
+      "procedure_codes": [
+        "PROC-ROOT-CANAL"
+      ],
+      "submitted_amount": 28321,
+      "is_weekend": false,
+      "is_fraud": true,
+      "fraud_pattern": "diagnosis_procedure_mismatch"
+    },
+    {
+      "claim_id": "CLM-01967",
+      "member_id": "MEM-0437",
+      "provider_id": "PRV-020",
+      "provider_name": "Provider 020 Medical Center",
+      "claim_date": "2024-02-28",
+      "claim_type": "DENTAL",
+      "diagnosis_code": "K02",
+      "procedure_codes": [
+        "PROC-ARTHROSCOPY"
+      ],
+      "submitted_amount": 7609,
       "is_weekend": false,
       "is_fraud": true,
       "fraud_pattern": "diagnosis_procedure_mismatch"
     },
     {
       "claim_id": "CLM-01968",
-      "member_id": "MEM-0432",
-      "provider_id": "PRV-049",
-      "provider_name": "Provider 049 Medical Center",
-      "claim_date": "2024-02-27",
-      "claim_type": "DENTAL",
-      "diagnosis_code": "K02",
+      "member_id": "MEM-0438",
+      "provider_id": "PRV-048",
+      "provider_name": "Provider 048 Medical Center",
+      "claim_date": "2024-08-09",
+      "claim_type": "OUTPATIENT",
+      "diagnosis_code": "H52",
       "procedure_codes": [
-        "PROC-ARTHROSCOPY"
+        "PROC-APPENDIX"
       ],
-      "submitted_amount": 21336,
+      "submitted_amount": 23525,
       "is_weekend": false,
       "is_fraud": true,
       "fraud_pattern": "diagnosis_procedure_mismatch"
     },
     {
       "claim_id": "CLM-01969",
-      "member_id": "MEM-0433",
-      "provider_id": "PRV-016",
-      "provider_name": "Provider 016 Medical Center",
+      "member_id": "MEM-0439",
+      "provider_id": "PRV-036",
+      "provider_name": "Provider 036 Medical Center",
       "claim_date": "2024-07-23",
       "claim_type": "OUTPATIENT",
-      "diagnosis_code": "H52",
+      "diagnosis_code": "E11",
       "procedure_codes": [
-        "PROC-APPENDIX"
+        "PROC-LENS"
       ],
       "submitted_amount": 20568,
       "is_weekend": false,
@@ -30900,14 +30906,14 @@
     },
     {
       "claim_id": "CLM-01970",
-      "member_id": "MEM-0434",
+      "member_id": "MEM-0440",
       "provider_id": "PRV-042",
       "provider_name": "Provider 042 Medical Center",
       "claim_date": "2024-08-27",
       "claim_type": "OUTPATIENT",
-      "diagnosis_code": "E11",
+      "diagnosis_code": "I10",
       "procedure_codes": [
-        "PROC-LENS"
+        "PROC-ROOT-CANAL"
       ],
       "submitted_amount": 13293,
       "is_weekend": false,
@@ -30916,12 +30922,12 @@
     },
     {
       "claim_id": "CLM-01971",
-      "member_id": "MEM-0435",
+      "member_id": "MEM-0441",
       "provider_id": "PRV-046",
       "provider_name": "Provider 046 Medical Center",
       "claim_date": "2024-12-25",
       "claim_type": "OUTPATIENT",
-      "diagnosis_code": "I10",
+      "diagnosis_code": "J20",
       "procedure_codes": [
         "PROC-ROOT-CANAL"
       ],
@@ -30932,14 +30938,14 @@
     },
     {
       "claim_id": "CLM-01972",
-      "member_id": "MEM-0436",
+      "member_id": "MEM-0442",
       "provider_id": "PRV-024",
       "provider_name": "Provider 024 Medical Center",
       "claim_date": "2024-08-26",
-      "claim_type": "OUTPATIENT",
-      "diagnosis_code": "J20",
+      "claim_type": "DENTAL",
+      "diagnosis_code": "K02",
       "procedure_codes": [
-        "PROC-ROOT-CANAL"
+        "PROC-ARTHROSCOPY"
       ],
       "submitted_amount": 10886,
       "is_weekend": false,
@@ -30948,14 +30954,14 @@
     },
     {
       "claim_id": "CLM-01973",
-      "member_id": "MEM-0437",
+      "member_id": "MEM-0443",
       "provider_id": "PRV-012",
       "provider_name": "Provider 012 Medical Center",
       "claim_date": "2024-08-20",
-      "claim_type": "DENTAL",
-      "diagnosis_code": "K02",
+      "claim_type": "OUTPATIENT",
+      "diagnosis_code": "H52",
       "procedure_codes": [
-        "PROC-ARTHROSCOPY"
+        "PROC-APPENDIX"
       ],
       "submitted_amount": 22065,
       "is_weekend": false,
@@ -30964,14 +30970,14 @@
     },
     {
       "claim_id": "CLM-01974",
-      "member_id": "MEM-0438",
+      "member_id": "MEM-0444",
       "provider_id": "PRV-050",
       "provider_name": "Provider 050 Medical Center",
       "claim_date": "2024-02-09",
       "claim_type": "OUTPATIENT",
-      "diagnosis_code": "H52",
+      "diagnosis_code": "E11",
       "procedure_codes": [
-        "PROC-APPENDIX"
+        "PROC-LENS"
       ],
       "submitted_amount": 19539,
       "is_weekend": false,
@@ -30980,14 +30986,14 @@
     },
     {
       "claim_id": "CLM-01975",
-      "member_id": "MEM-0439",
+      "member_id": "MEM-0445",
       "provider_id": "PRV-010",
       "provider_name": "Provider 010 Medical Center",
       "claim_date": "2024-08-23",
       "claim_type": "OUTPATIENT",
-      "diagnosis_code": "E11",
+      "diagnosis_code": "I10",
       "procedure_codes": [
-        "PROC-LENS"
+        "PROC-ROOT-CANAL"
       ],
       "submitted_amount": 22094,
       "is_weekend": false,
@@ -30996,12 +31002,12 @@
     },
     {
       "claim_id": "CLM-01976",
-      "member_id": "MEM-0440",
+      "member_id": "MEM-0446",
       "provider_id": "PRV-031",
       "provider_name": "Provider 031 Medical Center",
       "claim_date": "2024-12-12",
       "claim_type": "OUTPATIENT",
-      "diagnosis_code": "I10",
+      "diagnosis_code": "J20",
       "procedure_codes": [
         "PROC-ROOT-CANAL"
       ],
@@ -31012,14 +31018,14 @@
     },
     {
       "claim_id": "CLM-01977",
-      "member_id": "MEM-0441",
+      "member_id": "MEM-0447",
       "provider_id": "PRV-005",
       "provider_name": "Provider 005 Medical Center",
       "claim_date": "2024-04-10",
-      "claim_type": "OUTPATIENT",
-      "diagnosis_code": "J20",
+      "claim_type": "DENTAL",
+      "diagnosis_code": "K02",
       "procedure_codes": [
-        "PROC-ROOT-CANAL"
+        "PROC-ARTHROSCOPY"
       ],
       "submitted_amount": 15541,
       "is_weekend": false,
@@ -31028,14 +31034,14 @@
     },
     {
       "claim_id": "CLM-01978",
-      "member_id": "MEM-0442",
+      "member_id": "MEM-0448",
       "provider_id": "PRV-018",
       "provider_name": "Provider 018 Medical Center",
       "claim_date": "2024-08-15",
-      "claim_type": "DENTAL",
-      "diagnosis_code": "K02",
+      "claim_type": "OUTPATIENT",
+      "diagnosis_code": "H52",
       "procedure_codes": [
-        "PROC-ARTHROSCOPY"
+        "PROC-APPENDIX"
       ],
       "submitted_amount": 13827,
       "is_weekend": false,
@@ -31044,14 +31050,14 @@
     },
     {
       "claim_id": "CLM-01979",
-      "member_id": "MEM-0443",
+      "member_id": "MEM-0449",
       "provider_id": "PRV-018",
       "provider_name": "Provider 018 Medical Center",
       "claim_date": "2024-01-15",
       "claim_type": "OUTPATIENT",
-      "diagnosis_code": "H52",
+      "diagnosis_code": "E11",
       "procedure_codes": [
-        "PROC-APPENDIX"
+        "PROC-LENS"
       ],
       "submitted_amount": 10643,
       "is_weekend": false,
@@ -31060,14 +31066,14 @@
     },
     {
       "claim_id": "CLM-01980",
-      "member_id": "MEM-0444",
+      "member_id": "MEM-0450",
       "provider_id": "PRV-029",
       "provider_name": "Provider 029 Medical Center",
       "claim_date": "2024-03-05",
       "claim_type": "OUTPATIENT",
-      "diagnosis_code": "E11",
+      "diagnosis_code": "I10",
       "procedure_codes": [
-        "PROC-LENS"
+        "PROC-ROOT-CANAL"
       ],
       "submitted_amount": 7918,
       "is_weekend": false,
@@ -31076,103 +31082,103 @@
     },
     {
       "claim_id": "CLM-01981",
-      "member_id": "MEM-0445",
+      "member_id": "MEM-0471",
       "provider_id": "PRV-042",
       "provider_name": "Provider 042 Medical Center",
       "claim_date": "2024-06-11",
-      "claim_type": "OUTPATIENT",
-      "diagnosis_code": "I10",
+      "claim_type": "INPATIENT",
+      "diagnosis_code": "K35",
       "procedure_codes": [
-        "PROC-ROOT-CANAL"
+        "BUNDLE-APPENDECTOMY"
       ],
-      "submitted_amount": 29673,
+      "submitted_amount": 49967,
       "is_weekend": false,
       "is_fraud": true,
-      "fraud_pattern": "diagnosis_procedure_mismatch"
+      "fraud_pattern": "amount_clustering"
     },
     {
       "claim_id": "CLM-01982",
-      "member_id": "MEM-0446",
+      "member_id": "MEM-0472",
       "provider_id": "PRV-006",
       "provider_name": "Provider 006 Medical Center",
       "claim_date": "2024-08-28",
-      "claim_type": "OUTPATIENT",
-      "diagnosis_code": "J20",
+      "claim_type": "INPATIENT",
+      "diagnosis_code": "K35",
       "procedure_codes": [
-        "PROC-ROOT-CANAL"
+        "BUNDLE-APPENDECTOMY"
       ],
-      "submitted_amount": 19235,
+      "submitted_amount": 48923,
       "is_weekend": false,
       "is_fraud": true,
-      "fraud_pattern": "diagnosis_procedure_mismatch"
+      "fraud_pattern": "amount_clustering"
     },
     {
       "claim_id": "CLM-01983",
-      "member_id": "MEM-0447",
+      "member_id": "MEM-0473",
       "provider_id": "PRV-019",
       "provider_name": "Provider 019 Medical Center",
       "claim_date": "2024-07-12",
-      "claim_type": "DENTAL",
-      "diagnosis_code": "K02",
+      "claim_type": "INPATIENT",
+      "diagnosis_code": "K35",
       "procedure_codes": [
-        "PROC-ARTHROSCOPY"
+        "BUNDLE-APPENDECTOMY"
       ],
-      "submitted_amount": 16168,
+      "submitted_amount": 48616,
       "is_weekend": false,
       "is_fraud": true,
-      "fraud_pattern": "diagnosis_procedure_mismatch"
+      "fraud_pattern": "amount_clustering"
     },
     {
       "claim_id": "CLM-01984",
-      "member_id": "MEM-0448",
+      "member_id": "MEM-0474",
       "provider_id": "PRV-035",
       "provider_name": "Provider 035 Medical Center",
       "claim_date": "2024-01-04",
-      "claim_type": "OUTPATIENT",
-      "diagnosis_code": "H52",
+      "claim_type": "INPATIENT",
+      "diagnosis_code": "K35",
       "procedure_codes": [
-        "PROC-APPENDIX"
+        "BUNDLE-APPENDECTOMY"
       ],
-      "submitted_amount": 8003,
+      "submitted_amount": 47800,
       "is_weekend": false,
       "is_fraud": true,
-      "fraud_pattern": "diagnosis_procedure_mismatch"
+      "fraud_pattern": "amount_clustering"
     },
     {
       "claim_id": "CLM-01985",
-      "member_id": "MEM-0449",
+      "member_id": "MEM-0475",
       "provider_id": "PRV-046",
       "provider_name": "Provider 046 Medical Center",
       "claim_date": "2024-11-22",
-      "claim_type": "OUTPATIENT",
-      "diagnosis_code": "E11",
+      "claim_type": "INPATIENT",
+      "diagnosis_code": "K35",
       "procedure_codes": [
-        "PROC-LENS"
+        "BUNDLE-APPENDECTOMY"
       ],
-      "submitted_amount": 19900,
+      "submitted_amount": 48989,
       "is_weekend": false,
       "is_fraud": true,
-      "fraud_pattern": "diagnosis_procedure_mismatch"
+      "fraud_pattern": "amount_clustering"
     },
     {
       "claim_id": "CLM-01986",
-      "member_id": "MEM-0450",
+      "member_id": "MEM-0476",
       "provider_id": "PRV-005",
       "provider_name": "Provider 005 Medical Center",
       "claim_date": "2024-02-27",
-      "claim_type": "OUTPATIENT",
-      "diagnosis_code": "I10",
+      "claim_type": "INPATIENT",
+      "diagnosis_code": "K35",
       "procedure_codes": [
-        "PROC-ROOT-CANAL"
+        "BUNDLE-APPENDECTOMY"
       ],
-      "submitted_amount": 28651,
+      "submitted_amount": 49865,
       "is_weekend": false,
       "is_fraud": true,
-      "fraud_pattern": "diagnosis_procedure_mismatch"
+      "fraud_pattern": "amount_clustering"
     },
     {
       "claim_id": "CLM-01987",
-      "member_id": "MEM-0471",
+      "member_id": "MEM-0477",
       "provider_id": "PRV-023",
       "provider_name": "Provider 023 Medical Center",
       "claim_date": "2024-11-01",
@@ -31188,7 +31194,7 @@
     },
     {
       "claim_id": "CLM-01988",
-      "member_id": "MEM-0472",
+      "member_id": "MEM-0478",
       "provider_id": "PRV-022",
       "provider_name": "Provider 022 Medical Center",
       "claim_date": "2024-11-12",
@@ -31204,7 +31210,7 @@
     },
     {
       "claim_id": "CLM-01989",
-      "member_id": "MEM-0473",
+      "member_id": "MEM-0479",
       "provider_id": "PRV-031",
       "provider_name": "Provider 031 Medical Center",
       "claim_date": "2024-08-06",
@@ -31220,7 +31226,7 @@
     },
     {
       "claim_id": "CLM-01990",
-      "member_id": "MEM-0474",
+      "member_id": "MEM-0480",
       "provider_id": "PRV-024",
       "provider_name": "Provider 024 Medical Center",
       "claim_date": "2024-08-23",
@@ -31236,7 +31242,7 @@
     },
     {
       "claim_id": "CLM-01991",
-      "member_id": "MEM-0475",
+      "member_id": "MEM-0481",
       "provider_id": "PRV-007",
       "provider_name": "Provider 007 Medical Center",
       "claim_date": "2024-09-20",
@@ -31252,7 +31258,7 @@
     },
     {
       "claim_id": "CLM-01992",
-      "member_id": "MEM-0476",
+      "member_id": "MEM-0482",
       "provider_id": "PRV-021",
       "provider_name": "Provider 021 Medical Center",
       "claim_date": "2024-05-07",
@@ -31268,7 +31274,7 @@
     },
     {
       "claim_id": "CLM-01993",
-      "member_id": "MEM-0477",
+      "member_id": "MEM-0483",
       "provider_id": "PRV-040",
       "provider_name": "Provider 040 Medical Center",
       "claim_date": "2024-06-19",
@@ -31284,7 +31290,7 @@
     },
     {
       "claim_id": "CLM-01994",
-      "member_id": "MEM-0478",
+      "member_id": "MEM-0484",
       "provider_id": "PRV-018",
       "provider_name": "Provider 018 Medical Center",
       "claim_date": "2024-12-27",
@@ -31300,7 +31306,7 @@
     },
     {
       "claim_id": "CLM-01995",
-      "member_id": "MEM-0479",
+      "member_id": "MEM-0485",
       "provider_id": "PRV-017",
       "provider_name": "Provider 017 Medical Center",
       "claim_date": "2024-03-13",
@@ -31316,7 +31322,7 @@
     },
     {
       "claim_id": "CLM-01996",
-      "member_id": "MEM-0480",
+      "member_id": "MEM-0486",
       "provider_id": "PRV-004",
       "provider_name": "Provider 004 Medical Center",
       "claim_date": "2024-12-17",
@@ -31332,7 +31338,7 @@
     },
     {
       "claim_id": "CLM-01997",
-      "member_id": "MEM-0481",
+      "member_id": "MEM-0487",
       "provider_id": "PRV-013",
       "provider_name": "Provider 013 Medical Center",
       "claim_date": "2024-08-05",
@@ -31348,7 +31354,7 @@
     },
     {
       "claim_id": "CLM-01998",
-      "member_id": "MEM-0482",
+      "member_id": "MEM-0488",
       "provider_id": "PRV-027",
       "provider_name": "Provider 027 Medical Center",
       "claim_date": "2024-06-24",
@@ -31364,7 +31370,7 @@
     },
     {
       "claim_id": "CLM-01999",
-      "member_id": "MEM-0483",
+      "member_id": "MEM-0489",
       "provider_id": "PRV-049",
       "provider_name": "Provider 049 Medical Center",
       "claim_date": "2024-06-28",
@@ -31380,7 +31386,7 @@
     },
     {
       "claim_id": "CLM-02000",
-      "member_id": "MEM-0484",
+      "member_id": "MEM-0490",
       "provider_id": "PRV-044",
       "provider_name": "Provider 044 Medical Center",
       "claim_date": "2024-07-02",
